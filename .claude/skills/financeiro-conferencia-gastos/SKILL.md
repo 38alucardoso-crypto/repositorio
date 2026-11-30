@@ -87,6 +87,11 @@ set = AB, out = AE, nov = AH, dez = AK). As colunas de % e de totais são fórmu
 - Pagamentos de boleto saem pela Stone: forma de pagamento "Boleto Stone".
 - Tarifa cobrada pela Stone (boleto, Pix, anuidade) vai em "Custos Financeiros/Tarifas/Anuidade STONE", não junto do gasto.
 - Gás de cozinha (botijão ou encanado) vai em "Conta de Gás" (a linha "Gás para aquecedores/Panela Paella" não se aplica).
+- Combustível/gasolina é sempre uso administrativo → "Despesas com veículos (comb., manut., IPVA, outros)".
+- Pagamento de fatura de cartão de crédito (Pix para cartão, "pagar cartão", Nubank, Bradesco) **não entra**: as compras no crédito já foram lançadas uma a uma na data da compra.
+- Boleto entra no mês em que é pago. Mensagem antiga "a pagar em novembro" + mensagem do pagamento em novembro = um lançamento só, em novembro. "Boleto dezembro" fica para dezembro.
+- O dono às vezes manda a foto sem valor e depois lista os valores numa mensagem só (fim do mês): casar cada valor com a foto correspondente e contar uma vez.
+- Informação dada de boca que já está no grupo não é somada de novo.
 - A conversa inteira exportada com mídia passa de 300 MB: o caminho padrão é exportar **sem mídia** (.txt) ou colar só as mensagens do dia; por isso o valor precisa estar escrito na legenda.
 
 ## Exemplo real
