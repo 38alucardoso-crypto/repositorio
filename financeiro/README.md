@@ -1,0 +1,18 @@
+# Financeiro · FitLab
+
+## Skills criadas
+
+| Skill | Versão | O que faz | Tempo que devolve |
+|---|---|---|---|
+| [financeiro-conferencia-gastos](../.claude/skills/financeiro-conferencia-gastos/SKILL.md) | 1.0 | Transforma as mensagens do grupo de gastos do WhatsApp em lançamentos categorizados nas linhas da DRE, prontos para colar, com pendências e possíveis duplicados apontados. | ~2h/semana |
+
+## Próximas skills
+
+1. **financeiro-agenda-boletos**: recebe os boletos da semana (lista ou foto) e monta o calendário de pagamento: vencimento, valor, fornecedor, o que é urgente, quanto sai de caixa por dia e checklist para agendar na Stone. Aprovação do pagamento sempre do dono. (~1h30/semana)
+2. **financeiro-dre-mensal**: com os lançamentos do mês já conferidos, preenche a coluna do mês na DRE FITLAB 2026 (modelo Marcelo Politi), sem tocar nas fórmulas, e compara com o mês anterior. (~45min/semana, ~3h no fechamento)
+
+## Planilha da DRE
+
+- Modelo: DRE do Marcelo Politi, arquivo "DRE FITLAB 2026".
+- Versão corrigida em 29/11/2026: ano ajustado para 2026, #REF! de fevereiro (retirada dos sócios), subtotais travados em 0 (marketing de novembro, retirada de fevereiro), royalties fora do subtotal, % com base errada, indicadores CMV/CMO/Prime Cost e totais de Salão/Deduções.
+- Só se preenchem as linhas de lançamento da coluna do mês (jan = D, fev = G, mar = J, abr = M, mai = P, jun = S, jul = V, ago = Y, set = AB, out = AE, nov = AH, dez = AK). % e totais são fórmulas.
