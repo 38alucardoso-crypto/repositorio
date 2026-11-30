@@ -27,7 +27,7 @@ categorizados na DRE e prontos para copiar e colar no Google Planilhas.
 4. **Categorizar na linha da DRE** usando a tabela de categorias abaixo. Se não der para ter certeza,
    escolher a mais provável e marcar `CONFERIR`, nunca deixar em branco.
 5. **Caçar duplicados e furos:**
-   - mesmo valor + mesmo dia + mesmo fornecedor em mensagens diferentes → possível duplicado, listar à parte;
+   - mesmo valor repetido → lançar as duas vezes (regra do dono); só avisar no resumo;
    - comprovante sem legenda → lançar com descrição do comprovante e perguntar o motivo;
    - mensagem sem valor → não lançar, listar como pendência;
    - entradas de dinheiro (recebimentos, estornos) → separar, não misturar com gastos.
@@ -89,8 +89,10 @@ set = AB, out = AE, nov = AH, dez = AK). As colunas de % e de totais são fórmu
 - Gás de cozinha (botijão ou encanado) vai em "Conta de Gás" (a linha "Gás para aquecedores/Panela Paella" não se aplica).
 - Combustível/gasolina é sempre uso administrativo → "Despesas com veículos (comb., manut., IPVA, outros)".
 - Pagamento de fatura de cartão de crédito (Pix para cartão, "pagar cartão", Nubank, Bradesco) **não entra**: as compras no crédito já foram lançadas uma a uma na data da compra.
-- Boleto entra no mês em que é pago. Mensagem antiga "a pagar em novembro" + mensagem do pagamento em novembro = um lançamento só, em novembro. "Boleto dezembro" fica para dezembro.
-- O dono às vezes manda a foto sem valor e depois lista os valores numa mensagem só (fim do mês): casar cada valor com a foto correspondente e contar uma vez.
+- **Agendados:** boleto/Pix marcado "para novembro", "a pagar em dezembro", "agendado" entra no mês do pagamento. No fechamento de um mês, sempre varrer o mês anterior atrás de agendamentos para o mês atual; "boleto dezembro" fica para dezembro.
+- **Repetição é real:** se o mesmo valor aparece duas vezes, mantém as duas (o dono paga mais de uma vez). Não tratar como duplicado.
+- **Foto sem valor não é lançada:** quando a legenda só diz o que é e o valor está na imagem, o dono repete o valor depois (ex.: lista no último dia do mês). Lança-se só a mensagem com valor.
+- Imposto (Simples) entra no mês em que é pago, não no mês de competência.
 - Informação dada de boca que já está no grupo não é somada de novo.
 - A conversa inteira exportada com mídia passa de 300 MB: o caminho padrão é exportar **sem mídia** (.txt) ou colar só as mensagens do dia; por isso o valor precisa estar escrito na legenda.
 
@@ -119,7 +121,7 @@ Pendência: "O boleto de R$ 210,35 da Cia de Gás é o gás da cozinha deste mê
 
 - Nunca contar comprovante e legenda como dois gastos.
 - Nunca inventar valor, data ou forma de pagamento: se não está escrito nem no comprovante, vira pendência.
-- Nunca somar silenciosamente um possível duplicado: sempre perguntar.
+- Nunca descartar um valor repetido: o dono confirmou que repetição é pagamento real.
 - Nunca misturar recebimentos com gastos.
 - Nunca pagar, agendar ou mexer em conta bancária: a skill só organiza.
 
