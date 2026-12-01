@@ -69,8 +69,9 @@ Use sempre o nome exato da linha. Só preencha linhas de lançamento; nunca escr
 | Marketing | Tráfego pago · aplicativos mkt · Divulgação/Bonificação com Retorno/Testes | anúncios Meta/Google, marmitas enviadas a influenciadores |
 | Manutenção | Predial/Corretiva · Máquinas / Equipamentos / Utensílios · Preventiva | conserto de freezer, seladora |
 | Terceirizados | Contabilidade · Dedetização · Coleta de Lixo · Consultoria / Mentoria Externa · Assessoria Nutricional | nutricionista do cardápio |
+| Diaristas | CMO Eventual / Diaristas | Ivone, Sandra (semanal, extras, adiantamentos) |
 | Pessoal | Salários · Vale-Transporte · INSS · FGTS · Férias · 13º salário · Refeições internas · Uniformes/Fardamentos · Prolabore] Sócio Administrador | folha da equipe |
-| Retirada | Pró-Labore | retirada do dono |
+| Retirada | Pró-Labore | retirada do dono e gastos pessoais pagos pela empresa |
 | Financeiras | Custos Financeiros/Tarifas/Anuidade STONE | tarifa de boleto/Pix Stone, anuidade |
 | Fora do lucro | Equipamentos/Utensílios de cozinha ou Salão · Equipamentos eletrônicos · Ampliação/obras/melhorias · Empréstimos bancários · Parcelamento de impostos | freezer novo, reforma, parcela de empréstimo |
 
@@ -92,6 +93,8 @@ set = AB, out = AE, nov = AH, dez = AK). As colunas de % e de totais são fórmu
 - **Agendados:** boleto/Pix marcado "para novembro", "a pagar em dezembro", "agendado" entra no mês do pagamento. No fechamento de um mês, sempre varrer o mês anterior atrás de agendamentos para o mês atual; "boleto dezembro" fica para dezembro.
 - **Repetição é real:** se o mesmo valor aparece duas vezes, mantém as duas (o dono paga mais de uma vez). Não tratar como duplicado.
 - **Foto sem valor não é lançada:** quando a legenda só diz o que é e o valor está na imagem, o dono repete o valor depois (ex.: lista no último dia do mês). Lança-se só a mensagem com valor.
+- **Ivone e Sandra são diaristas** (semanal, hora extra, adiantamento, "extra") → "CMO Eventual / Diaristas". Não usar "Salários".
+- **Gasto pessoal pago com dinheiro da empresa** (pessoal, custo pessoal, Limpanome etc.) → "Pró-Labore" (Retirada dos Sócios).
 - Imposto (Simples) entra no mês em que é pago, não no mês de competência.
 - Informação dada de boca que já está no grupo não é somada de novo.
 - A conversa inteira exportada com mídia passa de 300 MB: o caminho padrão é exportar **sem mídia** (.txt) ou colar só as mensagens do dia; por isso o valor precisa estar escrito na legenda.
