@@ -55,3 +55,8 @@ Objetivo principal: **vendas diretas no site**.
 | 25/11/2026 | Campanha Mulher: orçamento R$ 30 → R$ 15/dia |
 | 25/11/2026 | Criada e ativada a campanha de Remarketing (R$ 15/dia, 3 anúncios: 1B, estatico vr e 1A) |
 | 28/11/2026 | Decisão: manter o anúncio "teste mounjaro estatico" ativo |
+| 02/12/2026 | Mai26: anúncio 1A pausado (verba concentrada no 1B) |
+| 02/12/2026 | Remarketing pausado (R$ 108 sem venda) |
+| 02/12/2026 | Vale refeição: orçamento R$ 25 → R$ 30/dia |
+| 02/12/2026 | Criada e ativada a campanha "FitLab \| Vendas \| Núcleo 25-44 \| Dez26" (R$ 40/dia, 25–44 anos, homens e mulheres, sem expansão de público; anúncios 1B, estatico vr e reels Gisele) |
+| 02/12/2026 | Total da conta: ~R$ 130/dia. Check-ups agendados para 05/12, 09/12 e 12/12 |
