@@ -10,6 +10,7 @@ Objetivo principal: **vendas diretas no site**.
 | 25/11/2026 | [Análise inicial: últimos 30 dias, plano e ações](2026-11-25-analise-inicial.md) |
 | 28/11/2026 | [Check-up 1: 25 a 27/11](2026-11-28-checkup-1.md) |
 | 02/12/2026 | [Check-up 2: 25/11 a 01/12](2026-12-02-checkup-2.md) |
+| 02/12/2026 | [Plano de dezembro (até 15/12)](2026-12-02-plano-dezembro.md) |
 
 ## Metas combinadas
 
