@@ -1,0 +1,56 @@
+# Relatórios de Tráfego Pago: Meta Ads da Fit Lab
+
+Fit Lab: marmitas congeladas saudáveis com entrega em Santa Maria (RS).
+Objetivo principal: **vendas diretas no site**.
+
+## Índice
+
+| Data | Relatório |
+|---|---|
+| 25/11/2026 | [Análise inicial: últimos 30 dias, plano e ações](2026-11-25-analise-inicial.md) |
+| 28/11/2026 | [Check-up 1: 25 a 27/11](2026-11-28-checkup-1.md) |
+| 02/12/2026 | [Check-up 2: 25/11 a 01/12](2026-12-02-checkup-2.md) |
+
+## Metas combinadas
+
+| Indicador | Valor |
+|---|---|
+| Ticket médio por pedido | R$ 350 |
+| Custo por venda **alvo** | **R$ 45** (13% do ticket) |
+| Custo por venda **teto** | R$ 60 (17% do ticket) |
+| Corte (pausar) | acima de R$ 70 |
+| ROAS mínimo aceitável | 6x |
+| Orçamento atual | R$ 3.000/mês (~R$ 100/dia) |
+| Orçamento máximo | R$ 4.000 a R$ 5.000/mês, se as vendas reais do site acompanharem |
+
+## Estrutura atual da conta (desde 25/11/2026)
+
+| Campanha | Papel | Orçamento/dia | Lance |
+|---|---|---|---|
+| FitLab \| Conversão \| Vendas Site \| Mai26 | Novos clientes (principal) | R$ 45 | Limite de custo R$ 40 |
+| Vendas \| vale refeição \| 14/8 | Ângulo vale-refeição | R$ 25 | Limite de custo R$ 35 |
+| 09/10/2026 vendas \| mulher \| praticidade... | Testes de criativo | R$ 15 | Menor custo |
+| FitLab \| Remarketing \| Vendas Site \| Nov26 | Carrinho, visitantes do site e Instagram | R$ 15 | Menor custo |
+
+## Regras de decisão
+
+| Situação | Decisão |
+|---|---|
+| Custo por venda < 50% do alvo por 7 dias | Subir orçamento +20% a cada 72h |
+| 14 dias dentro da meta **e** pedidos reais do site crescendo | Subir de fase (R$ 3k → R$ 4k → R$ 5k/mês) |
+| Custo por venda > R$ 60 por 5 dias | Voltar um degrau de orçamento |
+| Frequência > 4 em 30 dias com CPM subindo | Criativo novo nesse público |
+| Anúncio gastou 2× o custo alvo sem vender | Pausar |
+| CTR < 0,8% depois de 1.000 impressões | Trocar o gancho do criativo |
+| Muito carrinho e pouco checkout | Revisar página e frete, não o anúncio |
+
+## Histórico de alterações na conta
+
+| Data | Alteração |
+|---|---|
+| 25/11/2026 | Pausados: "vendas l praticidade estatico", "Reels gi togni teste 14/11" e "Reels gi togni teste 14/11 — Cópia 1" |
+| 25/11/2026 | Mai26: limite de custo R$ 30 → R$ 40; orçamento R$ 60 → R$ 45/dia |
+| 25/11/2026 | Vale refeição: limite de custo R$ 25 → R$ 35 |
+| 25/11/2026 | Campanha Mulher: orçamento R$ 30 → R$ 15/dia |
+| 25/11/2026 | Criada e ativada a campanha de Remarketing (R$ 15/dia, 3 anúncios: 1B, estatico vr e 1A) |
+| 28/11/2026 | Decisão: manter o anúncio "teste mounjaro estatico" ativo |
