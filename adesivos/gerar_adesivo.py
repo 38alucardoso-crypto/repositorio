@@ -58,18 +58,27 @@ def render(nome, fab, val, logo, qr, dpi):
     d = ImageDraw.Draw(im)
     m = mm(2)  # margem
 
-    # --- QR Code (direita) ---
-    qr_s = mm(26)
-    qx, qy = W - m - qr_s, (H - qr_s) // 2
+    # --- QR Code (direita) com legenda acima ---
+    col_w = mm(25)                      # largura da coluna do QR
+    col_x = W - m - col_w
+    fc = font(FONT_BOLD, mm(2.1))
+    cap = ["CONSULTE SUA", "TABELA NUTRICIONAL"]
+    cap_lh = mm(2.5)
+    for i, t in enumerate(cap):
+        tw = d.textlength(t, font=fc)
+        d.text((col_x + (col_w - tw) / 2, m - mm(0.3) + i * cap_lh), t, font=fc, fill=0)
+    qr_top = m + len(cap) * cap_lh + mm(0.5)
+    qr_s = min(col_w, H - m - qr_top)
+    qx, qy = col_x + (col_w - qr_s) // 2, qr_top
     if qr and os.path.exists(qr):
         q = load_bw(qr, qr_s, qr_s, nearest=True)
         im.paste(q, (qx + (qr_s - q.width) // 2, qy + (qr_s - q.height) // 2))
     else:
         d.rectangle([qx, qy, qx + qr_s, qy + qr_s], outline=0, width=max(1, mm(0.3)))
         f = font(FONT_BOLD, mm(2.6))
-        for i, t in enumerate(["QR CODE", "TABELA", "NUTRICIONAL"]):
-            tw = d.textlength(t, font=f)
-            d.text((qx + (qr_s - tw) / 2, qy + qr_s / 2 + (i - 1.5) * mm(3.4)), t, font=f, fill=0)
+        tw = d.textlength("QR CODE", font=f)
+        d.text((qx + (qr_s - tw) / 2, qy + qr_s / 2 - mm(1.5)), "QR CODE", font=f, fill=0)
+    qx = col_x
 
     # linha divisória vertical
     div_x = qx - mm(1.8)
