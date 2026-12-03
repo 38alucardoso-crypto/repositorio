@@ -41,11 +41,13 @@ def wrap(draw, text, fnt, max_w):
     return lines
 
 
-def load_bw(path, box_w, box_h):
+def load_bw(path, box_w, box_h, nearest=False):
     img = Image.open(path).convert("RGBA")
     bg = Image.new("RGBA", img.size, "white")
     img = Image.alpha_composite(bg, img).convert("L")
-    img = ImageOps.contain(img, (box_w, box_h), Image.LANCZOS)
+    if nearest:  # QR Code: limiar antes de reduzir para manter os módulos nítidos
+        img = img.point(lambda p: 0 if p < 128 else 255)
+    img = ImageOps.contain(img, (box_w, box_h), Image.NEAREST if nearest else Image.LANCZOS)
     return img.point(lambda p: 0 if p < 128 else 255, "1")
 
 
@@ -60,7 +62,7 @@ def render(nome, fab, val, logo, qr, dpi):
     qr_s = mm(26)
     qx, qy = W - m - qr_s, (H - qr_s) // 2
     if qr and os.path.exists(qr):
-        q = load_bw(qr, qr_s, qr_s)
+        q = load_bw(qr, qr_s, qr_s, nearest=True)
         im.paste(q, (qx + (qr_s - q.width) // 2, qy + (qr_s - q.height) // 2))
     else:
         d.rectangle([qx, qy, qx + qr_s, qy + qr_s], outline=0, width=max(1, mm(0.3)))
@@ -75,13 +77,17 @@ def render(nome, fab, val, logo, qr, dpi):
     text_w = div_x - mm(1.8) - m
 
     # --- Logo (canto superior esquerdo, pequena) ---
-    logo_h = mm(3.8)
+    logo_h = mm(7)
     if logo and os.path.exists(logo):
-        lg = load_bw(logo, mm(16), logo_h)
+        lg = load_bw(logo, mm(8), logo_h)
         im.paste(lg, (m, m))
+        logo_w = lg.width
     else:
-        d.text((m, m - mm(0.4)), "FITLAB", font=font(FONT_BLACK, mm(3.0)), fill=0)
-    top = m + logo_h + mm(1.3)
+        d.text((m, m), "FIT\nLAB", font=font(FONT_BLACK, mm(2.6)), fill=0)
+        logo_w = mm(6)
+    name_x = m + logo_w + mm(2)
+    name_w = m + text_w - name_x
+    top = m
 
     # --- Rodapé: fabricado / validade ---
     fl = font(FONT_REG, mm(2.3))
@@ -96,16 +102,16 @@ def render(nome, fab, val, logo, qr, dpi):
         d.text((m + text_w - vw, y), v, font=fv, fill=0)
 
     # --- Nome da marmita (ajusta fonte para caber) ---
-    avail_h = foot_top - mm(2.2) - top
+    avail_h = foot_top - mm(1.8) - top
     for size in [x / 10 for x in range(42, 17, -1)]:
         fn = font(FONT_BOLD, mm(size))
-        lines = wrap(d, nome.upper(), fn, text_w)
+        lines = wrap(d, nome.upper(), fn, name_w)
         lh = mm(size * 1.15)
-        if len(lines) * lh <= avail_h and all(d.textlength(l, font=fn) <= text_w for l in lines):
+        if len(lines) * lh <= avail_h and all(d.textlength(l, font=fn) <= name_w for l in lines):
             break
     y = top + (avail_h - len(lines) * lh) / 2
     for l in lines:
-        d.text((m, y), l, font=fn, fill=0)
+        d.text((name_x, y), l, font=fn, fill=0)
         y += lh
     return im
 
