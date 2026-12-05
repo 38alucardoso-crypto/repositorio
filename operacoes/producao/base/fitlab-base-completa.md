@@ -111,6 +111,14 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **Semana de 07/12 (500 marmitas):** SEG 60 P14, 50 L2 · TER 40 L8, 40 L9, 40 L7 · QUA 40 H1, 40 P10, 40 P13 (**P13 vai na embalagem nova**, destacada com etiqueta e faixa grande na folha) · QUI 40 P5, 40 L1 · SEX 40 P6, 30 C2. Sem almoço da equipe e sem desconto de estoque nessa semana (contagem não informada). Adesivos com coluna Estoque em branco.
 - **Embalagem nova:** ainda não definido qual modelo/código (praticook 500 ml de arte creme ou outro). Perguntar ao João.
 
+### Mudanças de 05/12/2026 (correção da montagem pelo João)
+- **H3:** 120 g pappardelle · 60 g molho branco · 120 g frango crocante · 40 g moranga em cubos · 40 g ervilha (380 g). Antes: 110 / 40 / 120 / 50 / 50.
+- **P1:** 100 g arroz branco · 120 g feijão preto · 100 g iscas de carne · 30 g couve com farofa (350 g). Antes: feijão 100 g e couve 50 g.
+- **P5:** 120 g arroz branco · 2 massas de panqueca (80 g) · **120 g carne moída ao molho** · 20 g mussarela. Antes: 40 g de carne. Arroz e mussarela mantidos (a confirmar).
+- **P8:** conferida, sem mudança: 100 g arroz · 120 g iscas de frango · 40 g molho branco por cima do frango · 120 g feijão preto · 30 g couve com farofa.
+- L1 a L9, H1 e H2 conferidas pelo João: corretas.
+- Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
+
 ---
 ## 2. Regras da casa e regras de ouro (da ficha rev. 29)
 
@@ -363,15 +371,15 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | 120g frango teriyaki | Frango teriyaki | 120 | 1350 | Filé de peito de frango cru |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 330 | Feijão carioca cru |
 
-**H3** · G302 · 370 g de preparações
+**H3** · G302 · 380 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 110g pappardelle | Pappardelle cozido | 110 | 900 | Pappardelle seco |
-| 40g molho branco | Molho bechamel (molho branco) | 40 | 1227 | Leite integral |
+| 120g pappardelle | Pappardelle cozido | 120 | 900 | Pappardelle seco |
+| 60g molho branco | Molho bechamel (molho branco) | 60 | 1227 | Leite integral |
 | 120g frango crocante | Frango crocante em cubos (empanado) | 120 | 1733 | Filé de peito de frango cru |
-| 50g moranga | Moranga cabotiá refogada em cubos | 50 | 1500 | Moranga cabotiá com casca |
-| 50g ervilha | Ervilha e milho (in natura congelados) | 50 | 1000 | Ervilha / milho congelados |
+| 40g moranga | Moranga cabotiá refogada em cubos | 40 | 1500 | Moranga cabotiá com casca |
+| 40g ervilha | Ervilha e milho (in natura congelados) | 40 | 1000 | Ervilha / milho congelados |
 
 **H4** · G302 · 320 g de preparações
 
@@ -408,9 +416,9 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 390 | Arroz branco cru |
-| 100g feijão preto | Feijão preto caseiro | 100 | 412.5 | Feijão preto cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 412.5 | Feijão preto cru |
 | 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1430 | Paleta bovina limpa, em iscas |
-| 50g couve com farofa | Couve refogada com farofa | 50 | 1023 | Couve-manteiga crua em maço |
+| 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
 
 **P2** · G302 · 360 g de preparações
 
@@ -436,15 +444,15 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 | 120g frango teriyaki | Frango teriyaki | 120 | 1350 | Filé de peito de frango cru |
 | 100g purê de moranga | Purê de moranga cabotiá | 100 | 1350 | Moranga cabotiá com casca |
 
-**P5** · G302 · 240 g de preparações
+**P5** · G302 · 320 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 |  | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
 |  | Massa de panqueca (com água) | 80 | 300 | Farinha de trigo |
-|  | Carne moída ao molho de tomate | 40 | 1170 | Carne moída crua |
+|  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 
-Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 40g carne moída ao molho; 20g mussarela
+Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moída ao molho; 20g mussarela
 
 **P6** · G302 · 360 g de preparações
 
