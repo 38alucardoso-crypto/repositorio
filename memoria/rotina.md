@@ -14,3 +14,9 @@
 
 ## Preferências
 - Listas de compras vão para o Trello, separadas em Carnes / Hortifrúti / Temperos / Restante.
+
+## Base da produção (recebida em 05/12/2026)
+- FitLab fica em Santa Maria/RS, com cozinha própria e equipe. As folhas são impressas em A4.
+- O João trabalhava no Claude convencional com: planilha *Lista de Estoque e Calculadora* (fatores), *Cardápio Oficial*, *Ficha Técnica rev. 29*, *Fichas Personalizadas* e sistema web de adesivos. Tudo foi consolidado em `operacoes/producao/base/fitlab-base-completa.md`.
+- A cada produção ele manda o pedido (dia × código × quantidade, personalizadas, almoço) e quer de volta as folhas prontas.
+- Rotina fixa: contagem de adesivos toda sexta; pedido de frango toda quinta; pedido de frango e embalagens também na sexta.
