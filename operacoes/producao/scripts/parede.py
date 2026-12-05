@@ -7,7 +7,7 @@ for l in sec.split("\n"):
     m=re.match(r"### Linha (.+?) \(",l)
     if m: linhas.append([m.group(1),[]]); continue
     m=re.match(r"\*\*(\w+)\*\* · (G\d+)",l)
-    if m: cur={"cod":m.group(1),"emb":m.group(2),"itens":[],"rot":None}; linhas[-1][1].append(cur); continue
+    if m: cur={"cod":m.group(1),"emb":m.group(2),"itens":[],"rot":None,"lin":linhas[-1][0]}; linhas[-1][1].append(cur); continue
     if cur and l.startswith("| ") and not l.startswith("| Item"):
         c=[x.strip() for x in l.strip("|").split("|")]
         if c[0].startswith("---"): continue
@@ -19,6 +19,8 @@ def fmt(it):
 fix={
  "L9":lambda its:[("120","arroz branco"),("120","frango ao molho de laranja"),("2","linhaça ★ misturar no frango"),("120","lentilha")],
  "L3":lambda its:[(g,"linhaça ★ por cima" if "linhaça" in n else n) for g,n in its],
+ "M03":lambda its:[("80","purê de batata-doce"),("120","iscas de carne"),("40","molho da própria carne ★")],
+ "M01":lambda its:[(g,"mussarela ★ por cima do purê" if "mussarela" in n else n) for g,n in its],
  "P5":lambda its:[(g,"panqueca = 2 massas" if "panqueca" in n else n) for g,n in its],
 }
 notes={
@@ -31,13 +33,15 @@ notes={
  "P8":"molho branco por cima do frango",
  "P12":"mussarela e mix de grãos por cima do purê",
  "P13":"mussarela por cima",
- "M01":"queijo por cima",
+ "M01":"mussarela por cima do purê",
+ "M06":"60 g de molho de strogonoff (não 80)",
 }
 cores={"Low Carb":"#2e7d32","High Carb":"#c62828","Pratze":"#1b4b44","Mounjaro":"#6a1b9a","Avulsas":"#8d6e00"}
 by={n:cs for n,cs in linhas}
 pr=by["Pratze"]; by["Pratze (P1 a P8)"]=pr[:8]; by["Pratze (P9 a P15)"]=pr[8:]
+by["Mounjaro e caldos"]=by["Mounjaro"]+by["Avulsas"]; cores["Mounjaro e caldos"]=cores["Mounjaro"]
 cores["Pratze (P1 a P8)"]=cores["Pratze (P9 a P15)"]=cores["Pratze"]
-order=[["Low Carb"],["High Carb"],["Pratze (P1 a P8)"],["Pratze (P9 a P15)"],["Mounjaro","Avulsas"]]
+order=[["Low Carb"],["High Carb"],["Pratze (P1 a P8)"],["Pratze (P9 a P15)"],["Mounjaro e caldos"]]
 pages=[]
 for grp in order:
     body=""
@@ -50,7 +54,7 @@ for grp in order:
             tot=sum(int(g) for g,_ in its)
             rows="".join(f'<tr><td class="g">{g} g</td><td>{html.escape(t).replace("★","<b class=st>★</b>")}</td></tr>' for g,t in its)
             nt=f'<div class="n">⚠ {notes[c["cod"]]}</div>' if c["cod"] in notes else ""
-            cards+=f'<div class="card" style="--c:{cores[n]}"><div class="h"><span class="cod">{c["cod"]}</span><span class="tot">{tot} g</span></div><div class="emb">{c["emb"]}</div><table>{rows}</table>{nt}</div>'
+            cards+=f'<div class="card" style="--c:{cores[c['lin']]}"><div class="h"><span class="cod">{c["cod"]}</span><span class="tot">{tot} g</span></div><div class="emb">{c["emb"]}</div><table>{rows}</table>{nt}</div>'
         body+=f'<div class="lin" style="background:{cores[n]}">{n.upper()}</div><div class="grid">{cards}</div>'
     pages.append(f'<section><div class="top"><span>MONTAGEM DE MARMITAS</span><span class="sub">atualizada em 05/12/2026 · montar tudo frio · conferir o peso total na balança</span></div>{body}</section>')
 doc=f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>

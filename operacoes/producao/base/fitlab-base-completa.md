@@ -117,6 +117,7 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **P5:** 120 g arroz branco · 2 massas de panqueca (80 g) · **120 g carne moída ao molho** · 20 g mussarela. Antes: 40 g de carne. Arroz e mussarela mantidos (a confirmar).
 - **P8:** conferida, sem mudança: 100 g arroz · 120 g iscas de frango · 40 g molho branco por cima do frango · 120 g feijão preto · 30 g couve com farofa.
 - L1 a L9, H1 e H2 conferidas pelo João: corretas.
+- **Mounjaro (G306), conferidas pelo João:** M01 80 g purê de batata · 120 g carne moída ao molho · **15 g mussarela por cima do purê** (antes 10 g queijo) · M02 80 g purê de moranga cabotiá · 120 g frango desfiado · M03 80 g purê de batata-doce · **120 g iscas de carne + 40 g do molho da própria carne** (160 g da preparação; antes 120 g no total) · M04 80 g purê de aipim · 120 g carne moída · M05 80 g arroz branco · 120 g frango teriyaki · M06 80 g arroz branco · 120 g strogonoff de carne · **60 g molho** (antes 80 g; total 260 g) · M07 80 g batata-doce assada · 120 g frango grelhado.
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -553,21 +554,21 @@ Rótulo: 120g batata-doce assada; 120g carne moída; 40g molho de tomate; 120g f
 |  | Purê de batata inglesa | 80 | 1080 | Batata inglesa crua descascada |
 |  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 
-Rótulo: 80g purê de batata; 120g carne moída ao molho; 10g queijo
+Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 
 **M02** · G306 · 200 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 80g purê de abóbora cabotiá | Purê de moranga cabotiá | 80 | 1350 | Moranga cabotiá com casca |
+| 80g purê de moranga cabotiá | Purê de moranga cabotiá | 80 | 1350 | Moranga cabotiá com casca |
 | 120g frango desfiado | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
 
-**M03** · G306 · 200 g de preparações
+**M03** · G306 · 240 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g purê de batata-doce | Purê de batata-doce | 80 | 1200 | Batata-doce crua descascada |
-| 120g iscas de carne ao molho | Iscas de carne ao molho de tomate | 120 | 1144 | Paleta bovina limpa |
+| 120g iscas de carne + 40g molho da carne | Iscas de carne ao molho de tomate | 160 | 1144 | Paleta bovina limpa |
 
 **M04** · G306 · 200 g de preparações
 
@@ -583,13 +584,13 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 10g queijo
 | 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 390 | Arroz branco cru |
 | 120g iscas de frango teriyaki | Frango teriyaki | 120 | 1350 | Filé de peito de frango cru |
 
-**M06** · G306 · 280 g de preparações
+**M06** · G306 · 260 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 390 | Arroz branco cru |
 | 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
-| 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 502 | Leite integral |
+| 60g molho de strogonoff | Molho de strogonoff (carne) | 60 | 502 | Leite integral |
 
 **M07** · G306 · 200 g de preparações
 
@@ -3128,7 +3129,7 @@ Tabela Código · Marmita · Dia · Precisa · Estoque · Imprimir. Imprimir = P
 
 - **Fonte de dados:** planilha *FitLab - Lista de Estoque e Calculadora.xlsx*: aba *Fatores de cocção* (preparação, categoria, insumo principal, cru g/kg, fator, origem), aba *Insumo por preparação* (todos os insumos por kg pronto) e aba *Histórico de fatores*. Cardápio em *FitLab - Cardapio Oficial.xlsx* e no sistema web (DADOS.marmitas).
 - **Cálculo:** para cada pedido (código × quantidade) soma-se, por preparação, `gramas por marmita × quantidade` = kg pronto. Cada preparação expande para insumos via *Insumo por preparação* (proporcional ao fator). Somam-se insumos por dia e por semana.
-- **Extras de montagem** (fora das preparações): L3 linhaça 2 g; H5, P5, P13 mussarela 20 g; P12 mussarela 20 g + mix de grãos 5 g; M01 mussarela 10 g; L2 manjericão e L9 linhaça (ver ficha).
+- **Extras de montagem** (fora das preparações): L3 linhaça 2 g; H5, P5, P13 mussarela 20 g; P12 mussarela 20 g + mix de grãos 5 g; M01 mussarela 15 g; L2 manjericão e L9 linhaça (ver ficha).
 - **Regras especiais:** P5 conta 2 massas por marmita (unidades). Couve +10%. L2 usa penne próprio (25 g seco/marmita). Strogonoff: 120 g de carne : 100 g de molho (P7/M06 usam 80 g de molho no rótulo). Feijão preto em tudo, exceto P3 e P14 (carioca).
 - **Geração dos PDFs:** HTML + wkhtmltopdf (A4), um módulo de semana por pedido (lista de dias com códigos e quantidades, almoço, rodapés, etiquetas e avisos), um script de produção, um de compras (com e sem desconto de estoque) e um de adesivos. Os scripts se perdem quando o ambiente reinicia: reconstruir a partir da planilha e deste documento.
 - **Ao corrigir um fator:** atualizar *Fatores de cocção* (cru e g/10 kg) e as linhas da preparação em *Insumo por preparação*, registrar em *Histórico de fatores*, atualizar a ficha técnica e o Resumo, recalcular os insumos das marmitas no sistema web.
