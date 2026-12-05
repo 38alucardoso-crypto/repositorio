@@ -21,5 +21,6 @@
 
 - Planilha "Ficha técnica e preço das marmitas – FitLab" no Google Drive (conta FitLab) e cópia em `financeiro/Ficha_tecnica_marmitas_FitLab.xlsx`.
 - Abas: Insumos (preço, fator de correção, índice de cocção) → Preparações (custo por kg pronto) → Marmitas (ficha em gramas) → Custos fixos (rateio por marmita) → Preço e lucro (margem desejada → preço sugerido; preço atual → lucro real).
-- Custos fixos informados em dez/26: R$ 16.570/mês + gás sugerido R$ 492; imposto 17%; máquina 1,8%; ~2.000 marmitas/mês.
-- Estimativas a confirmar: embalagem por marmita (R$ 2,00), pesto, shoyu, açúcar, farinha de mandioca, gramas do molho do H1, massa da panqueca do P5.
+- Custos fixos informados em dez/26: R$ 17.220/mês (com gás R$ 650); imposto 17%; máquina 1,8%; ~2.000 marmitas/mês.
+- Embalagem: marmita embalada R$ 1,40 + sacola R$ 0,72 para 10 marmitas = R$ 1,472 por marmita.
+- Estimativas a confirmar: pesto, shoyu, açúcar, farinha de mandioca, gramas do molho do H1, massa da panqueca do P5.
