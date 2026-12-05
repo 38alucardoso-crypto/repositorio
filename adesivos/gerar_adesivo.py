@@ -51,7 +51,7 @@ def load_bw(path, box_w, box_h, nearest=False):
     return img.point(lambda p: 0 if p < 128 else 255, "1")
 
 
-def render(nome, fab, val, logo, qr, dpi):
+def render(nome, fab, val, logo, qr, dpi, codigo="", peso=""):
     mm = lambda v: round(v * dpi / 25.4)
     W, H = mm(W_MM), mm(H_MM)
     im = Image.new("1", (W, H), 1)
@@ -98,30 +98,57 @@ def render(nome, fab, val, logo, qr, dpi):
     name_w = m + text_w - name_x
     top = m
 
-    # --- Rodapé: fabricado / validade ---
+    # --- Código da marmita (abaixo da logo) ---
     fl = font(FONT_REG, mm(2.3))
     fv = font(FONT_BOLD, mm(3.1))
     row_h = mm(3.9)
     foot_top = H - m - 2 * row_h
-    d.line([m, foot_top - mm(1.2), m + text_w, foot_top - mm(1.2)], fill=0, width=max(1, mm(0.25)))
+    if codigo:
+        code_top, code_bot = m + logo_h + mm(0.6), foot_top - mm(1.8)
+        for size in [x / 10 for x in range(50, 15, -1)]:
+            fk = font(FONT_BLACK, mm(size))
+            bb = d.textbbox((0, 0), codigo, font=fk)
+            if bb[2] - bb[0] <= logo_w + mm(1.2) and bb[3] - bb[1] <= code_bot - code_top:
+                break
+        cx = m + (logo_w - (bb[2] - bb[0])) / 2 - bb[0]
+        cy = code_top + ((code_bot - code_top) - (bb[3] - bb[1])) / 2 - bb[1]
+        d.text((cx, cy), codigo, font=fk, fill=0)
+
+    # --- Rodapé: fabricado / validade (em branco = linha para preencher) ---
+    lw = max(1, mm(0.25))
+    d.line([m, foot_top - mm(1.2), m + text_w, foot_top - mm(1.2)], fill=0, width=lw)
     for i, (lab, v) in enumerate([("FABRICADO", fab), ("VALIDADE", val)]):
         y = foot_top + i * row_h
         d.text((m, y + mm(0.6)), lab, font=fl, fill=0)
-        vw = d.textlength(v, font=fv)
-        d.text((m + text_w - vw, y), v, font=fv, fill=0)
+        if v:
+            vw = d.textlength(v, font=fv)
+            d.text((m + text_w - vw, y), v, font=fv, fill=0)
+        else:
+            x0 = m + d.textlength("FABRICADO", font=fl) + mm(1.5)
+            x1 = m + text_w
+            for frac in (0.3, 0.6):
+                d.text((x0 + (x1 - x0) * frac, y + mm(0.6)), "/", font=fl, fill=0)
+            d.line([x0, y + row_h - mm(0.6), x1, y + row_h - mm(0.6)], fill=0, width=lw)
 
-    # --- Nome da marmita (ajusta fonte para caber) ---
+    # --- Nome da marmita + peso total (ajusta fonte para caber) ---
     avail_h = foot_top - mm(1.8) - top
+    fp = font(FONT_BOLD, mm(2.4))
+    peso_txt = f"PESO TOTAL: {peso} g" if peso else "PESO TOTAL: ________ g"
+    peso_h = mm(2.4 * 1.25) if peso is not None else 0
+    name_h = avail_h - peso_h - mm(0.6)
     for size in [x / 10 for x in range(42, 17, -1)]:
         fn = font(FONT_BOLD, mm(size))
         lines = wrap(d, nome.upper(), fn, name_w)
         lh = mm(size * 1.15)
-        if len(lines) * lh <= avail_h and all(d.textlength(l, font=fn) <= name_w for l in lines):
+        if len(lines) * lh <= name_h and all(d.textlength(l, font=fn) <= name_w for l in lines):
             break
-    y = top + (avail_h - len(lines) * lh) / 2
+    block = len(lines) * lh + (mm(0.6) + peso_h if peso is not None else 0)
+    y = top + (avail_h - block) / 2
     for l in lines:
         d.text((name_x, y), l, font=fn, fill=0)
         y += lh
+    if peso is not None:
+        d.text((name_x, y + mm(0.6)), peso_txt, font=fp, fill=0)
     return im
 
 
@@ -130,29 +157,55 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")[:40]
 
 
+def salvar(itens, saida, logo, qr, nome_pdf):
+    """itens: lista de dicts com codigo, nome, peso, fab, val."""
+    os.makedirs(saida, exist_ok=True)
+    paginas = []
+    for it in itens:
+        base = os.path.join(saida, "_".join(filter(None, [slug(it["codigo"]), slug(it["nome"])])))
+        for dpi in (203, 300):
+            img = render(it["nome"], it["fab"], it["val"], logo, qr, dpi, it["codigo"], it["peso"])
+            img.save(f"{base}_{dpi}dpi.png", dpi=(dpi, dpi))
+            if dpi == 300:
+                paginas.append(img.convert("L"))
+        print(f"{base}_203dpi.png")
+    pdf = os.path.join(saida, nome_pdf)
+    paginas[0].save(pdf, resolution=300, save_all=True, append_images=paginas[1:])
+    print(pdf)
+
+
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     ap = argparse.ArgumentParser()
-    ap.add_argument("--nome", required=True)
-    ap.add_argument("--fabricado", required=True, help="dd/mm/aaaa")
+    ap.add_argument("--cardapio", help="CSV (codigo;nome;peso) para gerar todos de uma vez")
+    ap.add_argument("--nome")
+    ap.add_argument("--codigo", default="")
+    ap.add_argument("--peso", default=None, help="peso total em gramas")
+    ap.add_argument("--fabricado", default="", help="dd/mm/aaaa (vazio = deixa em branco)")
     ap.add_argument("--validade-dias", type=int, default=90)
     ap.add_argument("--logo", default=os.path.join(here, "assets", "logo.png"))
     ap.add_argument("--qr", default=os.path.join(here, "assets", "qrcode.png"))
     ap.add_argument("--saida", default=os.path.join(here, "saida"))
     a = ap.parse_args()
 
-    fab = datetime.datetime.strptime(a.fabricado, "%d/%m/%Y").date()
-    val = fab + datetime.timedelta(days=a.validade_dias)
-    f_fab, f_val = fab.strftime("%d/%m/%Y"), val.strftime("%d/%m/%Y")
-    os.makedirs(a.saida, exist_ok=True)
-    base = os.path.join(a.saida, slug(a.nome))
+    f_fab = f_val = ""
+    if a.fabricado:
+        fab = datetime.datetime.strptime(a.fabricado, "%d/%m/%Y").date()
+        f_fab = fab.strftime("%d/%m/%Y")
+        f_val = (fab + datetime.timedelta(days=a.validade_dias)).strftime("%d/%m/%Y")
 
-    for dpi in (203, 300):
-        img = render(a.nome, f_fab, f_val, a.logo, a.qr, dpi)
-        img.save(f"{base}_{dpi}dpi.png", dpi=(dpi, dpi))
-        if dpi == 300:
-            img.convert("L").save(f"{base}.pdf", resolution=dpi)
-    print(f"Fabricado {f_fab} | Validade {f_val}\n{base}_203dpi.png\n{base}_300dpi.png\n{base}.pdf")
+    if a.cardapio:
+        import csv
+        with open(a.cardapio, encoding="utf-8") as fh:
+            rows = list(csv.DictReader(fh, delimiter=";"))
+        itens = [dict(codigo=r["codigo"].strip(), nome=r["nome"].strip(),
+                      peso=(r.get("peso") or "").strip(), fab=f_fab, val=f_val) for r in rows]
+        salvar(itens, a.saida, a.logo, a.qr, "todos_os_adesivos.pdf")
+    else:
+        if not a.nome:
+            ap.error("informe --nome ou --cardapio")
+        it = dict(codigo=a.codigo, nome=a.nome, peso=a.peso, fab=f_fab, val=f_val)
+        salvar([it], a.saida, a.logo, a.qr, slug(a.codigo + " " + a.nome) + ".pdf")
 
 
 if __name__ == "__main__":

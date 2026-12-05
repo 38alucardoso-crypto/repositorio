@@ -1,15 +1,23 @@
 # Adesivos FitLab — 80 x 30 mm (L42 Pro)
 
-1. Coloque a logo em `assets/logo.png` e o QR Code em `assets/qrcode.png` (fundo branco ou transparente).
-2. Rode:
+Logo e QR Code ficam em `assets/` (`logo.png`, `qrcode.png`).
+
+## Cardápio inteiro
+Edite `cardapio.csv` (código;nome;peso em gramas — peso vazio = linha para preencher) e rode:
 
 ```bash
-python3 gerar_adesivo.py --nome "Nome da marmita" --fabricado 03/12/2026 --validade-dias 90
+python3 gerar_adesivo.py --cardapio cardapio.csv
 ```
 
-3. Na pasta `saida/` saem:
-   - `*_203dpi.png`: resolução nativa da L42 Pro (640 x 240 px, preto e branco puro). Use esta para importar no software da impressora.
-   - `*_300dpi.png`: versão em alta para outros programas.
-   - `*.pdf`: página exatamente 80 x 30 mm.
+Fabricado e validade saem em branco (com linhas). Para já imprimir as datas, acrescente `--fabricado 05/12/2026` (validade = +90 dias, ajuste com `--validade-dias`).
 
-Sem os arquivos de logo/QR, o gerador desenha espaços reservados.
+## Um adesivo só
+```bash
+python3 gerar_adesivo.py --codigo L1 --nome "Nome da marmita" --peso 350 --fabricado 03/12/2026
+```
+
+## Saídas (`saida/`)
+- `*_203dpi.png` — resolução nativa da L42 Pro (640 x 240 px), preto e branco puro. Use esta.
+- `*_300dpi.png` — versão em alta.
+- `todos_os_adesivos.pdf` — um adesivo por página, cada página com 80 x 30 mm.
+- `adesivos_203dpi.zip` — todos os PNG de 203 dpi juntos.
