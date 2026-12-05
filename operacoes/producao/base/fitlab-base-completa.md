@@ -118,6 +118,7 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **P8:** conferida, sem mudança: 100 g arroz · 120 g iscas de frango · 40 g molho branco por cima do frango · 120 g feijão preto · 30 g couve com farofa.
 - L1 a L9, H1 e H2 conferidas pelo João: corretas.
 - **Mounjaro (G306), conferidas pelo João:** M01 80 g purê de batata · 120 g carne moída ao molho · **15 g mussarela por cima do purê** (antes 10 g queijo) · M02 80 g purê de moranga cabotiá · 120 g frango desfiado · M03 80 g purê de batata-doce · **120 g iscas de carne + 40 g do molho da própria carne** (160 g da preparação; antes 120 g no total) · M04 80 g purê de aipim · 120 g carne moída · M05 80 g arroz branco · 120 g frango teriyaki · M06 80 g arroz branco · 120 g strogonoff de carne · **60 g molho** (antes 80 g; total 260 g) · M07 80 g batata-doce assada · 120 g frango grelhado.
+- **C1:** 300 g caldo (creme) de batata · 80 g carne de panela desfiada (380 g; antes 320 g de caldo). **C2:** 300 g caldo (creme) de moranga · 80 g frango desfiado (380 g; antes 320 g). O caldo leva mais água que o purê. Fator mantido (batata 513, moranga 810) até o João decidir se aplica a regra de "cerca de 20% menos que o purê" (batata 864, moranga 1.080).
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -602,18 +603,18 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 
 ### Linha Avulsas (2 códigos)
 
-**C1** · G302 · 400 g de preparações
+**C1** · G302 · 380 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 320g caldo de batata | Caldo (creme) de batata inglesa | 320 | 513 | Batata inglesa crua descascada |
+| 300g caldo de batata | Caldo (creme) de batata inglesa | 300 | 513 | Batata inglesa crua descascada |
 | 80g carne de panela desfiada | Carne de panela desfiada (paleta) | 80 | 1500 | Paleta bovina crua |
 
-**C2** · G302 · 400 g de preparações
+**C2** · G302 · 380 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 320g caldo de moranga | Caldo (creme) de moranga cabotiá | 320 | 810 | Moranga cabotiá com casca |
+| 300g caldo de moranga | Caldo (creme) de moranga cabotiá | 300 | 810 | Moranga cabotiá com casca |
 | 80g frango desfiado | Frango desfiado ao molho | 80 | 1078 | Peito de frango cru |
 
 ---
