@@ -16,3 +16,10 @@
 - Modelo: DRE do Marcelo Politi, arquivo "DRE FITLAB 2026".
 - Versão corrigida em 29/11/2026: ano ajustado para 2026, #REF! de fevereiro (retirada dos sócios), subtotais travados em 0 (marketing de novembro, retirada de fevereiro), royalties fora do subtotal, % com base errada, indicadores CMV/CMO/Prime Cost e totais de Salão/Deduções.
 - Só se preenchem as linhas de lançamento da coluna do mês (jan = D, fev = G, mar = J, abr = M, mai = P, jun = S, jul = V, ago = Y, set = AB, out = AE, nov = AH, dez = AK). % e totais são fórmulas.
+
+## Ficha técnica e preço das marmitas
+
+- Planilha "Ficha técnica e preço das marmitas – FitLab" no Google Drive (conta FitLab) e cópia em `financeiro/Ficha_tecnica_marmitas_FitLab.xlsx`.
+- Abas: Insumos (preço, fator de correção, índice de cocção) → Preparações (custo por kg pronto) → Marmitas (ficha em gramas) → Custos fixos (rateio por marmita) → Preço e lucro (margem desejada → preço sugerido; preço atual → lucro real).
+- Custos fixos informados em dez/26: R$ 16.570/mês + gás sugerido R$ 492; imposto 17%; máquina 1,8%; ~2.000 marmitas/mês.
+- Estimativas a confirmar: embalagem por marmita (R$ 2,00), pesto, shoyu, açúcar, farinha de mandioca, gramas do molho do H1, massa da panqueca do P5.
