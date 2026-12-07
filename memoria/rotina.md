@@ -20,3 +20,8 @@
 - O João trabalhava no Claude convencional com: planilha *Lista de Estoque e Calculadora* (fatores), *Cardápio Oficial*, *Ficha Técnica rev. 29*, *Fichas Personalizadas* e sistema web de adesivos. Tudo foi consolidado em `operacoes/producao/base/fitlab-base-completa.md`.
 - A cada produção ele manda o pedido (dia × código × quantidade, personalizadas, almoço) e quer de volta as folhas prontas.
 - Rotina fixa: contagem de adesivos toda sexta; pedido de frango toda quinta; pedido de frango e embalagens também na sexta.
+
+## Ajustes de fator vindos da produção real
+- O João informa depois de produzir o que faltou ou sobrou, e cada informação vira ajuste de fator, registrado no §5 da base.
+- 07/12/2026 (60 P14 · 50 L2): penne da L2 360 g/kg (36 g por marmita); feijão carioca 233 g/kg; molho branco 1.000 ml/kg.
+- Quando a conta der um fator fisicamente impossível (o pronto pesando mais do que os ingredientes que entram), não aplicar direto: apontar que o problema provável é a porção e propor um valor seguro.
