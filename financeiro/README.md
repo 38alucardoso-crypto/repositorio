@@ -24,4 +24,5 @@
 - Custos fixos informados em dez/26: R$ 17.220/mês (com gás R$ 650); imposto 17%; máquina 1,8%; ~2.000 marmitas/mês.
 - Embalagem: marmita embalada R$ 1,40 + sacola R$ 0,72 para 10 marmitas = R$ 1,472 por marmita.
 - Preços médios de venda (dez/26): R$ 25,56 a R$ 27,46 por marmita (H4 tilápia R$ 36,01). Margem mais apertada: H6 (3%), L2 e P7 (7%), P10 (9%) — todas com carne em iscas/panela.
-- Estimativas a confirmar: pesto, shoyu, açúcar, farinha de mandioca, gramas do molho do H1, massa da panqueca do P5.
+- Fichas conforme a folha de montagem de 05/12/2026: L1–L9, H1–H6, P1–P15, Mounjaro M01–M07 (pote G306) e caldos C1–C2.
+- Estimativas a confirmar: pesto, shoyu, açúcar, farinha de mandioca, aipim, linhaça, mix de grãos, pote G306, divisão do strogonoff da L6 (80 g frango + 40 g molho), ovo da panqueca (P5). Preços de venda de M01–M07 e C1–C2 ainda não informados.
