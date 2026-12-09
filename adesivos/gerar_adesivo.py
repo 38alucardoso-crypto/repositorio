@@ -178,6 +178,7 @@ def main():
     here = os.path.dirname(os.path.abspath(__file__))
     ap = argparse.ArgumentParser()
     ap.add_argument("--cardapio", help="CSV (codigo;nome;peso) para gerar todos de uma vez")
+    ap.add_argument("--codigos", help="códigos do cardápio separados por vírgula (ex.: P5,L1): um PDF por código")
     ap.add_argument("--nome")
     ap.add_argument("--codigo", default="")
     ap.add_argument("--peso", default=None, help="peso total em gramas")
@@ -193,6 +194,19 @@ def main():
         fab = datetime.datetime.strptime(a.fabricado, "%d/%m/%Y").date()
         f_fab = fab.strftime("%d/%m/%Y")
         f_val = (fab + datetime.timedelta(days=a.validade_dias)).strftime("%d/%m/%Y")
+
+    if a.codigos:
+        import csv, glob
+        with open(os.path.join(here, "cardapio.csv"), encoding="utf-8") as fh:
+            menu = {r["codigo"].strip().upper(): r for r in csv.DictReader(fh, delimiter=";")}
+        sufixo = "fab_" + (f_fab.replace("/", "-") if f_fab else "em_branco")
+        for c in [x.strip().upper() for x in a.codigos.split(",") if x.strip()]:
+            if c not in menu:
+                ap.error(f"código {c} não está no cardapio.csv")
+            r = menu[c]
+            it = dict(codigo=c, nome=r["nome"].strip(), peso=(r.get("peso") or "").strip(), fab=f_fab, val=f_val)
+            salvar([it], a.saida, a.logo, a.qr, f"{c}_{sufixo}.pdf")
+        return
 
     if a.cardapio:
         import csv

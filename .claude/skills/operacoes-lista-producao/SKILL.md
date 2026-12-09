@@ -5,7 +5,7 @@ description: Gera as folhas da semana de produção da FitLab (folha de produç�
 
 # Folhas da semana de produção · FitLab
 
-Uma tarefa, um resultado: o João manda o pedido da semana e recebe, prontas para imprimir em A4, as folhas de **produção**, **compras**, **montagem** e **adesivos**.
+Uma tarefa, um resultado: o João manda o pedido da semana e recebe, prontas para imprimir em A4, as folhas de **produção**, **compras**, **montagem** e **adesivos**, mais os **adesivos prontos para imprimir** de cada dia, já com a data de fabricação.
 
 ## Quando usar
 
@@ -67,6 +67,15 @@ Se faltar o dia de alguma personalizada, assuma um dia e **avise**.
    - Pelo menos 2 legumes por marmita. +10% de carne quando o pedido pedir.
    - O cardápio fixo **não** tem lista de montagem nova: vale a montagem de parede.
 7. **Adesivos** (§7.4): Código · Marmita · Dia · Precisa · Estoque · Imprimir.
+   - **Além da lista, gere os adesivos prontos (80 x 30 mm, L42 Pro)** de cada código do cardápio fixo, com a data de fabricação do dia em que ele é produzido e validade de 90 dias. Um PDF por código, por dia:
+     ```bash
+     python3 adesivos/gerar_adesivo.py --codigos P5,L1 --fabricado 10/12/2026 \
+         --saida operacoes/producao/semanas/AAAA-MM-DD/adesivos/quinta-10-12
+     ```
+   - Saem `CÓDIGO_fab_DD-MM-AAAA.pdf` (para imprimir) e os PNG de 203 dpi (para o BarTender).
+   - Nome e peso vêm de `adesivos/cardapio.csv`. Código novo ou peso alterado: atualize esse arquivo junto com o §3 da base.
+   - Personalizadas não entram: usam o adesivo genérico.
+   - **Anexe os PDFs dos adesivos na mesma resposta**, separados por dia, e diga a quantidade de cada um (a do pedido).
 8. **Gerar os arquivos:**
    - HTML em A4 convertido para PDF (Playwright/Chromium), em `operacoes/producao/semanas/AAAA-MM-DD/`.
    - Nomes: `producao.pdf`, `compras.pdf`, `montagem.pdf`, `adesivos.pdf`.
@@ -121,4 +130,4 @@ Conta de conferência: 50 L2 × 100 g de penne = 5,00 kg pronto. Pela regra pró
 2. **Não conecta em nada:** não puxa estoque nem vendas do sistema de gestão, não lê a planilha *Lista de Estoque e Calculadora* (usa a cópia em `fitlab-base-completa.md`) e não dá baixa de estoque nem de adesivos. O OK da cozinheira é marcado no papel.
 3. **Onde ainda erra:** nos fatores estimados (galeto, pappardelle, teriyaki novo, L7 e as fichas roxas) e nas pendências em aberto (porção real de penne da L2, gramas de molho da P7/M06, quantidades de manjericão e linhaça). A sugestão de pedido usa média de 7 dias e falha em semanas atípicas.
 
-Skill 1.0 · método Expert Integrado
+Skill 1.1 · método Expert Integrado (1.1: adesivos prontos por dia de produção)
