@@ -12,6 +12,7 @@ Objetivo principal: **vendas diretas no site**.
 | 02/12/2026 | [Check-up 2: 25/11 a 01/12](2026-12-02-checkup-2.md) |
 | 02/12/2026 | [Plano de dezembro (até 15/12)](2026-12-02-plano-dezembro.md) |
 | 05/12/2026 | [Check-up 3: 02 a 04/12](2026-12-05-checkup-3.md) |
+| 09/12/2026 | [Check-up 4: 02 a 08/12](2026-12-09-checkup-4.md) |
 
 ## Metas combinadas
 
