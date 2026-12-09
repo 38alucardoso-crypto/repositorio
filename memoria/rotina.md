@@ -36,3 +36,12 @@ Fatores novos (g cru por kg pronto), valendo para TODAS as marmitas que usam cad
 - Frango ao molho de laranja: 1275 → 1342 (L9)
 - Lentilha: 268 → 224 (L5, L9) · rendimento alto, conferir porção de 120 g
 - Feijão preto: 412,5 → 314 (todas com feijão preto) · substitui a estimativa de 30/11
+
+### 09/12/2026 · produção de quarta (40 H1 · 40 P10 · 40 P13)
+Saíram 40 H1, 46 P10 e 45 P13. Sobraram 500 g de molho branco, 1,5 kg de frango desfiado ao molho, 920 g de fusilli com brócolis e molho, 510 g de iscas aceboladas e 3,37 kg de carne moída ao molho.
+Fatores novos, valendo para TODAS as marmitas:
+- Fusilli: 391 → 310 g seco/kg (P10 e outras com fusilli) · conferir porção de 160 g
+- Brócolis branqueado: 1150 → 1040 g/kg
+- Purê de batata inglesa: 1080 → 960 g/kg (P13, M01 etc.)
+- Molho bechamel: 1000 → 944 ml de leite/kg
+Pendente: carne moída ao molho, frango desfiado ao molho e iscas de paleta. Pela folha, a perda de cozimento sairia de 0% a 12%, o que não acontece; falta o peso cru realmente usado.
