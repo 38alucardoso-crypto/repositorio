@@ -121,7 +121,7 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **C1:** 300 g caldo (creme) de batata · 80 g carne de panela desfiada (380 g; antes 320 g de caldo). **C2:** 300 g caldo (creme) de moranga · 80 g frango desfiado (380 g; antes 320 g). O caldo leva mais água que o purê. Fator mantido (batata 513, moranga 810) até o João decidir se aplica a regra de "cerca de 20% menos que o purê" (batata 864, moranga 1.080).
 - **Ajustes da produção real de 07/12/2026 (60 P14 · 50 L2):** penne da L2 250 → **360 g/kg** (36 g seco por marmita) · feijão carioca 330 → **233 g/kg** · molho branco 1.227 → **1.000 ml/kg**. Ver §5.
 - **Ajustes da produção real de 08/12/2026 (40 L8 · 40 L9 · 40 L7 → saíram 36 L8, 38 L9, 40 L7):** purê de moranga (e SG/SL) 1.350 → **1.133** · frango teriyaki 1.350 → **1.403** · arroz integral à primavera 337 → **374** · arroz branco 390 → **374** · frango ao molho de laranja 1.275 → **1.342** · lentilha 268 → **224** · feijão preto 412,5 → **314** (g de cru por kg pronto). Batata-doce assada e frango grelhado da L7 confirmados. Ver §5.
-- **Ajustes da produção real de 09/12/2026 (40 H1 · 40 P10 · 40 P13 → saíram 40 H1, 46 P10, 45 P13):** fusilli 391 → **310** · brócolis 1.150 → **1.040** · purê de batata 1.080 → **960** · bechamel 1.000 → **944** (g ou ml de cru por kg pronto). Carne moída ao molho, frango desfiado ao molho e iscas de paleta: aguardando o peso cru usado (a conta com a folha dá perda de cozimento impossível). Ver §5.
+- **Ajustes da produção real de 09/12/2026 (40 H1 · 40 P10 · 40 P13 → saíram 40 H1, 46 P10, 45 P13):** fusilli 391 → **310** · brócolis 1.150 → **1.040** · purê de batata 1.080 → **960** · bechamel 1.000 → **944** (g ou ml de cru por kg pronto). Iscas de paleta 1.430 → **1.138**. Carne moída ao molho e frango desfiado ao molho: fatores mantidos (cru usado foi o da folha; a sobra veio de molho a mais) e nova regra 6b de pesar o molho. Ver §5.
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -139,6 +139,7 @@ Regras da casa
  5. P8 = frango cremoso (120 g de iscas de frango + 40 g de molho branco). P5 = 2 massas de panqueca por marmita, contadas em UNIDADES (50 marmitas = 100
  massas), com 20 g de mussarela.
  6. Molho de tomate produzido: H1 40 g, H2 80 g, P11 80 g. Na P15 os 40 g de molho entram só no custo.
+ 6b. **Molho da carne moída e do frango desfiado (regra de 09/12/2026):** na panela vai SÓ o molho da linha ↳ da folha (400 g por kg de carne moída pronta; 230 g por kg de frango desfiado pronto), pesado. O molho de tomate da montagem (ex.: 40 g na H1) é outra linha e não entra na panela. Em 09/12 foi molho a mais na carne e no frango e sobraram 3,37 kg de carne moída ao molho e 1,5 kg de frango desfiado: o cru de carne e frango foi o da folha, então os fatores das proteínas ficaram iguais.
  7. Couve (com e sem farofa): sempre +10% na produção.
  8. Penne da L2: regra própria de 36 g de penne seco por marmita (1,8 kg para 50 L2, aferido em 07/12/2026), proporcional, com manjericão fresco misturado ao penne e ao molho branco (2 g
  por marmita, provisório). Pendente: confirmar a porção real.
@@ -191,7 +192,7 @@ Iscas de carne para strogonoff paleta bovina limpa em iscas 1.235 g 0.81 kg esti
 Iscas de filé mignon grelhadas filé mignon limpo. em iscas 1.330 g 0.75 kg estimado
 Iscas de frango aceboladas peito de frango cru 1.250 g 0.80 kg padrão
 Iscas de frango para strogonoff peito de frango cru 1.400 g 0.71 kg estimado
-Iscas de paleta grelhadas paleta bovina limpa. em iscas 1.430 g 0.70 kg padrão
+Iscas de paleta grelhadas paleta bovina limpa. em iscas 1.138 g 0.88 kg aferido
 Lasanha de carne carne moída crua 800 g 1.25 kg estimado
 Lombo suíno grelhado lombo suíno limpo 1.300 g 0.77 kg estimado
 Paleta de porco ao molho paleta de porco 1.430 g 0.70 kg estimado
@@ -319,7 +320,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 100g arroz integral à primavera | Arroz integral à primavera | 100 | 374 | Arroz integral cru |
-| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1430 | Paleta bovina limpa, em iscas |
+| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1138 | Paleta bovina limpa, em iscas |
 | 120g lentilha | Lentilha cozida | 120 | 224 | Lentilha crua |
 
 **L6** · G302 · 300 g de preparações
@@ -422,7 +423,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 |---|---|---|---|---|
 | 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
 | 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
-| 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1430 | Paleta bovina limpa, em iscas |
+| 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1138 | Paleta bovina limpa, em iscas |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
 
 **P2** · G302 · 360 g de preparações
@@ -500,7 +501,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 |---|---|---|---|---|
 | 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
 | 100g molho branco | Molho bechamel (molho branco) | 100 | 944 | Leite integral |
-| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1430 | Paleta bovina limpa, em iscas |
+| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1138 | Paleta bovina limpa, em iscas |
 | 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
 
 **P11** · G302 · 440 g de preparações
@@ -640,7 +641,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Feijão preto caseiro | Arroz e grãos | Feijão preto cru | 314 | 314 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. · antes: 412,5 g cru → 1 kg cozido · FR 2,42 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
 | Lentilha cozida | Arroz e grãos | Lentilha crua | 224 | 224 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. · antes: 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026)| FitLab (aferido em produção real, 09/2026) |
 | Sobrecoxa assada na air fryer (galeto) | Proteínas | Sobrecoxa desossada sem pele | 2000 | 2000 g cru por kg pronto · rende 0.50 kg por kg cru · aferido em produção real: 40 L1 pedidas, faltou para 10 (rendeu 30) (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
-| Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1430 | 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70 | FitLab |
+| Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1138 | 1.138 g cru por kg pronto · aferido em produção real (09/12/2026): 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). · antes: 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70| FitLab |
 | Frango crocante em cubos (empanado) | Proteínas | Filé de peito de frango cru | 1733 | 1733 g cru por kg pronto · rende 0.58 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 30 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Filé de frango à parmegiana (bife empanado) | Proteínas | Filé de peito de frango cru | 1677 | 1677 g cru por kg pronto · rende 0.60 kg por kg cru · aferido em produção real: 40 H5 pedidas, rendeu para 31 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Carne de panela desfiada (paleta) | Proteínas | Paleta bovina crua | 1500 | 1,5 kg crua → 1 kg desfiada · FC 0,67 | FitLab |
@@ -725,6 +726,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Carne moída ao molho de tomate | set/2026 | 1.300 g carne/kg | 1.170 g carne/kg (−10%) | Sobrava carne. Reduzida só a carne; molho, cebola e temperos mantidos. | 1170 |
 | Penne cozido | set/2026 | 450 g seco/kg | 685 g seco/kg | Lote para 35 L2 deu massa para 23. Depois revertido: o problema parecia ser porcionamento. | 451 |
 | Lentilha cozida | out/2026 | 415 g crua/kg | 268 g crua/kg | 1,743 kg crus renderam 6,5 kg. | 268 |
+| Iscas de paleta grelhadas | 09/12/2026 | 1430 g cru/kg | 1138 g cru/kg (-20%) | 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). | 1138 |
 | Fusilli cozido | 09/12/2026 | 391 g cru/kg | 310 g cru/kg (-21%) | 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. | 310 |
 | Brócolis branqueado | 09/12/2026 | 1150 g cru/kg | 1040 g cru/kg (-10%) | Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). | 1040 |
 | Purê de batata inglesa | 09/12/2026 | 1080 g cru/kg | 960 g cru/kg (-11%) | 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). | 960 |
@@ -1239,15 +1241,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Iscas de paleta grelhadas
 
-**Fator: 1.430 g de paleta bovina limpa. em iscas por 1 kg pronto · 1 kg cru rende 0.70 kg · perde 30%**
+**Fator: 1.138 g de paleta bovina limpa. em iscas por 1 kg pronto · 1 kg cru rende 0.88 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Paleta bovina limpa, cortada em iscas | 1,430 kg |
-| Cebola em pedaços | 85 g |
-| Alho amassado | 15 g |
-| Sal | 19 g |
-| Azeite para grelhar | 20 ml |
+| Paleta bovina limpa, cortada em iscas | 1,138 kg |
+| Cebola em pedaços | 67,6 g |
+| Alho amassado | 11,9 g |
+| Sal | 15,1 g |
+| Azeite para grelhar | 15,9 ml |
 
 **Tempos:** Panela de pressão: 15 minutos após pegar pressão Grelha final: 2–3 minutos em fogo alto, só para pegar cor
 
@@ -1258,6 +1260,9 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 5. Retirar e espalhar em assadeira para esfriar rapidamente.
 
 **Observações:** Paleta comprada já em iscas, já limpa. Perda de 30% aferida em produção real (FC 0,70). Grelhar em levas. Frigideira cheia solta água, a carne cozinha em vez de dourar e fica cinza. A grelha final é só cor e sabor. A carne já está cozida da pressão; excesso de frigideira resseca a fibra. Padronização de fator: a operação já registrou 1,4 kg e 1,43 kg para o mesmo corte. Este manual adota 1,43 kg → 1 kg (FC 0,70) para todas as marmitas com iscas. A paleta é comprada já limpa. O peso da lista de compras é o peso de entrada — não há fator de correção a aplicar sobre ele.
+
+**Histórico de ajustes:**
+- 09/12/2026: 1.430 → 1.138 g/kg (-20%) · 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). Todos os ingredientes proporcionais.
 
 #### Lasanha de carne
 

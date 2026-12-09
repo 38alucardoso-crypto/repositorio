@@ -44,4 +44,5 @@ Fatores novos, valendo para TODAS as marmitas:
 - Brócolis branqueado: 1150 → 1040 g/kg
 - Purê de batata inglesa: 1080 → 960 g/kg (P13, M01 etc.)
 - Molho bechamel: 1000 → 944 ml de leite/kg
-Pendente: carne moída ao molho, frango desfiado ao molho e iscas de paleta. Pela folha, a perda de cozimento sairia de 0% a 12%, o que não acontece; falta o peso cru realmente usado.
+- Iscas de paleta: 1430 → 1138 g/kg (cru usado foi o da folha)
+- Carne moída ao molho e frango desfiado ao molho: fatores mantidos. O João confirmou que o cru foi o da folha; a sobra veio de molho a mais. Regra nova: pesar o molho e pôr na panela só o da linha ↳; o molho de montagem (ex.: 40 g da H1) é separado.
