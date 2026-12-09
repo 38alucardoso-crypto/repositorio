@@ -25,3 +25,14 @@
 - O João informa depois de produzir o que faltou ou sobrou, e cada informação vira ajuste de fator, registrado no §5 da base.
 - 07/12/2026 (60 P14 · 50 L2): penne da L2 360 g/kg (36 g por marmita); feijão carioca 233 g/kg; molho branco 1.000 ml/kg.
 - Quando a conta der um fator fisicamente impossível (o pronto pesando mais do que os ingredientes que entram), não aplicar direto: apontar que o problema provável é a porção e propor um valor seguro.
+
+### 08/12/2026 · produção de terça (40 L8 · 40 L9 · 40 L7)
+Saíram 36 L8, 38 L9 e 40 L7. Sobraram 1,4 kg de purê de moranga, 300 g de teriyaki, 450 g de arroz branco, 1,17 kg de lentilha e 1,5 kg de feijão preto. Faltou o arroz integral à primavera (L8) e o frango ao molho de laranja (L9).
+Fatores novos (g cru por kg pronto), valendo para TODAS as marmitas que usam cada preparação:
+- Purê de moranga cabotiá (inclusive SG/SL): 1350 → 1133 (L1, L4, L8, P4, M02 e personalizadas)
+- Frango teriyaki: 1350 → 1403 (H2, L8, P4, M05)
+- Arroz integral à primavera: 337 → 374 (L5, L8)
+- Arroz branco soltinho: 390 → 374 (todas com arroz branco)
+- Frango ao molho de laranja: 1275 → 1342 (L9)
+- Lentilha: 268 → 224 (L5, L9) · rendimento alto, conferir porção de 120 g
+- Feijão preto: 412,5 → 314 (todas com feijão preto) · substitui a estimativa de 30/11
