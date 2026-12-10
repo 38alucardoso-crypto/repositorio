@@ -55,3 +55,6 @@ L2, L4, L5, H6, P1 e P14 (iscas de carne ou carne desfiada sem outro molho) leva
 
 ### 10/12/2026 · estoque mínimo por marmita
 Calculado com as vendas de 01/10 a 10/12 (~312 marmitas/semana): mínimo = venda semanal × 1,56 (9 dias + 20%). Tabela em operacoes/producao/estoque-minimo.md. Vai de 32 (P14) a 4-6 (Mounjaro e itens novos). Substitui o "mínimo 15 para todas" só depois do OK do João.
+
+### 10/12/2026 · semana de 14/12 e cliente nova
+Pedido da semana de 14/12 gerado com scripts/semana.py (pedido em semanas/2026-12-14/pedido.py): produção por dia com almoço da equipe no rodapé, montagem das personalizadas e compras no Trello (lista '🛒 Compras · semana 14/12'). Laura Aguilar é cliente nova (D1–D4, D2 2x/semana).

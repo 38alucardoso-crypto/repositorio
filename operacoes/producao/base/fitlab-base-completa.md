@@ -3852,6 +3852,14 @@ m G302.
 (embalagem G302 · adesivo genérico de personalizada · montar tudo frio)
 ```
 
+#### Laura Aguilar · 30 marmitas (D1 6, D2 12, D3 6, D4 6) · cliente nova em 14/12/2026
+
+Cardápio Fit Club (personalizado). D2 é 2x por semana, por isso 12 un (distribuição assumida: a confirmar). "100 g de legumes" = 50 g brócolis + 50 g cenoura cozida (assumido).
+- D1: 130 g iscas de carne aceboladas · 60 g arroz branco · 40 g ervilha · 100 g legumes (330 g)
+- D2: 100 g purê de moranga · 50 g brócolis · 50 g couve-flor · 130 g carne desfiada (330 g)
+- D3: 130 g frango grelhado · 80 g batata-doce · 40 g ervilha · 100 g legumes (350 g)
+- D4: 130 g carne moída · 60 g arroz branco · 80 g grão-de-bico · 100 g legumes (370 g)
+
 #### Duda Aguirre · 30 marmitas (DU1 8, DU2 8, DU3 7, DU4 7)
 
 **Atualização de 10/12/2026 (vale para os próximos pedidos):** DU1 = 90 g fusilli · 20 g molho branco · **130 g carne moída ao molho** · 50 g brócolis · 50 g cenoura (340 g). DU2 = 110 g arroz · 130 g strogonoff de frango · **100 g feijão preto** · 50 g repolho · 50 g milho (440 g). DU3 = 110 g arroz · **130 g iscas de carne grelhadas** · **100 g feijão preto** · 50 g cenoura · 50 g repolho (440 g). DU4 sem mudança.
