@@ -49,3 +49,6 @@ Fatores novos, valendo para TODAS as marmitas:
 
 ### 10/12/2026 · molho da própria carne
 L2, L4, L5, H6, P1 e P14 (iscas de carne ou carne desfiada sem outro molho) levam ~40 g do molho da própria carne por cima. Sem cálculo: só lembrete no rodapé da folha de produção do dia e linha na montagem de parede.
+
+### 10/12/2026 · massa de panqueca
+80 massas = 2 kg de farinha + 8 ovos + 2 L de água (por massa: 25 g farinha, 25 ml água, 0,1 ovo). Fator 300 → 625 g de farinha por kg pronto.

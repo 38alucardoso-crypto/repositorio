@@ -123,6 +123,7 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **Ajustes da produção real de 08/12/2026 (40 L8 · 40 L9 · 40 L7 → saíram 36 L8, 38 L9, 40 L7):** purê de moranga (e SG/SL) 1.350 → **1.133** · frango teriyaki 1.350 → **1.403** · arroz integral à primavera 337 → **374** · arroz branco 390 → **374** · frango ao molho de laranja 1.275 → **1.342** · lentilha 268 → **224** · feijão preto 412,5 → **314** (g de cru por kg pronto). Batata-doce assada e frango grelhado da L7 confirmados. Ver §5.
 - **Ajustes da produção real de 09/12/2026 (40 H1 · 40 P10 · 40 P13 → saíram 40 H1, 46 P10, 45 P13):** fusilli 391 → **310** · brócolis 1.150 → **1.040** · purê de batata 1.080 → **960** · bechamel 1.000 → **944** (g ou ml de cru por kg pronto). Iscas de paleta 1.430 → **1.138**. Carne moída ao molho e frango desfiado ao molho: fatores mantidos (cru usado foi o da folha; a sobra veio de molho a mais) e nova regra 6b de pesar o molho. Ver §5.
 - **10/12/2026:** L2, L4, L5, H6, P1 e P14 passam a levar ~40 g do molho da própria carne por cima (regra 6c). Só lembrete na produção e linha na montagem, sem cálculo.
+- **10/12/2026 · massa de panqueca (P5):** receita real 80 massas = 2 kg de farinha + 8 ovos + 2 L de água. Fator 300 → **625 g de farinha por kg** (25 g por massa). Amido e óleo na massa saíram da ficha; sal a confirmar.
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -220,7 +221,7 @@ Espaguete comum cozido espaguete seco 415 g 2.41 kg padrão
 Espaguete integral cozido espaguete integral seco 435 g 2.30 kg padrão
 Espaguete sem glúten cozido espaguete sem glúten seco 420 g 2.38 kg estimado
 Fusilli cozido fusilli seco 310 g 3.23 kg aferido
-Massa de panqueca (com água) farinha de trigo 300 g 3.33 kg padrão
+Massa de panqueca (com água) farinha de trigo 625 g 1.60 kg aferido
 Massa de panqueca sem glúten farinha de arroz 300 g 3.33 kg estimado
 Nhoque de batata-doce batata-doce crua descascada 700 g 1.43 kg aferido
 Pappardelle cozido pappardelle seco 900 g 1.11 kg aferido
@@ -457,7 +458,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 |  | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
-|  | Massa de panqueca (com água) | 80 | 300 | Farinha de trigo |
+|  | Massa de panqueca (com água) | 80 | 625 | Farinha de trigo |
 |  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 
 Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moída ao molho; 20g mussarela
@@ -634,7 +635,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Pappardelle cozido | Massas | Pappardelle seco | 900 | 900 g cru por kg pronto · rende 1.11 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 20 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Espaguete comum cozido | Massas | Espaguete seco | 415 | 400–430 g cru → 1 kg cozido · FR 2,40 (padrão de compra: 415 g) | FitLab |
 | Nhoque de batata-doce | Massas | Batata-doce crua descascada | 700 | 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026) | FitLab (aferido em produção real, 11/2026) |
-| Massa de panqueca (com água) | Massas | Farinha de trigo | 300 | Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g | FitLab |
+| Massa de panqueca (com água) | Massas | Farinha de trigo | 625 | 625 g cru por kg pronto · aferido em produção real (10/12/2026): Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 2 L de água (25 g de farinha, 25 ml de água e 0,1 ovo por massa de ~40 g). · antes: Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g| FitLab |
 | Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 374 | 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). · antes: 390 g cru → 1 kg cozido · FR 2,56| FitLab |
 | Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 374 | 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu só para 36 (foi o que travou a L8). · antes: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Risoto de alho-poró | Arroz e grãos | Arroz arbóreo cru | 240 | 240 g cru → 1 kg cozido · FR 4.17 · aferido em produção real: 1,2 kg crus renderam 5 kg — pedido 40 L4, deu para 50 (09/2026) | FitLab (aferido em produção real, 09/2026) |
@@ -728,6 +729,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Carne moída ao molho de tomate | set/2026 | 1.300 g carne/kg | 1.170 g carne/kg (−10%) | Sobrava carne. Reduzida só a carne; molho, cebola e temperos mantidos. | 1170 |
 | Penne cozido | set/2026 | 450 g seco/kg | 685 g seco/kg | Lote para 35 L2 deu massa para 23. Depois revertido: o problema parecia ser porcionamento. | 451 |
 | Lentilha cozida | out/2026 | 415 g crua/kg | 268 g crua/kg | 1,743 kg crus renderam 6,5 kg. | 268 |
+| Massa de panqueca (com água) | 10/12/2026 | 300 g farinha/kg | 625 g farinha/kg | Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 2 L de água (25 g de farinha, 25 ml de água e 0,1 ovo por massa de ~40 g). | 625 |
 | Iscas de paleta grelhadas | 09/12/2026 | 1430 g cru/kg | 1138 g cru/kg (-20%) | 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). | 1138 |
 | Fusilli cozido | 09/12/2026 | 391 g cru/kg | 310 g cru/kg (-21%) | 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. | 310 |
 | Brócolis branqueado | 09/12/2026 | 1150 g cru/kg | 1040 g cru/kg (-10%) | Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). | 1040 |
@@ -1841,25 +1843,27 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Massa de panqueca (com água)
 
-**Fator: 300 g de farinha de trigo por 1 kg pronto · 1 kg cru rende 3.33 kg · ganha 233%**
+**Fator: 625 g de farinha de trigo por 1 kg pronto · 80 massas = 2 kg de farinha + 8 ovos + 2 L de água (receita real da casa, 10/12/2026)**
 
-| Ingrediente | 1 kg pronto |
-|---|---|
-| Água em temperatura ambiente | 720 ml |
-| Ovos inteiros | 4 un |
-| Farinha de trigo | 300 g |
-| Amido de milho | 20 g |
-| Óleo ou manteiga derretida | 50 ml |
-| Sal | 6g |
+| Ingrediente | 1 kg pronto (25 massas) | Por massa (~40 g) | 80 massas |
+|---|---|---|---|
+| Farinha de trigo | 625 g | 25 g | 2 kg |
+| Água em temperatura ambiente | 625 ml | 25 ml | 2 L |
+| Ovos inteiros | 2,5 un | 0,1 un | 8 un |
+| Sal | 12 g | 0,5 g | 40 g (a confirmar) |
+| Óleo para untar a frigideira | a gosto | — | — |
 
 **Tempos:** Descanso da massa: 15–20 minutos Cada disco na frigideira: ≈ 1 min por lado
 
-1. Bater todos os ingredientes no liquidificador até a massa ficar completamente lisa.
+1. Bater farinha, água, ovos e sal no liquidificador até a massa ficar completamente lisa (80 massas: 2 kg de farinha, 2 L de água, 8 ovos).
 2. Deixar a massa descansar de 15 a 20 minutos antes de usar — isso hidrata a farinha e elimina bolhas.
 3. Untar levemente a frigideira antiaderente e fazer discos de 40 a 50 g cada.
 4. Empilhar os discos separados por papel-manteiga e deixar esfriar completamente antes do recheio.
 
-**Observações:** Na P5, contar em UNIDADES, não em peso: 2 massas de panqueca por marmita — 50 marmitas = 100 massas. Cada massa pesa cerca de 40 g. Os ovos são estruturais nesta receita. Como não há leite, são eles que seguram a massa no descongelamento. O amido de milho mantém a massa macia após descongelar — não substituir por farinha. Nunca rechear a panqueca quente. O vapor preso encharca o disco e ele rasga no reaquecimento.
+**Observações:** Na P5, contar em UNIDADES, não em peso: 2 massas de panqueca por marmita — 50 marmitas = 100 massas. Cada massa pesa cerca de 40 g. Os ovos são estruturais nesta receita. Como não há leite, são eles que seguram a massa no descongelamento. Nunca rechear a panqueca quente. O vapor preso encharca o disco e ele rasga no reaquecimento.
+
+**Histórico de ajustes:**
+- 10/12/2026: 300 → 625 g/kg (+108%) · Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 2 L de água (25 g de farinha, 25 ml de água e 0,1 ovo por massa de ~40 g). Todos os ingredientes proporcionais.
 
 #### Massa de panqueca sem glúten
 
