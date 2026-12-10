@@ -21,3 +21,11 @@ python3 gerar_adesivo.py --codigo L1 --nome "Nome da marmita" --peso 350 --fabri
 - `*_300dpi.png` — versão em alta.
 - `todos_os_adesivos.pdf` — um adesivo por página, cada página com 80 x 30 mm.
 - `adesivos_203dpi.zip` — todos os PNG de 203 dpi juntos.
+
+## Personalizadas (Fit Club)
+Sem QR Code, logo grande à esquerda, "FIT CLUB" no topo, código + ALMOÇO/JANTA. Lista em `personalizadas.csv` (codigo;nome;refeicao).
+
+```bash
+python3 gerar_personalizada.py                       # datas em branco
+python3 gerar_personalizada.py --codigos R1,R3 --fabricado 10/12/2026
+```
