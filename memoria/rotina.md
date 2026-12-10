@@ -52,3 +52,6 @@ L2, L4, L5, H6, P1 e P14 (iscas de carne ou carne desfiada sem outro molho) leva
 
 ### 10/12/2026 · massa de panqueca
 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (por massa: 25 g farinha, 37,5 ml água, 0,1 ovo). Fator 300 → 625 g de farinha por kg pronto.
+
+### 10/12/2026 · estoque mínimo por marmita
+Calculado com as vendas de 01/10 a 10/12 (~312 marmitas/semana): mínimo = venda semanal × 1,56 (9 dias + 20%). Tabela em operacoes/producao/estoque-minimo.md. Vai de 32 (P14) a 4-6 (Mounjaro e itens novos). Substitui o "mínimo 15 para todas" só depois do OK do João.
