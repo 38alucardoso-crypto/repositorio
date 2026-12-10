@@ -1,8 +1,6 @@
 """Gera produção + montagem (A4) de pedidos personalizados. Uso: python3 personalizada.py BASE OUTDIR"""
 import sys,os,html,math,re
 sys.path.insert(0,os.path.dirname(__file__)); import fichas
-BASE,OUT=sys.argv[1],sys.argv[2]; os.makedirs(OUT,exist_ok=True)
-F=fichas.load(BASE)
 SUGO="Molho de tomate natural (sugo)"
 # nome na folha -> (ficha, categoria)
 P={
@@ -17,6 +15,10 @@ P={
  "Batata rústica assada":("Batata rústica assada","CARBOIDRATOS"),
  "Aipim cozido em pedaços":("Aipim cozido em pedaços","CARBOIDRATOS"),
  "Iscas de paleta grelhadas":("Iscas de paleta grelhadas","PROTEÍNAS"),
+ "Iscas de carne aceboladas":("Iscas de carne aceboladas","PROTEÍNAS"),
+ "Carne de panela desfiada":("Carne de panela desfiada (paleta)","PROTEÍNAS"),
+ "Couve-flor branqueada":("Couve-flor branqueada","LEGUMES"),
+ "Grão-de-bico cozido":("Grão-de-bico cozido","LEGUMINOSAS E MOLHOS"),
  "Strogonoff de frango":("Strogonoff de frango","PROTEÍNAS"),
  "Carne moída ao molho de tomate":("Carne moída ao molho de tomate","PROTEÍNAS"),
  "Frango desfiado ao molho":("Frango desfiado ao molho","PROTEÍNAS"),
@@ -41,6 +43,12 @@ P={
  "Mussarela · montagem":(None,"LEGUMINOSAS E MOLHOS"),
 }
 CLI={
+"laura":{"nome":"LAURA AGUILAR","ref":"cardápio Fit Club · D2 2x por semana","obs":"Montar tudo frio · adesivo genérico · embalagem G302 · legumes cozidos, não grelhados · <b>100 g de legumes = 50 g brócolis + 50 g cenoura</b> (o cardápio não especifica).",
+ "itens":[
+ ("D1",6,"130 g de iscas de carne aceboladas com arroz branco, ervilha e legumes",[(130,"Iscas de carne aceboladas","iscas de carne aceboladas"),(60,"Arroz branco soltinho","arroz branco"),(40,"Ervilha (congelada)","ervilha"),(50,"Brócolis branqueado","brócolis"),(50,"Cenoura em cubos (cozida)","cenoura")]),
+ ("D2",12,"Purê de moranga com brócolis, couve-flor e carne desfiada (2x por semana)",[(100,"Purê de moranga cabotiá","purê de moranga"),(50,"Brócolis branqueado","brócolis"),(50,"Couve-flor branqueada","couve-flor"),(130,"Carne de panela desfiada","carne desfiada")]),
+ ("D3",6,"Frango grelhado com batata-doce, ervilha e legumes",[(130,"Bife de frango grelhado","frango grelhado"),(80,"Batata-doce assada","batata-doce"),(40,"Ervilha (congelada)","ervilha"),(50,"Brócolis branqueado","brócolis"),(50,"Cenoura em cubos (cozida)","cenoura")]),
+ ("D4",6,"Carne moída com arroz branco, grão-de-bico e legumes",[(130,"Carne moída ao molho de tomate","carne moída ao molho"),(60,"Arroz branco soltinho","arroz branco"),(80,"Grão-de-bico cozido","grão-de-bico"),(50,"Brócolis branqueado","brócolis"),(50,"Cenoura em cubos (cozida)","cenoura")])]},
 "duda":{"nome":"DUDA AGUIRRE","ref":"pedido de 16/11 com trocas de 10/12","obs":"Montar tudo frio · adesivo genérico · embalagem G302 · legumes cozidos, não grelhados · DU4: frango no fundo, purê por cima e mussarela sobre o purê.",
  "itens":[
  ("DU1",8,"Fusilli ao molho branco com carne moída, brócolis e cenoura",[(90,"Fusilli cozido","fusilli"),(20,"Molho bechamel (molho branco)","molho branco (sobre a massa)"),(130,"Carne moída ao molho de tomate","carne moída ao molho de tomate"),(50,"Brócolis branqueado","brócolis"),(50,"Cenoura em cubos (cozida)","cenoura")]),
@@ -63,13 +71,17 @@ CLI={
 }
 CRU={"Batata-doce assada":"batata-doce com casca","Aipim cozido em pedaços":"mandioca limpa congelada","Milho (congelado)":"milho congelado","Ervilha (congelada)":"ervilha congelada","Frango desfiado ao molho":"peito de frango","Frango grelhado (torradinho)":"filé de peito de frango","Bife de frango grelhado":"filé de peito de frango"}
 SUBN={"Frango desfiado ao molho":"frango desfiado","Carne moída ao molho de tomate":"carne moída"}
+def main(BASE,OUT,keys=None):
+    global F
+    os.makedirs(OUT,exist_ok=True); F=fichas.load(BASE)
+    for key in (keys or CLI): gera(key,CLI[key],OUT)
 def br(x): return f'{x:.2f}'.replace('.',',')
 def fk(x,u="g"):
     if u=="un": return f"{math.ceil(x)} un"
     return (f"{x/1000:.3f}".replace(".",",")+(" kg" if u=="g" else " L")) if x>=1000 else f"{round(x)} {u}"
 def curto(n): return re.sub(r'\b(cru|crua|seco|limpa?|com casca|descascada|já descascada|em cubos|em rodelas|em floretes.*|cortada.*|fatiado fino|e congelada|maduro|ou milho in natura congelados|in natura congelados)\b','',n.split('(')[0].lower()).replace(' ,','').strip(' ,')
 CSS=open(os.path.join(os.path.dirname(__file__),"semana_extra_0710.py")).read().split('CSS="""')[1].split('"""')[0]+"td{padding:3px 8px;font-size:16px}.sb td{font-size:14px}.hd{font-size:26px;padding:6px 14px}"
-for key,c in CLI.items():
+def gera(key,c,OUT):
     tot=sum(q for _,q,_,_ in c["itens"])
     prod={}
     for cod,q,_,its in c["itens"]:
@@ -104,3 +116,5 @@ for key,c in CLI.items():
     cards="".join(f'<div class=mt><div class=mh><span>{cod} · {c["nome"].split()[0].title()}</span><span>{q} un · {sum(g for g,_,_ in its)} g · G302</span></div><div class=md>{html.escape(t)}</div><table>'+"".join(f'<tr><td class=g>{g} g</td><td>{html.escape(l)}</td><td class=ok>☐</td></tr>' for g,_,l in its)+'</table></div>' for cod,q,t,its in c["itens"])
     pg2=f'<section><h1>{c["nome"]} · MONTAGEM</h1><div class=sub>{tot} marmitas · {faixa} · adesivo genérico · embalagem G302 · montar tudo frio</div>{cards}</section>'
     open(f"{OUT}/{key}.html","w").write(f'<!DOCTYPE html><html><head><meta charset=utf-8><style>{CSS}</style></head><body>{pg1}{pg2}</body></html>')
+
+if __name__=="__main__": main(sys.argv[1],sys.argv[2])
