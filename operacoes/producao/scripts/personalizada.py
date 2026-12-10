@@ -41,11 +41,11 @@ P={
  "Mussarela · montagem":(None,"LEGUMINOSAS E MOLHOS"),
 }
 CLI={
-"duda":{"nome":"DUDA AGUIRRE","ref":"último pedido: semana de 16/11/2026","obs":"Montar tudo frio · adesivo genérico · embalagem G302 · legumes cozidos, não grelhados · DU4: frango no fundo, purê por cima e mussarela sobre o purê.",
+"duda":{"nome":"DUDA AGUIRRE","ref":"pedido de 16/11 com trocas de 10/12","obs":"Montar tudo frio · adesivo genérico · embalagem G302 · legumes cozidos, não grelhados · DU4: frango no fundo, purê por cima e mussarela sobre o purê.",
  "itens":[
- ("DU1",8,"Fusilli ao molho branco com iscas de carne, brócolis e cenoura",[(90,"Fusilli cozido","fusilli"),(20,"Molho bechamel (molho branco)","molho branco (sobre a massa)"),(130,"Iscas de paleta grelhadas","iscas de carne grelhadas"),(50,"Brócolis branqueado","brócolis"),(50,"Cenoura em cubos (cozida)","cenoura")]),
- ("DU2",8,"Arroz com strogonoff de frango, repolho e milho",[(110,"Arroz branco soltinho","arroz branco"),(130,"Strogonoff de frango","strogonoff de frango"),(50,"Repolho refogado","repolho refogado"),(50,"Milho (congelado)","milho")]),
- ("DU3",7,"Arroz com carne moída ao molho, cenoura e repolho",[(110,"Arroz branco soltinho","arroz branco"),(130,"Carne moída ao molho de tomate","carne moída ao molho de tomate"),(50,"Cenoura em cubos (cozida)","cenoura"),(50,"Repolho refogado","repolho refogado")]),
+ ("DU1",8,"Fusilli ao molho branco com carne moída, brócolis e cenoura",[(90,"Fusilli cozido","fusilli"),(20,"Molho bechamel (molho branco)","molho branco (sobre a massa)"),(130,"Carne moída ao molho de tomate","carne moída ao molho de tomate"),(50,"Brócolis branqueado","brócolis"),(50,"Cenoura em cubos (cozida)","cenoura")]),
+ ("DU2",8,"Arroz com strogonoff de frango, feijão, repolho e milho",[(110,"Arroz branco soltinho","arroz branco"),(130,"Strogonoff de frango","strogonoff de frango"),(100,"Feijão preto caseiro","feijão preto"),(50,"Repolho refogado","repolho refogado"),(50,"Milho (congelado)","milho")]),
+ ("DU3",7,"Arroz com iscas de carne, feijão, cenoura e repolho",[(110,"Arroz branco soltinho","arroz branco"),(130,"Iscas de paleta grelhadas","iscas de carne grelhadas"),(100,"Feijão preto caseiro","feijão preto"),(50,"Cenoura em cubos (cozida)","cenoura"),(50,"Repolho refogado","repolho refogado")]),
  ("DU4",7,"Escondidinho de frango desfiado com purê de batata, brócolis e milho",[(130,"Frango desfiado ao molho","frango desfiado (fundo)"),(250,"Purê de batata inglesa","purê de batata (cobertura)"),(20,"Mussarela · montagem","mussarela (sobre o purê)"),(50,"Brócolis branqueado","brócolis"),(50,"Milho (congelado)","milho")])]},
 "rosa":{"nome":"ROSA","ref":"último pedido: montagem de 26/11/2026","obs":"Rosa: <b>mais sal em todas as preparações</b> · frango <b>torradinho</b> (grelhar mais tempo do primeiro lado) · peixe = filé de tilápia · montar tudo frio · adesivo genérico · G302.",
  "itens":[
@@ -68,7 +68,7 @@ def fk(x,u="g"):
     if u=="un": return f"{math.ceil(x)} un"
     return (f"{x/1000:.3f}".replace(".",",")+(" kg" if u=="g" else " L")) if x>=1000 else f"{round(x)} {u}"
 def curto(n): return re.sub(r'\b(cru|crua|seco|limpa?|com casca|descascada|já descascada|em cubos|em rodelas|em floretes.*|cortada.*|fatiado fino|e congelada|maduro|ou milho in natura congelados|in natura congelados)\b','',n.split('(')[0].lower()).replace(' ,','').strip(' ,')
-CSS=open(os.path.join(os.path.dirname(__file__),"semana_extra_0710.py")).read().split('CSS="""')[1].split('"""')[0]
+CSS=open(os.path.join(os.path.dirname(__file__),"semana_extra_0710.py")).read().split('CSS="""')[1].split('"""')[0]+"td{padding:3px 8px;font-size:16px}.sb td{font-size:14px}.hd{font-size:26px;padding:6px 14px}"
 for key,c in CLI.items():
     tot=sum(q for _,q,_,_ in c["itens"])
     prod={}

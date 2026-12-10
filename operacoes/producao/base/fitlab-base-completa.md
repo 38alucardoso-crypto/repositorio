@@ -3854,6 +3854,8 @@ m G302.
 
 #### Duda Aguirre · 30 marmitas (DU1 8, DU2 8, DU3 7, DU4 7)
 
+**Atualização de 10/12/2026 (vale para os próximos pedidos):** DU1 = 90 g fusilli · 20 g molho branco · **130 g carne moída ao molho** · 50 g brócolis · 50 g cenoura (340 g). DU2 = 110 g arroz · 130 g strogonoff de frango · **100 g feijão preto** · 50 g repolho · 50 g milho (440 g). DU3 = 110 g arroz · **130 g iscas de carne grelhadas** · **100 g feijão preto** · 50 g cenoura · 50 g repolho (440 g). DU4 sem mudança.
+
 Semana de 16/11/2026.
 
 Cabeçalho do PDF: DUDA AGUIRRE · 30 marmitas · 8 DU1 · 8 DU2 · 7 DU3 · 7 DU4
