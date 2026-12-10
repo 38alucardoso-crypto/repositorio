@@ -122,6 +122,7 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **Ajustes da produção real de 07/12/2026 (60 P14 · 50 L2):** penne da L2 250 → **360 g/kg** (36 g seco por marmita) · feijão carioca 330 → **233 g/kg** · molho branco 1.227 → **1.000 ml/kg**. Ver §5.
 - **Ajustes da produção real de 08/12/2026 (40 L8 · 40 L9 · 40 L7 → saíram 36 L8, 38 L9, 40 L7):** purê de moranga (e SG/SL) 1.350 → **1.133** · frango teriyaki 1.350 → **1.403** · arroz integral à primavera 337 → **374** · arroz branco 390 → **374** · frango ao molho de laranja 1.275 → **1.342** · lentilha 268 → **224** · feijão preto 412,5 → **314** (g de cru por kg pronto). Batata-doce assada e frango grelhado da L7 confirmados. Ver §5.
 - **Ajustes da produção real de 09/12/2026 (40 H1 · 40 P10 · 40 P13 → saíram 40 H1, 46 P10, 45 P13):** fusilli 391 → **310** · brócolis 1.150 → **1.040** · purê de batata 1.080 → **960** · bechamel 1.000 → **944** (g ou ml de cru por kg pronto). Iscas de paleta 1.430 → **1.138**. Carne moída ao molho e frango desfiado ao molho: fatores mantidos (cru usado foi o da folha; a sobra veio de molho a mais) e nova regra 6b de pesar o molho. Ver §5.
+- **10/12/2026:** L2, L4, L5, H6, P1 e P14 passam a levar ~40 g do molho da própria carne por cima (regra 6c). Só lembrete na produção e linha na montagem, sem cálculo.
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -140,6 +141,7 @@ Regras da casa
  massas), com 20 g de mussarela.
  6. Molho de tomate produzido: H1 40 g, H2 80 g, P11 80 g. Na P15 os 40 g de molho entram só no custo.
  6b. **Molho da carne moída e do frango desfiado (regra de 09/12/2026):** na panela vai SÓ o molho da linha ↳ da folha (400 g por kg de carne moída pronta; 230 g por kg de frango desfiado pronto), pesado. O molho de tomate da montagem (ex.: 40 g na H1) é outra linha e não entra na panela. Em 09/12 foi molho a mais na carne e no frango e sobraram 3,37 kg de carne moída ao molho e 1,5 kg de frango desfiado: o cru de carne e frango foi o da folha, então os fatores das proteínas ficaram iguais.
+ 6c. **Molho da própria carne (regra de 10/12/2026):** toda marmita com iscas de carne ou carne desfiada que não leva outro molho recebe cerca de 40 g do molho da própria carne por cima, na montagem: **L2, L4, L5, H6, P1 e P14**. Não se calcula (não entra em fator, compras nem peso do rótulo); na folha de produção vai como lembrete no rodapé do dia ("guardar o molho da carne para ...") e na montagem como "+40 g molho da própria carne". P10 (molho branco), P7/M06 (strogonoff), M03 (já tem 40 g de molho da carne) e C1 (caldo) ficam fora.
  7. Couve (com e sem farofa): sempre +10% na produção.
  8. Penne da L2: regra própria de 36 g de penne seco por marmita (1,8 kg para 50 L2, aferido em 07/12/2026), proporcional, com manjericão fresco misturado ao penne e ao molho branco (2 g
  por marmita, provisório). Pendente: confirmar a porção real.

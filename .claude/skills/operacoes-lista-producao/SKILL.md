@@ -55,6 +55,7 @@ Se faltar o dia de alguma personalizada, assuma um dia e **avise**.
    - Cabeçalho com o dia e o total de marmitas, e uma faixa com `qtd + código`.
    - Tabela **Preparação · Produzir (kg pronto) · Insumo cru · OK**, agrupada em CARBOIDRATOS / PROTEÍNAS / LEGUMES / LEGUMINOSAS E MOLHOS.
    - Preparação com molho, cebola ou farofa mostra o total e, embaixo, as partes (↳).
+   - Molho da própria carne: se o dia tiver L2, L4, L5, H6, P1 ou P14, escreva no RODAPÉ da folha do dia, em destaque: "⚠ Guardar o molho da carne para [códigos do dia] · cerca de 40 g por marmita". Não calcular nem pôr em compras. Na montagem, linha "+40 g molho da própria carne ★ por cima da carne".
    - Na carne moída ao molho e no frango desfiado ao molho, escreva na folha "⚠ pesar o molho: só o desta linha vai na panela" (molho a mais gerou sobra em 09/12).
    - Rodapé: observações, almoço em caixa grande e avisos em faixa laranja.
    - A coluna **OK** é o espaço da cozinheira.

@@ -46,3 +46,6 @@ Fatores novos, valendo para TODAS as marmitas:
 - Molho bechamel: 1000 → 944 ml de leite/kg
 - Iscas de paleta: 1430 → 1138 g/kg (cru usado foi o da folha)
 - Carne moída ao molho e frango desfiado ao molho: fatores mantidos. O João confirmou que o cru foi o da folha; a sobra veio de molho a mais. Regra nova: pesar o molho e pôr na panela só o da linha ↳; o molho de montagem (ex.: 40 g da H1) é separado.
+
+### 10/12/2026 · molho da própria carne
+L2, L4, L5, H6, P1 e P14 (iscas de carne ou carne desfiada sem outro molho) levam ~40 g do molho da própria carne por cima. Sem cálculo: só lembrete no rodapé da folha de produção do dia e linha na montagem de parede.
