@@ -58,3 +58,9 @@ Calculado com as vendas de 01/10 a 10/12 (~312 marmitas/semana): mínimo = venda
 
 ### 10/12/2026 · semana de 14/12 e cliente nova
 Pedido da semana de 14/12 gerado com scripts/semana.py (pedido em semanas/2026-12-14/pedido.py): produção por dia com almoço da equipe no rodapé, montagem das personalizadas e compras no Trello (lista '🛒 Compras · semana 14/12'). Laura Aguilar é cliente nova (D1–D4, D2 2x/semana).
+
+### 11/12/2026 · produção de sexta (40 P6 · 30 C2 · 50 P7)
+Saíram 40 P6, 25 C2 e 36 P7. Faltou batata sauté para 14 P7; a moranga do caldo precisou de +2 kg (9,78 kg) e mesmo assim saíram 25 C2.
+- Batata sauté (e SG/SL): 1200 → 1667 g de batata baby por kg (P7, P11)
+- Caldo de moranga: 810 → 1303 g de moranga por kg (C2)
+A folha e as compras da semana de 14/12 foram refeitas (P11 de terça usa batata sauté).

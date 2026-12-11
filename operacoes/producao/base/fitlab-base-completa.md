@@ -124,6 +124,7 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **Ajustes da produção real de 09/12/2026 (40 H1 · 40 P10 · 40 P13 → saíram 40 H1, 46 P10, 45 P13):** fusilli 391 → **310** · brócolis 1.150 → **1.040** · purê de batata 1.080 → **960** · bechamel 1.000 → **944** (g ou ml de cru por kg pronto). Iscas de paleta 1.430 → **1.138**. Carne moída ao molho e frango desfiado ao molho: fatores mantidos (cru usado foi o da folha; a sobra veio de molho a mais) e nova regra 6b de pesar o molho. Ver §5.
 - **10/12/2026:** L2, L4, L5, H6, P1 e P14 passam a levar ~40 g do molho da própria carne por cima (regra 6c). Só lembrete na produção e linha na montagem, sem cálculo.
 - **10/12/2026 · massa de panqueca (P5):** receita real 80 massas = 2 kg de farinha + 8 ovos + 3 L de água. Fator 300 → **625 g de farinha por kg** (25 g por massa). Amido e óleo na massa saíram da ficha; sal a confirmar.
+- **Ajustes da produção real de 11/12/2026 (40 P6 · 30 C2 · 50 P7 → saíram 40 P6, 25 C2, 36 P7):** batata sauté (e SG/SL) 1.200 → **1.667** g de batata baby por kg · caldo de moranga 810 → **1.303** g de moranga por kg. Ver §5.
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -231,14 +232,14 @@ Purês e legumes · 32
 Abobrinha refogada abobrinha crua 1.250 g 0.80 kg estimado
 Aipim cozido em pedaços mandioca limpa congelada 1.000 g 1.00 kg padrão
 Batata rústica assada batata inglesa crua com casca 1.400 g 0.71 kg padrão
-Batata sauté batata baby 1.200 g 0.83 kg padrão
-Batata sauté (SG/SL) batata baby 1.200 g 0.83 kg estimado
+Batata sauté batata baby 1.667 g 0.60 kg aferido
+Batata sauté (SG/SL) batata baby 1.667 g 0.60 kg aferido
 Batata-doce assada batata-doce crua com casca 1.470 g 0.68 kg estimado
 Berinjela refogada berinjela crua 1.400 g 0.71 kg estimado
 Beterraba cozida em cubos beterraba crua com casca 1.250 g 0.80 kg estimado
 Brócolis branqueado brócolis em floretes (já limpo) 1.040 g 0.96 kg aferido
 Caldo (creme) de batata inglesa batata inglesa crua descascada 513 g 1.95 kg aferido
-Caldo (creme) de moranga cabotiá moranga cabotiá com casca 810 g 1.23 kg aferido
+Caldo (creme) de moranga cabotiá moranga cabotiá com casca 1.303 g 0.77 kg aferido
 Cenoura grelhada em palito cenoura descascada 1.120 g 0.89 kg padrão
 Couve refogada (sem farofa) couve-manteiga crua 1.430 g 0.70 kg aferido
 Couve refogada com farofa couve-manteiga crua em maço 1.023 g 0.98 kg aferido
@@ -478,7 +479,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
 | 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
 | 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 502 | Leite integral |
-| 80g batata sauté | Batata sauté | 80 | 1200 | Batata baby |
+| 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
 
 **P8** · G302 · 410 g de preparações
 
@@ -514,7 +515,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
 | 80g molho de tomate | Molho de tomate natural (sugo) | 80 | 1400 | Tomate maduro |
 | 120g carne moída | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
-| 80g batata sauté | Batata sauté | 80 | 1200 | Batata baby |
+| 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
 
 **P12** · G302 · 420 g de preparações
 
@@ -621,7 +622,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 300g caldo de moranga | Caldo (creme) de moranga cabotiá | 300 | 810 | Moranga cabotiá com casca |
+| 300g caldo de moranga | Caldo (creme) de moranga cabotiá | 300 | 1303 | Moranga cabotiá com casca |
 | 80g frango desfiado | Frango desfiado ao molho | 80 | 1078 | Peito de frango cru |
 
 ---
@@ -664,7 +665,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 960 | 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Purê de aipim (mandioca) | Purês e legumes | Mandioca limpa e congelada | 1000 | 1 kg limpa e congelada → 1 kg de purê · FC 1,00 | FitLab |
 | Batata rústica assada | Purês e legumes | Batata inglesa crua com casca | 1400 | 1,4 kg crua com casca → 1 kg assada · FC 0,71 | FitLab |
-| Batata sauté | Purês e legumes | Batata baby | 1200 | 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque | FitLab |
+| Batata sauté | Purês e legumes | Batata baby | 1667 | 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. · antes: 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque| FitLab |
 | Cenoura grelhada em palito | Purês e legumes | Cenoura descascada | 1120 | 1,120 kg descascada → 1 kg grelhada · FC 0,89 | FitLab |
 | Vagem cozida | Purês e legumes | Vagem crua | 1000 | 500 g crua → 500 g cozida · FC 1,00 | FitLab (tempo: padrão técnico) |
 | Brócolis branqueado | Purês e legumes | Brócolis em floretes (já limpo) | 1040 | 1.040 g cru por kg pronto · aferido em produção real (09/12/2026): Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). · antes: 1,15 kg de floretes limpos → 1 kg branqueado · FC 0,87 · do maço inteiro: 1,38 kg brutos (FCorr 1,20)| FitLab (fator de correção 1,20 informado pela operação) |
@@ -686,7 +687,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Iscas de carne ao molho de tomate | Proteínas | Paleta bovina limpa | 1144 | 800 g de iscas grelhadas + 200 g de molho sugo = 1 kg · paleta crua 1,144 kg (FC 0,70) | Padrão (derivada das iscas da L2 + molho sugo da casa) |
 | Couve refogada (sem farofa) | Purês e legumes | Couve-manteiga crua | 1430 | 1,3 kg crua → 1 kg refogada · FC 0,77 · AJUSTE 10/2026: quantidades aumentadas em 10% (faltava em produção real) | FitLab (ajustado em produção real, 10/2026) |
 | Aipim cozido em pedaços | Purês e legumes | Mandioca limpa congelada | 1000 | 1 kg limpa congelada → 1 kg cozida · FC 1,00 | Padrão (derivada da ficha do purê de aipim) |
-| Caldo (creme) de moranga cabotiá | Purês e legumes | Moranga cabotiá com casca | 810 | 900 g com casca + 400 ml de água → 1 kg de creme (sem alho-poró) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
+| Caldo (creme) de moranga cabotiá | Purês e legumes | Moranga cabotiá com casca | 1303 | 1.303 g cru por kg pronto · aferido em produção real (11/12/2026): 30 C2 planejadas: com 7,78 kg de moranga + 2 kg de complemento (9,78 kg) saíram só 25 C2 (7,5 kg de caldo). O fator antigo pedia moranga de menos. · antes: 900 g com casca + 400 ml de água → 1 kg de creme (sem alho-poró) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Caldo (creme) de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 513 | 570 g descascada + 285 ml de água → 1 kg de creme (sem alho-poró) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
 | Tomate e cebola em rodelas | Purês e legumes | Tomate + cebola | 1000 | cru, sobre o filé · FC 1,00 | Padrão (gramagem arbitrada — a validar) |
 | Iscas de carne para strogonoff | Proteínas | Paleta bovina limpa, em iscas | 1235 | 1,235 kg de paleta em iscas → 1 kg pronto · FC 0,81 · ajustado em 30/11/2026 (P7: sobraram 1 kg de carne) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
@@ -715,7 +716,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Purê de batata (SG/SL) | Purês e legumes | Batata inglesa crua descascada | 1080 | 1080 g de batata inglesa crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Purê de moranga cabotiá (SG/SL) | Purês e legumes | Moranga cabotiá com casca | 1133 | 1.133 g cru por kg pronto · aferido em produção real (08/12/2026): Mesmo ajuste do purê de moranga comum (L8 de 08/12). · antes: 1350 g de moranga cabotiá com casca por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 | Purê de batata-doce (SG/SL) | Purês e legumes | Batata-doce crua descascada | 1200 | 1200 g de batata-doce crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
-| Batata sauté (SG/SL) | Purês e legumes | Batata baby | 1200 | 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
+| Batata sauté (SG/SL) | Purês e legumes | Batata baby | 1667 | 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): Mesmo ajuste da batata sauté comum (P7 de 11/12). · antes: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 
 ---
 ## 5. Histórico de ajustes de fator
@@ -729,6 +730,9 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Carne moída ao molho de tomate | set/2026 | 1.300 g carne/kg | 1.170 g carne/kg (−10%) | Sobrava carne. Reduzida só a carne; molho, cebola e temperos mantidos. | 1170 |
 | Penne cozido | set/2026 | 450 g seco/kg | 685 g seco/kg | Lote para 35 L2 deu massa para 23. Depois revertido: o problema parecia ser porcionamento. | 451 |
 | Lentilha cozida | out/2026 | 415 g crua/kg | 268 g crua/kg | 1,743 kg crus renderam 6,5 kg. | 268 |
+| Batata sauté | 11/12/2026 | 1200 g cru/kg | 1667 g cru/kg (+39%) | 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. | 1667 |
+| Batata sauté (SG/SL) | 11/12/2026 | 1200 g cru/kg | 1667 g cru/kg (+39%) | Mesmo ajuste da batata sauté comum (P7 de 11/12). | 1667 |
+| Caldo (creme) de moranga cabotiá | 11/12/2026 | 810 g cru/kg | 1303 g cru/kg (+61%) | 30 C2 planejadas: com 7,78 kg de moranga + 2 kg de complemento (9,78 kg) saíram só 25 C2 (7,5 kg de caldo). O fator antigo pedia moranga de menos. | 1303 |
 | Massa de panqueca (com água) | 10/12/2026 | 300 g farinha/kg | 625 g farinha/kg | Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). | 625 |
 | Iscas de paleta grelhadas | 09/12/2026 | 1430 g cru/kg | 1138 g cru/kg (-20%) | 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). | 1138 |
 | Fusilli cozido | 09/12/2026 | 391 g cru/kg | 310 g cru/kg (-21%) | 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. | 310 |
@@ -2052,15 +2056,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Batata sauté
 
-**Fator: 1.200 g de batata baby por 1 kg pronto · 1 kg cru rende 0.83 kg · perde 17%**
+**Fator: 1.667 g de batata baby por 1 kg pronto · 1 kg cru rende 0.60 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata baby (inteira ou em metades, com casca) | 1,200 kg |
-| Óleo de soja ou algodão | 20 ml |
-| Margarina com sal ou manteiga | 20 g |
-| Sal | 10 g |
-| Salsinha fresca picada | 15 g |
+| Batata baby (inteira ou em metades, com casca) | 1,667 kg |
+| Óleo de soja ou algodão | 27,8 ml |
+| Margarina com sal ou manteiga | 27,8 g |
+| Sal | 13,9 g |
+| Salsinha fresca picada | 20,8 g |
 
 **Tempos:** Fervura: até ficar al dente, ainda firme Salteado: 3–5 minutos até dourar
 
@@ -2073,16 +2077,19 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 **Observações:** Sempre feita com batata baby , usada com casca. Não substituir por batata inglesa comum. A batata sauté da casa é sempre feita com batata baby , usada com casca. Não substituir por batata inglesa comum — o corte, o ponto e o visual do prato mudam. A batata perde 15 a 20% do peso no processo: retém água na fervura, mas perde bastante umidade ao dourar na frigideira. Batata cozida demais desmancha na frigideira. O ponto da fervura é firme. Óleo + manteiga juntos: a manteiga sozinha queima antes de a batata dourar.
 
+**Histórico de ajustes:**
+- 11/12/2026: 1.200 → 1.667 g/kg (+39%) · 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. Todos os ingredientes proporcionais.
+
 #### Batata sauté (SG/SL)
 
-**Fator: 1.200 g de batata baby por 1 kg pronto · 1 kg cru rende 0.83 kg · perde 17%**
+**Fator: 1.667 g de batata baby por 1 kg pronto · 1 kg cru rende 0.60 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata baby | 1,200 kg |
-| Azeite | 40 ml |
-| Sal | 10 g |
-| Salsinha | 15 g |
+| Batata baby | 1,667 kg |
+| Azeite | 55,6 ml |
+| Sal | 13,9 g |
+| Salsinha | 20,8 g |
 
 **Tempos:** Forno ou frigideira até dourar
 
@@ -2091,6 +2098,9 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 3. Dourar em forno quente ou frigideira, sem margarina.
 
 **Observações:** VERSÃO SEM LÁCTEOS: só azeite. Dourado vem mais devagar sem a margarina. Registro: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido
+
+**Histórico de ajustes:**
+- 11/12/2026: 1.200 → 1.667 g/kg (+39%) · Mesmo ajuste da batata sauté comum (P7 de 11/12). Todos os ingredientes proporcionais.
 
 #### Batata-doce assada
 
@@ -2204,17 +2214,17 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Caldo (creme) de moranga cabotiá
 
-**Fator: 810 g de moranga cabotiá com casca por 1 kg pronto · 1 kg cru rende 1.23 kg · ganha 23%**
+**Fator: 1.303 g de moranga cabotiá com casca por 1 kg pronto · 1 kg cru rende 0.77 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Moranga cabotiá com casca | 810 g |
-| Água (ou caldo pronto, sem alho-poró) | 360 ml |
-| Cebola picada | 45 g |
-| Alho amassado | 9g |
-| Azeite | 13,5 ml |
-| Sal | 10,8 g |
-| Noz-moscada | 0,9 g |
+| Moranga cabotiá com casca | 1303 g |
+| Água (ou caldo pronto, sem alho-poró) | 579 ml |
+| Cebola picada | 72,4 g |
+| Alho amassado | 14,5 g |
+| Azeite | 21,7 ml |
+| Sal | 17,4 g |
+| Noz-moscada | 1,4 g |
 
 **Tempos:** Cozimento ≈ 20 min · mixer
 
@@ -2225,6 +2235,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Sai mais ralo que o ponto de servir: engrossa no freezer. Nunca embalar quente. Redução de 10% aplicada em set/2026.
 
 **Histórico de ajustes:**
+- 11/12/2026: 810 → 1.303 g/kg (+61%) · 30 C2 planejadas: com 7,78 kg de moranga + 2 kg de complemento (9,78 kg) saíram só 25 C2 (7,5 kg de caldo). O fator antigo pedia moranga de menos. Todos os ingredientes proporcionais.
 - set/2026: 100% → 90% (−10%) · Estavam sobrando. Tudo reduzido em 10%, inclusive manteiga, creme de leite, sal e água.
 
 #### Cenoura grelhada em palito
@@ -3388,14 +3399,14 @@ Personalizadas **nunca** entram na ficha oficial nem na planilha do cardápio. A
 - Creme de leite: 36.9 g por kg
 - Sal: 9 g por kg
 
-**Caldo (creme) de moranga cabotiá** · principal: Moranga cabotiá com casca · cru 810 g por kg pronto
-- Moranga cabotiá com casca: 810 g por kg
-- Água (ou caldo pronto, sem alho-poró): 360 ml por kg
-- Cebola picada: 45 g por kg
-- Alho amassado: 9 g por kg
-- Azeite: 13.5 ml por kg
-- Sal: 10.8 g por kg
-- Noz-moscada: 0.9 g por kg
+**Caldo (creme) de moranga cabotiá** · principal: Moranga cabotiá com casca · cru 1303 g por kg pronto
+- Moranga cabotiá com casca: 1303.0 g por kg
+- Água (ou caldo pronto, sem alho-poró): 579.1 ml por kg
+- Cebola picada: 72.4 g por kg
+- Alho amassado: 14.5 g por kg
+- Azeite: 21.7 ml por kg
+- Sal: 17.4 g por kg
+- Noz-moscada: 1.4 g por kg
 
 **Couve refogada (sem farofa)** · principal: Couve-manteiga crua · cru 1300 g por kg pronto
 - Couve-manteiga crua: 1300 g por kg
