@@ -21,4 +21,4 @@ DIAS=[
 # pedido do João em 11/12: +500 g na paleta da carne desfiada
 AJUSTE_COMPRAS={("CARNES","Paleta para carne desfiada (peça, cortar em cubos grandes)","g",1):500}
 # estoque informado em 11/12 (abatido das compras)
-ESTOQUE={"Mussarela":500,"Manteiga / margarina":1000,"Vinagre":5000,"Feijão carioca":400,"Açúcar mascavo":1000,"Arroz integral":1000,"Pappardelle":600,"Fusilli":1500,"Leite integral":4000,"Farinha panko":1000,"Lentilha":800,"Feijão preto":2500}
+ESTOQUE={"Mussarela":500,"Manteiga / margarina":1000,"Vinagre":5000,"Feijão carioca":400,"Açúcar mascavo":500,"Arroz integral":1000,"Pappardelle":600,"Fusilli":1500,"Leite integral":4000,"Farinha panko":1000,"Lentilha":800,"Feijão preto":2500}
