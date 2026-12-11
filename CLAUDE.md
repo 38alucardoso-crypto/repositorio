@@ -13,6 +13,8 @@ FitLab: marmitas congeladas saudáveis para pessoas de 30 a 60 anos, com rotina 
 - Folhas geradas a cada semana: `operacoes/producao/semanas/AAAA-MM-DD/`
 - Rotina e aprendizados: `memoria/rotina.md`
 - Skills de operações (feitas e próximas): `operacoes/README.md`
+- Skills de marketing e vídeo: `marketing/README.md` (kit de vídeo em `marketing/video/kit/`, links das ferramentas em `marketing/video/FERRAMENTAS.md`)
+- Diagnóstico da calculadora (por área, em horas): `memoria/diagnostico-calculadora.md`
 
 ## Ferramentas que o dono usa
 - Trello: quadro "01 - Fit Lab." (listas de compras vão para lá, separadas em Carnes / Hortifrúti / Temperos / Restante)
