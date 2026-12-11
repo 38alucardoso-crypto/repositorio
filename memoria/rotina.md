@@ -25,3 +25,36 @@
 - O João informa depois de produzir o que faltou ou sobrou, e cada informação vira ajuste de fator, registrado no §5 da base.
 - 07/12/2026 (60 P14 · 50 L2): penne da L2 360 g/kg (36 g por marmita); feijão carioca 233 g/kg; molho branco 1.000 ml/kg.
 - Quando a conta der um fator fisicamente impossível (o pronto pesando mais do que os ingredientes que entram), não aplicar direto: apontar que o problema provável é a porção e propor um valor seguro.
+
+### 08/12/2026 · produção de terça (40 L8 · 40 L9 · 40 L7)
+Saíram 36 L8, 38 L9 e 40 L7. Sobraram 1,4 kg de purê de moranga, 300 g de teriyaki, 450 g de arroz branco, 1,17 kg de lentilha e 1,5 kg de feijão preto. Faltou o arroz integral à primavera (L8) e o frango ao molho de laranja (L9).
+Fatores novos (g cru por kg pronto), valendo para TODAS as marmitas que usam cada preparação:
+- Purê de moranga cabotiá (inclusive SG/SL): 1350 → 1133 (L1, L4, L8, P4, M02 e personalizadas)
+- Frango teriyaki: 1350 → 1403 (H2, L8, P4, M05)
+- Arroz integral à primavera: 337 → 374 (L5, L8)
+- Arroz branco soltinho: 390 → 374 (todas com arroz branco)
+- Frango ao molho de laranja: 1275 → 1342 (L9)
+- Lentilha: 268 → 224 (L5, L9) · rendimento alto, conferir porção de 120 g
+- Feijão preto: 412,5 → 314 (todas com feijão preto) · substitui a estimativa de 30/11
+
+### 09/12/2026 · produção de quarta (40 H1 · 40 P10 · 40 P13)
+Saíram 40 H1, 46 P10 e 45 P13. Sobraram 500 g de molho branco, 1,5 kg de frango desfiado ao molho, 920 g de fusilli com brócolis e molho, 510 g de iscas aceboladas e 3,37 kg de carne moída ao molho.
+Fatores novos, valendo para TODAS as marmitas:
+- Fusilli: 391 → 310 g seco/kg (P10 e outras com fusilli) · conferir porção de 160 g
+- Brócolis branqueado: 1150 → 1040 g/kg
+- Purê de batata inglesa: 1080 → 960 g/kg (P13, M01 etc.)
+- Molho bechamel: 1000 → 944 ml de leite/kg
+- Iscas de paleta: 1430 → 1138 g/kg (cru usado foi o da folha)
+- Carne moída ao molho e frango desfiado ao molho: fatores mantidos. O João confirmou que o cru foi o da folha; a sobra veio de molho a mais. Regra nova: pesar o molho e pôr na panela só o da linha ↳; o molho de montagem (ex.: 40 g da H1) é separado.
+
+### 10/12/2026 · molho da própria carne
+L2, L4, L5, H6, P1 e P14 (iscas de carne ou carne desfiada sem outro molho) levam ~40 g do molho da própria carne por cima. Sem cálculo: só lembrete no rodapé da folha de produção do dia e linha na montagem de parede.
+
+### 10/12/2026 · massa de panqueca
+80 massas = 2 kg de farinha + 8 ovos + 3 L de água (por massa: 25 g farinha, 37,5 ml água, 0,1 ovo). Fator 300 → 625 g de farinha por kg pronto.
+
+### 10/12/2026 · estoque mínimo por marmita
+Calculado com as vendas de 01/10 a 10/12 (~312 marmitas/semana): mínimo = venda semanal × 1,56 (9 dias + 20%). Tabela em operacoes/producao/estoque-minimo.md. Vai de 32 (P14) a 4-6 (Mounjaro e itens novos). Substitui o "mínimo 15 para todas" só depois do OK do João.
+
+### 10/12/2026 · semana de 14/12 e cliente nova
+Pedido da semana de 14/12 gerado com scripts/semana.py (pedido em semanas/2026-12-14/pedido.py): produção por dia com almoço da equipe no rodapé, montagem das personalizadas e compras no Trello (lista '🛒 Compras · semana 14/12'). Laura Aguilar é cliente nova (D1–D4, D2 2x/semana).

@@ -120,6 +120,10 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **Mounjaro (G306), conferidas pelo João:** M01 80 g purê de batata · 120 g carne moída ao molho · **15 g mussarela por cima do purê** (antes 10 g queijo) · M02 80 g purê de moranga cabotiá · 120 g frango desfiado · M03 80 g purê de batata-doce · **120 g iscas de carne + 40 g do molho da própria carne** (160 g da preparação; antes 120 g no total) · M04 80 g purê de aipim · 120 g carne moída · M05 80 g arroz branco · 120 g frango teriyaki · M06 80 g arroz branco · 120 g strogonoff de carne · **60 g molho** (antes 80 g; total 260 g) · M07 80 g batata-doce assada · 120 g frango grelhado.
 - **C1:** 300 g caldo (creme) de batata · 80 g carne de panela desfiada (380 g; antes 320 g de caldo). **C2:** 300 g caldo (creme) de moranga · 80 g frango desfiado (380 g; antes 320 g). O caldo leva mais água que o purê. Fator mantido (batata 513, moranga 810) até o João decidir se aplica a regra de "cerca de 20% menos que o purê" (batata 864, moranga 1.080).
 - **Ajustes da produção real de 07/12/2026 (60 P14 · 50 L2):** penne da L2 250 → **360 g/kg** (36 g seco por marmita) · feijão carioca 330 → **233 g/kg** · molho branco 1.227 → **1.000 ml/kg**. Ver §5.
+- **Ajustes da produção real de 08/12/2026 (40 L8 · 40 L9 · 40 L7 → saíram 36 L8, 38 L9, 40 L7):** purê de moranga (e SG/SL) 1.350 → **1.133** · frango teriyaki 1.350 → **1.403** · arroz integral à primavera 337 → **374** · arroz branco 390 → **374** · frango ao molho de laranja 1.275 → **1.342** · lentilha 268 → **224** · feijão preto 412,5 → **314** (g de cru por kg pronto). Batata-doce assada e frango grelhado da L7 confirmados. Ver §5.
+- **Ajustes da produção real de 09/12/2026 (40 H1 · 40 P10 · 40 P13 → saíram 40 H1, 46 P10, 45 P13):** fusilli 391 → **310** · brócolis 1.150 → **1.040** · purê de batata 1.080 → **960** · bechamel 1.000 → **944** (g ou ml de cru por kg pronto). Iscas de paleta 1.430 → **1.138**. Carne moída ao molho e frango desfiado ao molho: fatores mantidos (cru usado foi o da folha; a sobra veio de molho a mais) e nova regra 6b de pesar o molho. Ver §5.
+- **10/12/2026:** L2, L4, L5, H6, P1 e P14 passam a levar ~40 g do molho da própria carne por cima (regra 6c). Só lembrete na produção e linha na montagem, sem cálculo.
+- **10/12/2026 · massa de panqueca (P5):** receita real 80 massas = 2 kg de farinha + 8 ovos + 3 L de água. Fator 300 → **625 g de farinha por kg** (25 g por massa). Amido e óleo na massa saíram da ficha; sal a confirmar.
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -137,6 +141,8 @@ Regras da casa
  5. P8 = frango cremoso (120 g de iscas de frango + 40 g de molho branco). P5 = 2 massas de panqueca por marmita, contadas em UNIDADES (50 marmitas = 100
  massas), com 20 g de mussarela.
  6. Molho de tomate produzido: H1 40 g, H2 80 g, P11 80 g. Na P15 os 40 g de molho entram só no custo.
+ 6b. **Molho da carne moída e do frango desfiado (regra de 09/12/2026):** na panela vai SÓ o molho da linha ↳ da folha (400 g por kg de carne moída pronta; 230 g por kg de frango desfiado pronto), pesado. O molho de tomate da montagem (ex.: 40 g na H1) é outra linha e não entra na panela. Em 09/12 foi molho a mais na carne e no frango e sobraram 3,37 kg de carne moída ao molho e 1,5 kg de frango desfiado: o cru de carne e frango foi o da folha, então os fatores das proteínas ficaram iguais.
+ 6c. **Molho da própria carne (regra de 10/12/2026):** toda marmita com iscas de carne ou carne desfiada que não leva outro molho recebe cerca de 40 g do molho da própria carne por cima, na montagem: **L2, L4, L5, H6, P1 e P14**. Não se calcula (não entra em fator, compras nem peso do rótulo); na folha de produção vai como lembrete no rodapé do dia ("guardar o molho da carne para ...") e na montagem como "+40 g molho da própria carne". P10 (molho branco), P7/M06 (strogonoff), M03 (já tem 40 g de molho da carne) e C1 (caldo) ficam fora.
  7. Couve (com e sem farofa): sempre +10% na produção.
  8. Penne da L2: regra própria de 36 g de penne seco por marmita (1,8 kg para 50 L2, aferido em 07/12/2026), proporcional, com manjericão fresco misturado ao penne e ao molho branco (2 g
  por marmita, provisório). Pendente: confirmar a porção real.
@@ -176,11 +182,11 @@ Carne de panela desfiada (paleta) paleta bovina crua 1.500 g 0.67 kg padrão
 Carne moída ao molho de tomate carne moída crua 1.170 g 0.85 kg aferido
 Carne moída light ao molho patinho ou coxão-mole moído (magro) 1.300 g 0.77 kg padrão
 Filé de frango à parmegiana (bife empanado) filé de peito de frango cru 1.677 g 0.60 kg aferido
-Frango ao molho de laranja filé de peito de frango cru 1.275 g 0.78 kg estimado
+Frango ao molho de laranja filé de peito de frango cru 1.342 g 0.75 kg aferido
 Frango crocante em cubos (empanado) filé de peito de frango cru 1.733 g 0.58 kg aferido
 Frango desfiado ao molho peito de frango cru 1.078 g 0.93 kg aferido
 Frango grelhado em cubos (com salmoura) filé de peito de frango cru 1.875 g 0.53 kg estimado
-Frango teriyaki filé de peito de frango cru 1.350 g 0.74 kg padrão
+Frango teriyaki filé de peito de frango cru 1.403 g 0.71 kg aferido
 Iscas de alcatra aceboladas alcatra limpa. em iscas 1.250 g 0.80 kg estimado
 Iscas de alcatra grelhadas alcatra limpa. em iscas 1.430 g 0.70 kg estimado
 Iscas de carne aceboladas paleta bovina limpa 1.250 g 0.80 kg padrão
@@ -189,7 +195,7 @@ Iscas de carne para strogonoff paleta bovina limpa em iscas 1.235 g 0.81 kg esti
 Iscas de filé mignon grelhadas filé mignon limpo. em iscas 1.330 g 0.75 kg estimado
 Iscas de frango aceboladas peito de frango cru 1.250 g 0.80 kg padrão
 Iscas de frango para strogonoff peito de frango cru 1.400 g 0.71 kg estimado
-Iscas de paleta grelhadas paleta bovina limpa. em iscas 1.430 g 0.70 kg padrão
+Iscas de paleta grelhadas paleta bovina limpa. em iscas 1.138 g 0.88 kg aferido
 Lasanha de carne carne moída crua 800 g 1.25 kg estimado
 Lombo suíno grelhado lombo suíno limpo 1.300 g 0.77 kg estimado
 Paleta de porco ao molho paleta de porco 1.430 g 0.70 kg estimado
@@ -200,13 +206,13 @@ Strogonoff de carne paleta bovina limpa em iscas 674 g 1.48 kg estimado
 Strogonoff de frango peito de frango cru em cubos 764 g 1.31 kg aferido
 Tilápia grelhada filé de tilápia cru 1.400 g 0.71 kg padrão
 Arroz e grãos · 10
-Arroz branco soltinho (método massa) arroz branco cru 390 g 2.56 kg padrão
+Arroz branco soltinho (método massa) arroz branco cru 374 g 2.67 kg aferido
 Arroz integral cozido arroz integral cru 333 g 3.00 kg estimado
-Arroz integral à primavera arroz integral cru 337 g 2.97 kg aferido
+Arroz integral à primavera arroz integral cru 374 g 2.67 kg aferido
 Feijão carioca caseiro feijão carioca cru 233 g 4.29 kg aferido
-Feijão preto caseiro feijão preto cru 412 g 2.43 kg estimado
+Feijão preto caseiro feijão preto cru 314 g 3.18 kg aferido
 Grão-de-bico cozido grão-de-bico cru 380 g 2.63 kg estimado
-Lentilha cozida lentilha crua 268 g 3.73 kg aferido
+Lentilha cozida lentilha crua 224 g 4.46 kg aferido
 Polenta cremosa firme fubá 170 g 5.88 kg estimado
 Risoto de alho-poró arroz arbóreo cru 240 g 4.17 kg aferido
 Risoto de moranga cabotiá arroz arbóreo cru 255 g 3.92 kg aferido
@@ -214,8 +220,8 @@ Massas · 10
 Espaguete comum cozido espaguete seco 415 g 2.41 kg padrão
 Espaguete integral cozido espaguete integral seco 435 g 2.30 kg padrão
 Espaguete sem glúten cozido espaguete sem glúten seco 420 g 2.38 kg estimado
-Fusilli cozido fusilli seco 391 g 2.56 kg aferido
-Massa de panqueca (com água) farinha de trigo 300 g 3.33 kg padrão
+Fusilli cozido fusilli seco 310 g 3.23 kg aferido
+Massa de panqueca (com água) farinha de trigo 625 g 1.60 kg aferido
 Massa de panqueca sem glúten farinha de arroz 300 g 3.33 kg estimado
 Nhoque de batata-doce batata-doce crua descascada 700 g 1.43 kg aferido
 Pappardelle cozido pappardelle seco 900 g 1.11 kg aferido
@@ -230,7 +236,7 @@ Batata sauté (SG/SL) batata baby 1.200 g 0.83 kg estimado
 Batata-doce assada batata-doce crua com casca 1.470 g 0.68 kg estimado
 Berinjela refogada berinjela crua 1.400 g 0.71 kg estimado
 Beterraba cozida em cubos beterraba crua com casca 1.250 g 0.80 kg estimado
-Brócolis branqueado brócolis em floretes (já limpo) 1.150 g 0.87 kg padrão
+Brócolis branqueado brócolis em floretes (já limpo) 1.040 g 0.96 kg aferido
 Caldo (creme) de batata inglesa batata inglesa crua descascada 513 g 1.95 kg aferido
 Caldo (creme) de moranga cabotiá moranga cabotiá com casca 810 g 1.23 kg aferido
 Cenoura grelhada em palito cenoura descascada 1.120 g 0.89 kg padrão
@@ -243,12 +249,12 @@ Pimentão e cebola grelhados pimentão e cebola crus limpos 1.250 g 0.80 kg padr
 Purê de aipim (SG/SL) mandioca limpa congelada 1.000 g 1.00 kg estimado
 Purê de aipim (mandioca) mandioca limpa e congelada 1.000 g 1.00 kg padrão
 Purê de batata (SG/SL) batata inglesa crua descascada 1.080 g 0.93 kg estimado
-Purê de batata inglesa batata inglesa crua descascada 1.080 g 0.93 kg aferido
+Purê de batata inglesa batata inglesa crua descascada 960 g 1.04 kg aferido
 Purê de batata-doce batata-doce crua descascada 1.200 g 0.83 kg padrão
 Purê de batata-doce (SG/SL) batata-doce crua descascada 1.200 g 0.83 kg estimado
 Purê de mandioquinha (batata-baroa) mandioquinha crua descascada 1.200 g 0.83 kg padrão
-Purê de moranga cabotiá moranga cabotiá com casca 1.350 g 0.74 kg aferido
-Purê de moranga cabotiá (SG/SL) moranga cabotiá com casca 1.350 g 0.74 kg estimado
+Purê de moranga cabotiá moranga cabotiá com casca 1.133 g 0.88 kg aferido
+Purê de moranga cabotiá (SG/SL) moranga cabotiá com casca 1.133 g 0.88 kg aferido
 Repolho refogado repolho cru 1.400 g 0.71 kg padrão
 Repolho roxo refogado repolho roxo cru 1.400 g 0.71 kg estimado
 Seleta de legumes mix de legumes 1.000 g 1.00 kg padrão
@@ -257,7 +263,7 @@ Vagem cozida vagem crua 1.000 g 1.00 kg padrão
 Molhos e bases · 7
 Caldo de legumes caseiro aparas e legumes 500 g 2.00 kg padrão
 Farofa da casa farinha de mandioca 700 g 1.43 kg padrão
-Molho bechamel (molho branco) leite integral 1.000 g 1.00 kg aferido
+Molho bechamel (molho branco) leite integral 944 g 1.06 kg aferido
 Molho de strogonoff (carne) 0g 0.00 kg estimado
 Molho de tomate natural (sugo) tomate maduro 1.400 g 0.71 kg padrão
 Molho pesto manjericão fresco 25 g 40.00 kg padrão
@@ -281,14 +287,14 @@ Total de 39 códigos. Gramagem em g por marmita; fator = g de insumo cru por kg 
 | 100g espaguete integral ao pesto | Espaguete integral cozido | 100 | 435 | Espaguete integral seco |
 | 15g molho pesto | Molho pesto | 15 | 25 | Manjericão fresco |
 | 120g sobrecoxa assada | Sobrecoxa assada na air fryer (galeto) | 120 | 2000 | Sobrecoxa desossada sem pele |
-| 120g purê de moranga | Purê de moranga cabotiá | 120 | 1350 | Moranga cabotiá com casca |
+| 120g purê de moranga | Purê de moranga cabotiá | 120 | 1133 | Moranga cabotiá com casca |
 
 **L2** · G302 · 390 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 100g penne com manjericão | Penne cozido (L2) | 100 | 360 | Penne seco |
-| 70g molho branco com manjericão | Molho bechamel (molho branco) | 70 | 1000 | Leite integral |
+| 70g molho branco com manjericão | Molho bechamel (molho branco) | 70 | 944 | Leite integral |
 | 120g iscas de carne aceboladas | Iscas de carne aceboladas | 120 | 1250 | Paleta bovina limpa |
 | 40g ervilha | Ervilha e milho (in natura congelados) | 40 | 1000 | Ervilha / milho congelados |
 | 60g cenoura | Cenoura grelhada em palito | 60 | 1120 | Cenoura descascada |
@@ -309,25 +315,25 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 100g risoto de alho-poró | Risoto de alho-poró | 100 | 240 | Arroz arbóreo cru |
-| 120g purê de moranga | Purê de moranga cabotiá | 120 | 1350 | Moranga cabotiá com casca |
+| 120g purê de moranga | Purê de moranga cabotiá | 120 | 1133 | Moranga cabotiá com casca |
 | 120g carne de panela desfiada | Carne de panela desfiada (paleta) | 120 | 1500 | Paleta bovina crua |
 
 **L5** · G302 · 340 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz integral à primavera | Arroz integral à primavera | 100 | 337 | Arroz integral cru |
-| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1430 | Paleta bovina limpa, em iscas |
-| 120g lentilha | Lentilha cozida | 120 | 268 | Lentilha crua |
+| 100g arroz integral à primavera | Arroz integral à primavera | 100 | 374 | Arroz integral cru |
+| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1138 | Paleta bovina limpa, em iscas |
+| 120g lentilha | Lentilha cozida | 120 | 224 | Lentilha crua |
 
 **L6** · G302 · 300 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 390 | Arroz branco cru |
+| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
 | 120g strogonoff de frango | Strogonoff de frango | 120 | 764 | Peito de frango cru em cubos |
 | 40g cenoura | Cenoura grelhada em palito | 40 | 1120 | Cenoura descascada |
-| 40g brócolis | Brócolis branqueado | 40 | 1150 | Brócolis em floretes (já limpo) |
+| 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
 
 **L7** · G302 · 340 g de preparações
 
@@ -335,23 +341,23 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 |---|---|---|---|---|
 | 100g batata-doce assada | Batata-doce assada | 100 | 1470 | Batata-doce crua inteira com casca |
 | 120g frango grelhado | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
-| 120g feijão preto | Feijão preto caseiro | 120 | 412.5 | Feijão preto cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 
 **L8** · G302 · 360 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz integral à primavera | Arroz integral à primavera | 120 | 337 | Arroz integral cru |
-| 120g frango teriyaki | Frango teriyaki | 120 | 1350 | Filé de peito de frango cru |
-| 120g purê de moranga | Purê de moranga cabotiá | 120 | 1350 | Moranga cabotiá com casca |
+| 120g arroz integral à primavera | Arroz integral à primavera | 120 | 374 | Arroz integral cru |
+| 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
+| 120g purê de moranga | Purê de moranga cabotiá | 120 | 1133 | Moranga cabotiá com casca |
 
 **L9** · G302 · 360 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
-| 120g frango ao molho de laranja com linhaça dourada | Frango ao molho de laranja | 120 | 1275 | Filé de peito de frango cru |
-| 120g lentilha | Lentilha cozida | 120 | 268 | Lentilha crua |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g frango ao molho de laranja com linhaça dourada | Frango ao molho de laranja | 120 | 1342 | Filé de peito de frango cru |
+| 120g lentilha | Lentilha cozida | 120 | 224 | Lentilha crua |
 
 
 ### Linha High Carb (6 códigos)
@@ -364,14 +370,14 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | 120g carne moída ao sugo | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 | 40g molho de tomate | Molho de tomate natural (sugo) | 40 | 1400 | Tomate maduro |
 | 40g cenoura | Cenoura grelhada em palito | 40 | 1120 | Cenoura descascada |
-| 40g brócolis | Brócolis branqueado | 40 | 1150 | Brócolis em floretes (já limpo) |
+| 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
 
 **H2** · G302 · 360 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
-| 120g frango teriyaki | Frango teriyaki | 120 | 1350 | Filé de peito de frango cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 233 | Feijão carioca cru |
 
 **H3** · G302 · 380 g de preparações
@@ -379,7 +385,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g pappardelle | Pappardelle cozido | 120 | 900 | Pappardelle seco |
-| 60g molho branco | Molho bechamel (molho branco) | 60 | 1000 | Leite integral |
+| 60g molho branco | Molho bechamel (molho branco) | 60 | 944 | Leite integral |
 | 120g frango crocante | Frango crocante em cubos (empanado) | 120 | 1733 | Filé de peito de frango cru |
 | 40g moranga | Moranga cabotiá refogada em cubos | 40 | 1500 | Moranga cabotiá com casca |
 | 40g ervilha | Ervilha e milho (in natura congelados) | 40 | 1000 | Ervilha / milho congelados |
@@ -390,17 +396,17 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 |---|---|---|---|---|
 | 120g batata rústica | Batata rústica assada | 120 | 1400 | Batata inglesa crua com casca |
 | 120g tilápia grelhada | Tilápia grelhada | 120 | 1400 | Filé de tilápia cru |
-| 40g brócolis | Brócolis branqueado | 40 | 1150 | Brócolis em floretes (já limpo) |
+| 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
 | 40g cenoura | Cenoura grelhada em palito | 40 | 1120 | Cenoura descascada |
 
 **H5** · G302 · 390 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
+|  | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
 |  | Filé de frango à parmegiana (bife empanado) | 120 | 1677 | Filé de peito de frango cru |
 |  | Molho de tomate natural (sugo) | 30 | 1400 | Tomate maduro |
-|  | Feijão preto caseiro | 120 | 412.5 | Feijão preto cru |
+|  | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 
 Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g mussarela; 120g feijão preto
 
@@ -418,9 +424,9 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 390 | Arroz branco cru |
-| 120g feijão preto | Feijão preto caseiro | 120 | 412.5 | Feijão preto cru |
-| 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1430 | Paleta bovina limpa, em iscas |
+| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
+| 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1138 | Paleta bovina limpa, em iscas |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
 
 **P2** · G302 · 360 g de preparações
@@ -435,7 +441,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
 | 120g iscas de frango aceboladas | Iscas de frango aceboladas | 120 | 1250 | Peito de frango cru |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 233 | Feijão carioca cru |
 
@@ -444,15 +450,15 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g batata-doce assada | Batata-doce assada | 120 | 1470 | Batata-doce crua inteira com casca |
-| 120g frango teriyaki | Frango teriyaki | 120 | 1350 | Filé de peito de frango cru |
-| 100g purê de moranga | Purê de moranga cabotiá | 100 | 1350 | Moranga cabotiá com casca |
+| 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
+| 100g purê de moranga | Purê de moranga cabotiá | 100 | 1133 | Moranga cabotiá com casca |
 
 **P5** · G302 · 320 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
-|  | Massa de panqueca (com água) | 80 | 300 | Farinha de trigo |
+|  | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+|  | Massa de panqueca (com água) | 80 | 625 | Farinha de trigo |
 |  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 
 Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moída ao molho; 20g mussarela
@@ -469,7 +475,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
 | 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
 | 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 502 | Leite integral |
 | 80g batata sauté | Batata sauté | 80 | 1200 | Batata baby |
@@ -478,34 +484,34 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 390 | Arroz branco cru |
+| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
 | 120g iscas de frango (frango cremoso) | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
-| 40g molho branco (frango cremoso) | Molho bechamel (molho branco) | 40 | 1000 | Leite integral |
-| 120g feijão preto | Feijão preto caseiro | 120 | 412.5 | Feijão preto cru |
+| 40g molho branco (frango cremoso) | Molho bechamel (molho branco) | 40 | 944 | Leite integral |
+| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
 
 **P9** · G302 · 360 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
 | 120g carne moída light | Carne moída light ao molho | 120 | 1300 | Patinho ou coxão-mole moído (magro) |
-| 120g feijão preto | Feijão preto caseiro | 120 | 412.5 | Feijão preto cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 
 **P10** · G302 · 420 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 160g fusilli | Fusilli cozido | 160 | 391 | Fusilli seco |
-| 100g molho branco | Molho bechamel (molho branco) | 100 | 1000 | Leite integral |
-| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1430 | Paleta bovina limpa, em iscas |
-| 40g brócolis | Brócolis branqueado | 40 | 1150 | Brócolis em floretes (já limpo) |
+| 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
+| 100g molho branco | Molho bechamel (molho branco) | 100 | 944 | Leite integral |
+| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1138 | Paleta bovina limpa, em iscas |
+| 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
 
 **P11** · G302 · 440 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 160g fusilli | Fusilli cozido | 160 | 391 | Fusilli seco |
+| 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
 | 80g molho de tomate | Molho de tomate natural (sugo) | 80 | 1400 | Tomate maduro |
 | 120g carne moída | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 | 80g batata sauté | Batata sauté | 80 | 1200 | Batata baby |
@@ -514,7 +520,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 300 | 1080 | Batata inglesa crua descascada |
+|  | Purê de batata inglesa | 300 | 960 | Batata inglesa crua descascada |
 |  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 
 Rótulo: 300g purê de batata; 120g carne moída; 20g mussarela; 5g mix de grãos e sementes
@@ -523,7 +529,7 @@ Rótulo: 300g purê de batata; 120g carne moída; 20g mussarela; 5g mix de grão
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 300 | 1080 | Batata inglesa crua descascada |
+|  | Purê de batata inglesa | 300 | 960 | Batata inglesa crua descascada |
 |  | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
 
 Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
@@ -532,7 +538,7 @@ Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 390 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
 | 120g iscas de carne aceboladas | Iscas de carne aceboladas | 120 | 1250 | Paleta bovina limpa |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 233 | Feijão carioca cru |
 
@@ -542,7 +548,7 @@ Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
 |---|---|---|---|---|
 |  | Batata-doce assada | 120 | 1470 | Batata-doce crua inteira com casca |
 |  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
-|  | Feijão preto caseiro | 120 | 412.5 | Feijão preto cru |
+|  | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 
 Rótulo: 120g batata-doce assada; 120g carne moída; 40g molho de tomate; 120g feijão preto
 
@@ -553,7 +559,7 @@ Rótulo: 120g batata-doce assada; 120g carne moída; 40g molho de tomate; 120g f
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 80 | 1080 | Batata inglesa crua descascada |
+|  | Purê de batata inglesa | 80 | 960 | Batata inglesa crua descascada |
 |  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
 
 Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
@@ -562,7 +568,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 80g purê de moranga cabotiá | Purê de moranga cabotiá | 80 | 1350 | Moranga cabotiá com casca |
+| 80g purê de moranga cabotiá | Purê de moranga cabotiá | 80 | 1133 | Moranga cabotiá com casca |
 | 120g frango desfiado | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
 
 **M03** · G306 · 240 g de preparações
@@ -583,14 +589,14 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 390 | Arroz branco cru |
-| 120g iscas de frango teriyaki | Frango teriyaki | 120 | 1350 | Filé de peito de frango cru |
+| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 374 | Arroz branco cru |
+| 120g iscas de frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
 
 **M06** · G306 · 260 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 390 | Arroz branco cru |
+| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 374 | Arroz branco cru |
 | 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
 | 60g molho de strogonoff | Molho de strogonoff (carne) | 60 | 502 | Leite integral |
 
@@ -625,20 +631,20 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 |---|---|---|---|---|---|
 | Espaguete integral cozido | Massas | Espaguete integral seco | 435 | 435 g cru → 1 kg cozido · FR 2,30 | FitLab |
 | Penne cozido | Massas | Penne seco | 347 | 347 g de penne seco por kg cozido · 1 kg seco rende 2,88 kg · ajustado em 30/11/2026 (P2: planejado para 50, rendeu para 65) | Aferido em produção real (30/11/2026) |
-| Fusilli cozido | Massas | Fusilli seco | 391 | 391 g cru por kg pronto · rende 2.56 kg por kg cru · aferido em produção real: 40 P10 pedidas, rendeu para 46 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
+| Fusilli cozido | Massas | Fusilli seco | 310 | 310 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. · antes: 391 g cru por kg pronto · rende 2.56 kg por kg cru · aferido em produção real: 40 P10 pedidas, rendeu para 46 (semana 27/10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Pappardelle cozido | Massas | Pappardelle seco | 900 | 900 g cru por kg pronto · rende 1.11 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 20 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Espaguete comum cozido | Massas | Espaguete seco | 415 | 400–430 g cru → 1 kg cozido · FR 2,40 (padrão de compra: 415 g) | FitLab |
 | Nhoque de batata-doce | Massas | Batata-doce crua descascada | 700 | 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026) | FitLab (aferido em produção real, 11/2026) |
-| Massa de panqueca (com água) | Massas | Farinha de trigo | 300 | Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g | FitLab |
-| Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 390 | 390 g cru → 1 kg cozido · FR 2,56 | FitLab |
-| Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 337 | 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026) | FitLab (aferido em produção real, 10/2026) |
+| Massa de panqueca (com água) | Massas | Farinha de trigo | 625 | 625 g cru por kg pronto · aferido em produção real (10/12/2026): Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). · antes: Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g| FitLab |
+| Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 374 | 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). · antes: 390 g cru → 1 kg cozido · FR 2,56| FitLab |
+| Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 374 | 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu só para 36 (foi o que travou a L8). · antes: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Risoto de alho-poró | Arroz e grãos | Arroz arbóreo cru | 240 | 240 g cru → 1 kg cozido · FR 4.17 · aferido em produção real: 1,2 kg crus renderam 5 kg — pedido 40 L4, deu para 50 (09/2026) | FitLab (aferido em produção real, 09/2026) |
 | Risoto de moranga cabotiá | Arroz e grãos | Arroz arbóreo cru | 255 | 255 g de arroz arbóreo por kg pronto · receita −27,3% · aferido em produção real: lote para 40 H6 rendeu 55 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Feijão carioca caseiro | Arroz e grãos | Feijão carioca cru | 233 | 233 g cru → 1 kg cozido · FR 4,29 · aferido em 07/12/2026 (60 P14: sobraram 3 kg) | FitLab (aferido em produção real, 12/2026) |
-| Feijão preto caseiro | Arroz e grãos | Feijão preto cru | 412.5 | 412,5 g cru → 1 kg cozido · FR 2,42 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Lentilha cozida | Arroz e grãos | Lentilha crua | 268 | 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026) | FitLab (aferido em produção real, 09/2026) |
+| Feijão preto caseiro | Arroz e grãos | Feijão preto cru | 314 | 314 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. · antes: 412,5 g cru → 1 kg cozido · FR 2,42 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
+| Lentilha cozida | Arroz e grãos | Lentilha crua | 224 | 224 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. · antes: 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026)| FitLab (aferido em produção real, 09/2026) |
 | Sobrecoxa assada na air fryer (galeto) | Proteínas | Sobrecoxa desossada sem pele | 2000 | 2000 g cru por kg pronto · rende 0.50 kg por kg cru · aferido em produção real: 40 L1 pedidas, faltou para 10 (rendeu 30) (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
-| Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1430 | 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70 | FitLab |
+| Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1138 | 1.138 g cru por kg pronto · aferido em produção real (09/12/2026): 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). · antes: 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70| FitLab |
 | Frango crocante em cubos (empanado) | Proteínas | Filé de peito de frango cru | 1733 | 1733 g cru por kg pronto · rende 0.58 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 30 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Filé de frango à parmegiana (bife empanado) | Proteínas | Filé de peito de frango cru | 1677 | 1677 g cru por kg pronto · rende 0.60 kg por kg cru · aferido em produção real: 40 H5 pedidas, rendeu para 31 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Carne de panela desfiada (paleta) | Proteínas | Paleta bovina crua | 1500 | 1,5 kg crua → 1 kg desfiada · FC 0,67 | FitLab |
@@ -647,27 +653,27 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Strogonoff de frango | Proteínas | Peito de frango cru em cubos | 764 | 764 g de peito cru por kg pronto · proporção 120 g de carne : 100 g de molho (54,5% / 45,5%) · definido em 11/2026 | FitLab (proporção definida pela operação, 11/2026) |
 | Strogonoff de carne | Proteínas | Paleta bovina limpa, em iscas | 674 | 674 g de paleta cru por kg pronto · proporção 120 g de carne : 100 g de molho · ajustado em 30/11/2026 | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
 | Frango grelhado em cubos (com salmoura) | Proteínas | Filé de peito de frango cru | 1875 | 1,875 kg cru → 1 kg grelhado · FC 0,53 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Frango teriyaki | Proteínas | Filé de peito de frango cru | 1350 | 1,35 kg cru → 1 kg pronto · molho novo (19/11/2026): 100 g açúcar mascavo + 100 ml vinagre + 200 ml água por kg de frango pronto, sem shoyu e sem mel · rendimento a aferir | Padrão (base FitLab da L7 + glace teriyaki proposto) |
+| Frango teriyaki | Proteínas | Filé de peito de frango cru | 1403 | 1.403 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu 4,62 kg (36 L8 + 300 g de sobra); para 40 faltariam 180 g. · antes: 1,35 kg cru → 1 kg pronto · molho novo (19/11/2026): 100 g açúcar mascavo + 100 ml vinagre + 200 ml água por kg de frango pronto, sem shoyu e sem mel · rendimento a aferir| Padrão (base FitLab da L7 + glace teriyaki proposto) |
 | Frango desfiado ao molho | Proteínas | Peito de frango cru | 1078 | 1,078 kg de peito cru → 770 g desfiado + 230 g de molho = 1 kg pronto · proporção da casa: 1 kg de frango para 300 g de molho | FitLab (rendimento corrigido em produção real, 09/2026) |
 | Tilápia grelhada | Proteínas | Filé de tilápia cru | 1400 | 1,4 kg crua → 1 kg grelhada · FC 0,71 | FitLab |
 | Almôndegas assadas | Proteínas | Carne moída crua | 1300 | 1,3 kg de carne moída crua → 1 kg de almôndegas assadas · FC 0,77 | FitLab |
-| Purê de moranga cabotiá | Purês e legumes | Moranga cabotiá com casca | 1350 | 1,5 kg com casca → 1 kg de purê · FC 0,67 (fator de limpeza + cocção) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
+| Purê de moranga cabotiá | Purês e legumes | Moranga cabotiá com casca | 1133 | 1.133 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: saíram 36 e sobrou 1,4 kg (rendeu 5,72 kg com 6,48 kg de moranga). · antes: 1,5 kg com casca → 1 kg de purê · FC 0,67 (fator de limpeza + cocção) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Moranga cabotiá refogada em cubos | Purês e legumes | Moranga cabotiá com casca | 1500 | 1,5 kg com casca → 1 kg refogada · FC 0,67 | Padrão (mesma base de rendimento do purê) |
 | Purê de batata-doce | Purês e legumes | Batata-doce crua descascada | 1200 | 1,2 kg descascada → 1 kg de purê · FC 0,83 | FitLab |
 | Batata-doce assada | Purês e legumes | Batata-doce crua inteira com casca | 1470 | 1470 g de batata-doce com casca por kg assada · perda de 32% · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 1080 | 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
+| Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 960 | 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Purê de aipim (mandioca) | Purês e legumes | Mandioca limpa e congelada | 1000 | 1 kg limpa e congelada → 1 kg de purê · FC 1,00 | FitLab |
 | Batata rústica assada | Purês e legumes | Batata inglesa crua com casca | 1400 | 1,4 kg crua com casca → 1 kg assada · FC 0,71 | FitLab |
 | Batata sauté | Purês e legumes | Batata baby | 1200 | 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque | FitLab |
 | Cenoura grelhada em palito | Purês e legumes | Cenoura descascada | 1120 | 1,120 kg descascada → 1 kg grelhada · FC 0,89 | FitLab |
 | Vagem cozida | Purês e legumes | Vagem crua | 1000 | 500 g crua → 500 g cozida · FC 1,00 | FitLab (tempo: padrão técnico) |
-| Brócolis branqueado | Purês e legumes | Brócolis em floretes (já limpo) | 1150 | 1,15 kg de floretes limpos → 1 kg branqueado · FC 0,87 · do maço inteiro: 1,38 kg brutos (FCorr 1,20) | FitLab (fator de correção 1,20 informado pela operação) |
+| Brócolis branqueado | Purês e legumes | Brócolis em floretes (já limpo) | 1040 | 1.040 g cru por kg pronto · aferido em produção real (09/12/2026): Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). · antes: 1,15 kg de floretes limpos → 1 kg branqueado · FC 0,87 · do maço inteiro: 1,38 kg brutos (FCorr 1,20)| FitLab (fator de correção 1,20 informado pela operação) |
 | Ervilha e milho (in natura congelados) | Purês e legumes | Ervilha / milho congelados | 1000 | 1 kg → 1 kg · FC 1,00 (usados como vêm da embalagem) | FitLab |
 | Seleta de legumes | Purês e legumes | Mix de legumes | 1000 | Mistura proporcional: 250 g de cada componente por kg | FitLab |
 | Repolho refogado | Purês e legumes | Repolho cru | 1400 | 1,4 kg cru → 1 kg refogado · FC 0,71 | FitLab |
 | Couve refogada com farofa | Purês e legumes | Couve-manteiga crua em maço | 1023 | 1,3 kg de couve crua → 1 kg refogada · FC 0,77 · + 400 g de farofa por kg de couve refogada → produto final 1,4 kg · AJUSTE 10/2026: quantidades aumentadas em 10% (faltava em produção real) | FitLab (ajustado em produção real, 10/2026) |
 | Pimentão e cebola grelhados | Purês e legumes | Pimentão e cebola crus limpos | 1250 | 1,25 kg limpos → 1 kg grelhados · FC 0,80 | Padrão (fator não informado — validar em bancada) |
-| Molho bechamel (molho branco) | Molhos e bases | Leite integral | 1000 | Voltou a 1.000 ml/kg em 07/12/2026: sobraram 2,3 L em 50 L2 · antes: +22,7% por falta de molho para 10 L2 (13/10/2026) | FitLab (aferido em produção real, 10/2026) |
+| Molho bechamel (molho branco) | Molhos e bases | Leite integral | 944 | 944 g cru por kg pronto · aferido em produção real (09/12/2026): 46 P10 + 600 g de sobra (500 g + 100 g no fusilli) = 5,2 kg com 4,908 L de leite (folha impressa com o fator antigo). Confirma a redução de 07/12. · antes: Voltou a 1.000 ml/kg em 07/12/2026: sobraram 2,3 L em 50 L2 · antes: +22,7% por falta de molho para 10 L2 (13/10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Molho pesto | Molhos e bases | Manjericão fresco | 25 | 1 xícara de manjericão + 1/2 xícara de óleo + 5 dentes de alho ≈ 160 g de molho | FitLab |
 | Molho de tomate natural (sugo) | Molhos e bases | Tomate maduro | 1400 | 1,4 kg de tomate maduro → 1 kg de molho · FC 0,71 | Padrão (base usada em várias marmitas — receita a validar) |
 | Caldo de legumes caseiro | Molhos e bases | Aparas e legumes | 500 | ≈ 500 g de legumes para 1,2 L de água → ≈ 1 L de caldo | Padrão (base dos risotos — receita a validar) |
@@ -698,7 +704,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Lasanha de carne | Proteínas | Carne moída crua | 800 | 800 g de carne moída crua por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Paleta de porco ao molho | Proteínas | Paleta de porco | 1430 | 1430 g de paleta de porco por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Lombo suíno grelhado | Proteínas | Lombo suíno limpo | 1300 | 1300 g de lombo suíno limpo por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
-| Frango ao molho de laranja | Proteínas | Filé de peito de frango cru | 1275 | 1275 g de filé de peito de frango cru por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
+| Frango ao molho de laranja | Proteínas | Filé de peito de frango cru | 1342 | 1.342 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: rendeu só para 38 (foi o que travou a L9). · antes: 1275 g de filé de peito de frango cru por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 | Iscas de frango para strogonoff | Proteínas | Peito de frango cru | 1400 | 1400 g de peito de frango cru por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Polenta cremosa firme | Arroz e grãos | Fubá | 170 | 170 g de fubá por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Arroz integral cozido | Arroz e grãos | Arroz integral cru | 333 | 333 g de arroz integral cru por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
@@ -707,7 +713,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Massa de panqueca sem glúten | Massas | Farinha de arroz | 300 | 300 g de farinha de arroz por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Purê de aipim (SG/SL) | Purês e legumes | Mandioca limpa congelada | 1000 | 1000 g de mandioca limpa congelada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Purê de batata (SG/SL) | Purês e legumes | Batata inglesa crua descascada | 1080 | 1080 g de batata inglesa crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
-| Purê de moranga cabotiá (SG/SL) | Purês e legumes | Moranga cabotiá com casca | 1350 | 1350 g de moranga cabotiá com casca por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
+| Purê de moranga cabotiá (SG/SL) | Purês e legumes | Moranga cabotiá com casca | 1133 | 1.133 g cru por kg pronto · aferido em produção real (08/12/2026): Mesmo ajuste do purê de moranga comum (L8 de 08/12). · antes: 1350 g de moranga cabotiá com casca por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 | Purê de batata-doce (SG/SL) | Purês e legumes | Batata-doce crua descascada | 1200 | 1200 g de batata-doce crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Batata sauté (SG/SL) | Purês e legumes | Batata baby | 1200 | 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 
@@ -723,6 +729,20 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Carne moída ao molho de tomate | set/2026 | 1.300 g carne/kg | 1.170 g carne/kg (−10%) | Sobrava carne. Reduzida só a carne; molho, cebola e temperos mantidos. | 1170 |
 | Penne cozido | set/2026 | 450 g seco/kg | 685 g seco/kg | Lote para 35 L2 deu massa para 23. Depois revertido: o problema parecia ser porcionamento. | 451 |
 | Lentilha cozida | out/2026 | 415 g crua/kg | 268 g crua/kg | 1,743 kg crus renderam 6,5 kg. | 268 |
+| Massa de panqueca (com água) | 10/12/2026 | 300 g farinha/kg | 625 g farinha/kg | Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). | 625 |
+| Iscas de paleta grelhadas | 09/12/2026 | 1430 g cru/kg | 1138 g cru/kg (-20%) | 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). | 1138 |
+| Fusilli cozido | 09/12/2026 | 391 g cru/kg | 310 g cru/kg (-21%) | 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. | 310 |
+| Brócolis branqueado | 09/12/2026 | 1150 g cru/kg | 1040 g cru/kg (-10%) | Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). | 1040 |
+| Purê de batata inglesa | 09/12/2026 | 1080 g cru/kg | 960 g cru/kg (-11%) | 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). | 960 |
+| Molho bechamel (molho branco) | 09/12/2026 | 1000 g cru/kg | 944 g cru/kg (-6%) | 46 P10 + 600 g de sobra (500 g + 100 g no fusilli) = 5,2 kg com 4,908 L de leite (folha impressa com o fator antigo). Confirma a redução de 07/12. | 944 |
+| Purê de moranga cabotiá | 08/12/2026 | 1350 g cru/kg | 1133 g cru/kg (-16%) | 40 L8: saíram 36 e sobrou 1,4 kg (rendeu 5,72 kg com 6,48 kg de moranga). | 1133 |
+| Purê de moranga cabotiá (SG/SL) | 08/12/2026 | 1350 g cru/kg | 1133 g cru/kg (-16%) | Mesmo ajuste do purê de moranga comum (L8 de 08/12). | 1133 |
+| Frango teriyaki | 08/12/2026 | 1350 g cru/kg | 1403 g cru/kg (+4%) | 40 L8: rendeu 4,62 kg (36 L8 + 300 g de sobra); para 40 faltariam 180 g. | 1403 |
+| Arroz integral à primavera | 08/12/2026 | 337 g cru/kg | 374 g cru/kg (+11%) | 40 L8: rendeu só para 36 (foi o que travou a L8). | 374 |
+| Arroz branco soltinho (método massa) | 08/12/2026 | 390 g cru/kg | 374 g cru/kg (-4%) | 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). | 374 |
+| Frango ao molho de laranja | 08/12/2026 | 1275 g cru/kg | 1342 g cru/kg (+5%) | 40 L9: rendeu só para 38 (foi o que travou a L9). | 1342 |
+| Lentilha cozida | 08/12/2026 | 268 g cru/kg | 224 g cru/kg (-16%) | 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. | 224 |
+| Feijão preto caseiro | 08/12/2026 | 412.5 g cru/kg | 314 g cru/kg (-24%) | 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. | 314 |
 | Penne cozido (L2) | 07/12/2026 | 250 g seco/kg | 360 g seco/kg (+44%) | 50 L2 precisaram de 1,8 kg de penne cru (36 g por marmita). | 360 |
 | Feijão carioca caseiro | 07/12/2026 | 330 g cru/kg | 233 g cru/kg (−29%) | 60 P14: 2,376 kg crus e sobraram 3 kg prontos (rendeu 10,2 kg). Confirmar a porção. | 233 |
 | Molho bechamel (molho branco) | 07/12/2026 | 1.227 ml leite/kg | 1.000 ml leite/kg (−18,5%) | 50 L2: sobraram 2,3 L. A conta direta (740) é fisicamente impossível; provável porção menor que 70 g. Voltou ao valor de antes de out/2026. | 1000 |
@@ -904,20 +924,20 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Frango ao molho de laranja
 
-**Fator: 1.275 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.78 kg · perde 22%**
+**Fator: 1.342 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.75 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Filé de peito de frango em cubos | 1,275 kg |
-| Alho amassado | 15 g |
-| Sal | 14 g |
-| Azeite | 20 ml |
-| Suco de laranja | 300 ml |
-| Mel | 25 g |
-| Shoyu | 15 ml |
-| Amido de milho | 7g |
-| Gengibre ralado | 4g |
-| Linhaça dourada (misturar junto ao frango, L9) | 16,7 g |
+| Filé de peito de frango em cubos | 1,342 kg |
+| Alho amassado | 15,8 g |
+| Sal | 14,7 g |
+| Azeite | 21,1 ml |
+| Suco de laranja | 316 ml |
+| Mel | 26,3 g |
+| Shoyu | 15,8 ml |
+| Amido de milho | 7,4 g |
+| Gengibre ralado | 4,2 g |
+| Linhaça dourada (misturar junto ao frango, L9) | 17,6 g |
 
 **Tempos:** Grelha 4–5 min · molho 3–4 min
 
@@ -930,6 +950,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** O molho caramela e endurece ao gelar: tirar do fogo antes do ponto. Ficha ainda não validada em bancada. Registro: 1275 g de filé de peito de frango cru por kg pronto + 16,7 g de linhaça dourada por kg (L9) · estimado, ainda não aferido
 
 **Histórico de ajustes:**
+- 08/12/2026: 1.275 → 1.342 g/kg (+5%) · 40 L9: rendeu só para 38 (foi o que travou a L9). Todos os ingredientes proporcionais.
 - 19/11/2026: L9 passa a levar linhaça dourada junto ao frango. Escrever na folha de produção.
 
 #### Frango crocante em cubos (empanado)
@@ -1022,22 +1043,22 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Frango teriyaki
 
-**Fator: 1.350 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.74 kg · perde 26%**
+**Fator: 1.403 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.71 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Filé de peito de frango em cubos | 1,350 kg |
-| SALMOURA — Água | 1,35 L |
-| SALMOURA — Sal refinado | 40 g |
-| SALMOURA — Açúcar | 20 g |
-| Alho triturado | 20 g |
-| Azeite | 25 ml |
-| MOLHO — Açúcar mascavo | 100 g |
-| MOLHO — Vinagre | 100 ml |
-| MOLHO — Água | 200 ml |
-| MOLHO — Gengibre ralado | 5g |
-| MOLHO — Amido de milho | 5g |
-| MOLHO — Gergelim para finalizar | 8g |
+| Filé de peito de frango em cubos | 1,403 kg |
+| SALMOURA — Água | 1,403 L |
+| SALMOURA — Sal refinado | 41,6 g |
+| SALMOURA — Açúcar | 20,8 g |
+| Alho triturado | 20,8 g |
+| Azeite | 26 ml |
+| MOLHO — Açúcar mascavo | 104 g |
+| MOLHO — Vinagre | 104 ml |
+| MOLHO — Água | 208 ml |
+| MOLHO — Gengibre ralado | 5,2 g |
+| MOLHO — Amido de milho | 5,2 g |
+| MOLHO — Gergelim para finalizar | 8,3 g |
 
 **Tempos:** Salmoura: 20–30 minutos Grelha: 3–4 min + 2–3 min Redução do molho: 3–4 minutos até velar a colher
 
@@ -1050,6 +1071,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Divisão na folha de produção: 90% frango · 10% molho teriyaki O molho teriyaki caramela rápido. Reduzir demais transforma o glace em caramelo duro depois de gelado. Envolver o frango fora do fogo , só com o calor residual — molho fervendo sobre o frango grelhado resseca a carne. Esta preparação é uma proposta técnica construída sobre a base de frango grelhado da L7. A receita do molho deve ser validada em bancada e o rendimento travado antes de entrar na produção. Registro: molho novo de 19/11/2026 (açúcar mascavo, vinagre e água, sem shoyu e sem mel) · rendimento a aferir em produção
 
 **Histórico de ajustes:**
+- 08/12/2026: 1.350 → 1.403 g/kg (+4%) · 40 L8: rendeu 4,62 kg (36 L8 + 300 g de sobra); para 40 faltariam 180 g. Todos os ingredientes proporcionais.
 - 19/11/2026: molho passa a ser açúcar mascavo, vinagre e água, sem shoyu e sem mel (100 g de mascavo + 100 ml de vinagre + 200 ml de água por kg de frango).
 - Rendimento a aferir. O rótulo deixa de ter soja e glúten pelo shoyu.
 
@@ -1223,15 +1245,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Iscas de paleta grelhadas
 
-**Fator: 1.430 g de paleta bovina limpa. em iscas por 1 kg pronto · 1 kg cru rende 0.70 kg · perde 30%**
+**Fator: 1.138 g de paleta bovina limpa. em iscas por 1 kg pronto · 1 kg cru rende 0.88 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Paleta bovina limpa, cortada em iscas | 1,430 kg |
-| Cebola em pedaços | 85 g |
-| Alho amassado | 15 g |
-| Sal | 19 g |
-| Azeite para grelhar | 20 ml |
+| Paleta bovina limpa, cortada em iscas | 1,138 kg |
+| Cebola em pedaços | 67,6 g |
+| Alho amassado | 11,9 g |
+| Sal | 15,1 g |
+| Azeite para grelhar | 15,9 ml |
 
 **Tempos:** Panela de pressão: 15 minutos após pegar pressão Grelha final: 2–3 minutos em fogo alto, só para pegar cor
 
@@ -1242,6 +1264,9 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 5. Retirar e espalhar em assadeira para esfriar rapidamente.
 
 **Observações:** Paleta comprada já em iscas, já limpa. Perda de 30% aferida em produção real (FC 0,70). Grelhar em levas. Frigideira cheia solta água, a carne cozinha em vez de dourar e fica cinza. A grelha final é só cor e sabor. A carne já está cozida da pressão; excesso de frigideira resseca a fibra. Padronização de fator: a operação já registrou 1,4 kg e 1,43 kg para o mesmo corte. Este manual adota 1,43 kg → 1 kg (FC 0,70) para todas as marmitas com iscas. A paleta é comprada já limpa. O peso da lista de compras é o peso de entrada — não há fator de correção a aplicar sobre ele.
+
+**Histórico de ajustes:**
+- 09/12/2026: 1.430 → 1.138 g/kg (-20%) · 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). Todos os ingredientes proporcionais.
 
 #### Lasanha de carne
 
@@ -1471,15 +1496,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Arroz branco soltinho (método massa)
 
-**Fator: 390 g de arroz branco cru por 1 kg pronto · 1 kg cru rende 2.56 kg · ganha 156%**
+**Fator: 374 g de arroz branco cru por 1 kg pronto · 1 kg cru rende 2.67 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Arroz branco cru | 390 g |
-| Água para cozimento | 4L |
-| Sal grosso para a água | 15 g |
-| Alho amassado (4 dentes) | 12 g |
-| Óleo ou azeite para o alho | 30 ml |
+| Arroz branco cru | 374 g |
+| Água para cozimento | 3,836 L |
+| Sal grosso para a água | 14,4 g |
+| Alho amassado (4 dentes) | 11,5 g |
+| Óleo ou azeite para o alho | 28,8 ml |
 
 **Tempos:** Cozimento: até o grão ficar al dente (≈ 10–12 min) Lavagem em água fria: imediata
 
@@ -1492,6 +1517,9 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 7. Ajustar o sal se necessário.
 
 **Observações:** A gordura temperada cria uma película em cada grão — é isso que garante arroz brilhante, saboroso e totalmente solto mesmo depois de congelado. Misturar com garfo, nunca com colher. Colher quebra o grão e o arroz empapa. Não pular a lavagem em água fria. O amido superficial é o que gruda os grãos no freezer.
+
+**Histórico de ajustes:**
+- 08/12/2026: 390 → 374 g/kg (-4%) · 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). Todos os ingredientes proporcionais.
 
 #### Arroz integral cozido
 
@@ -1514,18 +1542,18 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Arroz integral à primavera
 
-**Fator: 337 g de arroz integral cru por 1 kg pronto · 1 kg cru rende 2.97 kg · ganha 197%**
+**Fator: 374 g de arroz integral cru por 1 kg pronto · 1 kg cru rende 2.67 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Arroz integral cru | 336,5 g |
-| Água | 3,365 L |
-| Sal grosso | 33,7 g |
-| Cenoura em cubos pequenos | 114,4 g |
-| Brócolis em floretes pequenos | 114,4 g |
-| Milho em grão (in natura congelado) | 107,7 g |
-| Alho amassado | 13,5 g |
-| Azeite | 26,9 ml |
+| Arroz integral cru | 373 g |
+| Água | 3,734 L |
+| Sal grosso | 37,4 g |
+| Cenoura em cubos pequenos | 127 g |
+| Brócolis em floretes pequenos | 127 g |
+| Milho em grão (in natura congelado) | 120 g |
+| Alho amassado | 15 g |
+| Azeite | 29,9 ml |
 
 **Tempos:** Cozimento do arroz integral: 35–40 minutos Branqueamento dos legumes: 2–3 min + choque em água gelada
 
@@ -1538,6 +1566,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Os legumes entram frios e escorridos. Legume morno solta água e o arroz azeda o ponto no freezer. Cortes pequenos e uniformes garantem que a marmita reaqueça por igual. O arroz integral tem que sair firme. Ele amolece no reaquecimento. Registro: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)
 
 **Histórico de ajustes:**
+- 08/12/2026: 337 → 374 g/kg (+11%) · 40 L8: rendeu só para 36 (foi o que travou a L8). Todos os ingredientes proporcionais.
 - out/2026: 250 g arroz/kg → 337 g arroz/kg (+34,6%) · Lote para 35 L5 rendeu 26. Legumes proporcionais.
 
 #### Feijão carioca caseiro
@@ -1571,18 +1600,18 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Feijão preto caseiro
 
-**Fator: 412 g de feijão preto cru por 1 kg pronto · 1 kg cru rende 2.42 kg · ganha 142%**
+**Fator: 314 g de feijão preto cru por 1 kg pronto · 1 kg cru rende 3.18 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Feijão preto cru | 412,5 g |
-| Água para cozimento | 2,19 L |
-| Folha de louro | 1,25 un |
-| Pó de bacon | 22,5 g |
-| Alho amassado (3 dentes) | 11,2 g |
-| Cebola picada fina (1/2 média) | 62,5 g |
-| Azeite ou óleo | 18,8 ml |
-| Sal | 15 g |
+| Feijão preto cru | 314 g |
+| Água para cozimento | 1,667 L |
+| Folha de louro | 1 un |
+| Pó de bacon | 17,1 g |
+| Alho amassado (3 dentes) | 8,5 g |
+| Cebola picada fina (1/2 média) | 47,6 g |
+| Azeite ou óleo | 14,3 ml |
+| Sal | 11,4 g |
 
 **Tempos:** Panela de pressão: 25–30 minutos após pegar pressão Apuro final: 10 minutos em fogo meio-aberto
 
@@ -1595,6 +1624,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** O feijão preto solta mais amido e escurece o caldo — ele engrossa mais que o carioca no freezer, então deixar visivelmente mais ralo. Não misturar lotes de preto e carioca no mesmo resfriamento — a cor migra. Registro: 412,5 g de feijão preto cru por kg cozido · ajustado em 30/11/2026 pela L7 (estimado, confirmar pesando)
 
 **Histórico de ajustes:**
+- 08/12/2026: 412,5 → 314 g/kg (-24%) · 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. Todos os ingredientes proporcionais.
 - 30/11/2026: fator +25% · L7 de 30/11: pedidas 50, montadas 40 (faltou feijão preto). Receita proporcional a 412,5 g de feijão cru por kg pronto. Assumido faltante de 20%;
 - confirmar pesando o lote.
 
@@ -1621,17 +1651,17 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Lentilha cozida
 
-**Fator: 268 g de lentilha crua por 1 kg pronto · 1 kg cru rende 3.73 kg · ganha 273%**
+**Fator: 224 g de lentilha crua por 1 kg pronto · 1 kg cru rende 4.46 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Lentilha crua | 268 g |
-| Água para cozimento | 0,97 L |
-| Folha de louro | 1 un |
-| Cebola picada fina | 50 g |
-| Alho amassado | 10 g |
-| Azeite | 15 ml |
-| Sal | 10 g |
+| Lentilha crua | 224 g |
+| Água para cozimento | 0,811 L |
+| Folha de louro | 0,8 un |
+| Cebola picada fina | 41,8 g |
+| Alho amassado | 8,4 g |
+| Azeite | 12,5 ml |
+| Sal | 8,4 g |
 
 **Tempos:** Demolho: 1–2 horas (opcional, acelera e uniformiza) Cozimento: 15–20 minutos em água fervente, sem pressão
 
@@ -1644,6 +1674,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Fator aferido em produção real (09/2026): 1,743 kg crus renderam 6,5 kg. Ficha ajustada para 268 g por kg. Se o grão estiver desmanchando, reduzir o tempo de cozimento. Sal durante o cozimento endurece a casca da lentilha — só temperar no final. Grão inteiro, nunca papa. Lentilha passada do ponto vira purê no reaquecimento. Este é um fator informado pela operação (FR 2,3) com verificação de bancada recomendada: 415 g × 2,4 = 1 kg. Conferir em uma produção real e travar o número. Registro: 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026)
 
 **Histórico de ajustes:**
+- 08/12/2026: 268 → 224 g/kg (-16%) · 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. Todos os ingredientes proporcionais.
 - out/2026: 415 g crua/kg → 268 g crua/kg · 1,743 kg crus renderam 6,5 kg.
 
 #### Polenta cremosa firme
@@ -1789,14 +1820,14 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Fusilli cozido
 
-**Fator: 391 g de fusilli seco por 1 kg pronto · 1 kg cru rende 2.56 kg · ganha 156%**
+**Fator: 310 g de fusilli seco por 1 kg pronto · 1 kg cru rende 3.23 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Fusilli seco | 391,3 g |
-| Água | 3,913 L |
-| Sal grosso (10 g/L de água) | 39,1 g |
-| Azeite de oliva (pós-choque) | 13 ml |
+| Fusilli seco | 310 g |
+| Água | 3,102 L |
+| Sal grosso (10 g/L de água) | 31 g |
+| Azeite de oliva (pós-choque) | 10,3 ml |
 
 **Tempos:** Fervura: 6 minutos exatos Choque térmico: imediato
 
@@ -1807,29 +1838,32 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** O fusilli tem espirais que retêm água. Escorrer com mais atenção que o penne, sacudindo o escorredor. Mesmo rendimento e tempo do penne — pode ser produzido no mesmo turno e na mesma panela. Registro: 391 g cru por kg pronto · rende 2.56 kg por kg cru · aferido em produção real: 40 P10 pedidas, rendeu para 46 (semana 27/10/2026)
 
 **Histórico de ajustes:**
+- 09/12/2026: 391 → 310 g/kg (-21%) · 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. Todos os ingredientes proporcionais.
 - out/2026: 450 g seco/kg → 391 g seco/kg · Lote para 40 P10 rendeu 46.
 
 #### Massa de panqueca (com água)
 
-**Fator: 300 g de farinha de trigo por 1 kg pronto · 1 kg cru rende 3.33 kg · ganha 233%**
+**Fator: 625 g de farinha de trigo por 1 kg pronto · 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (receita real da casa, 10/12/2026)**
 
-| Ingrediente | 1 kg pronto |
-|---|---|
-| Água em temperatura ambiente | 720 ml |
-| Ovos inteiros | 4 un |
-| Farinha de trigo | 300 g |
-| Amido de milho | 20 g |
-| Óleo ou manteiga derretida | 50 ml |
-| Sal | 6g |
+| Ingrediente | 1 kg pronto (25 massas) | Por massa (~40 g) | 80 massas |
+|---|---|---|---|
+| Farinha de trigo | 625 g | 25 g | 2 kg |
+| Água em temperatura ambiente | 937,5 ml | 37,5 ml | 3 L |
+| Ovos inteiros | 2,5 un | 0,1 un | 8 un |
+| Sal | 12 g | 0,5 g | 40 g (a confirmar) |
+| Óleo para untar a frigideira | a gosto | — | — |
 
 **Tempos:** Descanso da massa: 15–20 minutos Cada disco na frigideira: ≈ 1 min por lado
 
-1. Bater todos os ingredientes no liquidificador até a massa ficar completamente lisa.
+1. Bater farinha, água, ovos e sal no liquidificador até a massa ficar completamente lisa (80 massas: 2 kg de farinha, 3 L de água, 8 ovos).
 2. Deixar a massa descansar de 15 a 20 minutos antes de usar — isso hidrata a farinha e elimina bolhas.
 3. Untar levemente a frigideira antiaderente e fazer discos de 40 a 50 g cada.
 4. Empilhar os discos separados por papel-manteiga e deixar esfriar completamente antes do recheio.
 
-**Observações:** Na P5, contar em UNIDADES, não em peso: 2 massas de panqueca por marmita — 50 marmitas = 100 massas. Cada massa pesa cerca de 40 g. Os ovos são estruturais nesta receita. Como não há leite, são eles que seguram a massa no descongelamento. O amido de milho mantém a massa macia após descongelar — não substituir por farinha. Nunca rechear a panqueca quente. O vapor preso encharca o disco e ele rasga no reaquecimento.
+**Observações:** Na P5, contar em UNIDADES, não em peso: 2 massas de panqueca por marmita — 50 marmitas = 100 massas. Cada massa pesa cerca de 40 g. Os ovos são estruturais nesta receita. Como não há leite, são eles que seguram a massa no descongelamento. Nunca rechear a panqueca quente. O vapor preso encharca o disco e ele rasga no reaquecimento.
+
+**Histórico de ajustes:**
+- 10/12/2026: 300 → 625 g/kg (+108%) · Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). Todos os ingredientes proporcionais.
 
 #### Massa de panqueca sem glúten
 
@@ -2120,14 +2154,14 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Brócolis branqueado
 
-**Fator: 1.150 g de brócolis em floretes (já limpo) por 1 kg pronto · 1 kg cru rende 0.87 kg · perde 13%**
+**Fator: 1.040 g de brócolis em floretes (já limpo) por 1 kg pronto · 1 kg cru rende 0.96 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Brócolis em floretes já limpos | 1,150 kg |
-| Sal para a água | 10 g |
-| Azeite | 10 ml |
-| Alho amassado (opcional) | 8g |
+| Brócolis em floretes já limpos | 1,040 kg |
+| Sal para a água | 9 g |
+| Azeite | 9 ml |
+| Alho amassado (opcional) | 7,2 g |
 
 **Tempos:** Branqueamento: 2–3 minutos Choque em água gelada: imediato
 
@@ -2137,6 +2171,9 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 4. Escorrer muito bem e regar com fio de azeite (e alho, se a marmita pedir refogado).
 
 **Observações:** Brócolis é o vegetal que mais entrega ponto errado na marmita. Passou de 3 minutos, amarela e amolece. O choque térmico é o que trava a cor. Sem gelo, o verde vira oliva no congelamento. Fator de correção travado em 1,20: para cada quilo de florete limpo, comprar 1,2 kg de brócolis bruto. Número informado pela operação.
+
+**Histórico de ajustes:**
+- 09/12/2026: 1.150 → 1.040 g/kg (-10%) · Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). Todos os ingredientes proporcionais.
 
 #### Caldo (creme) de batata inglesa
 
@@ -2391,15 +2428,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Purê de batata inglesa
 
-**Fator: 1.080 g de batata inglesa crua descascada por 1 kg pronto · 1 kg cru rende 0.93 kg · perde 7%**
+**Fator: 960 g de batata inglesa crua descascada por 1 kg pronto · 1 kg cru rende 1.04 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata inglesa crua já descascada | 1,080 kg |
-| Manteiga gelada | 54 g |
-| Creme de leite UHT | 90 g |
-| Sal | 10,8 g |
-| Alho amassado | 7,2 g |
+| Batata inglesa crua já descascada | 0,960 kg |
+| Manteiga gelada | 48 g |
+| Creme de leite UHT | 80 g |
+| Sal | 9,6 g |
+| Alho amassado | 6,4 g |
 
 **Tempos:** Cozimento: até a batata desmanchar ao espetar
 
@@ -2412,6 +2449,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Ajuste de 09/2026: quantidades reduzidas em 10% por sobra em produção real. O creme de leite não é sabor, é estabilizante. É ele que impede o purê de separar água no descongelamento — não retirar da receita. Manteiga gelada na batata quente cria a emulsão correta; manteiga derretida deixa o purê oleoso. Escorrer a batata a fundo. Água residual é a causa número um de purê aguado depois do freezer.
 
 **Histórico de ajustes:**
+- 09/12/2026: 1.080 → 960 g/kg (-11%) · 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). Todos os ingredientes proporcionais.
 - set/2026: 100% → 90% (−10%) · Estavam sobrando. Tudo reduzido em 10%, inclusive manteiga, creme de leite, sal e água.
 
 #### Purê de batata-doce
@@ -2476,15 +2514,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Purê de moranga cabotiá
 
-**Fator: 1.350 g de moranga cabotiá com casca por 1 kg pronto · 1 kg cru rende 0.74 kg · perde 26%**
+**Fator: 1.133 g de moranga cabotiá com casca por 1 kg pronto · 1 kg cru rende 0.88 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Moranga cabotiá com casca | 1,350 kg |
-| Manteiga | 36 g |
-| Noz-moscada | 0,9 g |
-| Sal | 10,8 g |
-| Alho amassado | 7,2 g |
+| Moranga cabotiá com casca | 1,133 kg |
+| Manteiga | 30,2 g |
+| Noz-moscada | 0,8 g |
+| Sal | 9,1 g |
+| Alho amassado | 6 g |
 
 **Tempos:** Cozimento: ≈ 20 minutos na água já fervendo, até ficar macia
 
@@ -2496,18 +2534,19 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Ajuste de 09/2026: quantidades reduzidas em 10% por sobra em produção real. Escorrer a moranga a fundo antes de bater. Purê aguado vira poça no fundo da marmita depois de descongelado. Nunca embalar o purê quente. O vapor vira cristais de gelo e o purê descongela aguado. O fator 1,5 kg → 1 kg já inclui casca e sementes. Pesar a moranga inteira na entrada.
 
 **Histórico de ajustes:**
+- 08/12/2026: 1.350 → 1.133 g/kg (-16%) · 40 L8: saíram 36 e sobrou 1,4 kg (rendeu 5,72 kg com 6,48 kg de moranga). Todos os ingredientes proporcionais.
 - set/2026: 100% → 90% (−10%) · Estavam sobrando. Tudo reduzido em 10%, inclusive manteiga, creme de leite, sal e água.
 
 #### Purê de moranga cabotiá (SG/SL)
 
-**Fator: 1.350 g de moranga cabotiá com casca por 1 kg pronto · 1 kg cru rende 0.74 kg · perde 26%**
+**Fator: 1.133 g de moranga cabotiá com casca por 1 kg pronto · 1 kg cru rende 0.88 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Moranga cabotiá com casca | 1,350 kg |
-| Azeite | 36 ml |
-| Alho amassado | 7g |
-| Sal | 11 g |
+| Moranga cabotiá com casca | 1,133 kg |
+| Azeite | 30,2 ml |
+| Alho amassado | 5,9 g |
+| Sal | 9,2 g |
 
 **Tempos:** Cozimento até macia
 
@@ -2518,6 +2557,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** VERSÃO SEM LÁCTEOS: azeite no lugar de manteiga, leite e creme de leite. Utensílios separados da produção comum. Registro: 1350 g de moranga cabotiá com casca por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido
 
 **Histórico de ajustes:**
+- 08/12/2026: 1.350 → 1.133 g/kg (-16%) · Mesmo ajuste do purê de moranga comum (L8 de 08/12). Todos os ingredientes proporcionais.
 - set/2026: 100% → 90% (−10%) · Estavam sobrando. Tudo reduzido em 10%, inclusive manteiga, creme de leite, sal e água.
 
 #### Repolho refogado
@@ -2661,15 +2701,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Molho bechamel (molho branco)
 
-**Fator: 1.000 g de leite integral por 1 kg pronto · 1 kg cru rende 1.00 kg**
+**Fator: 944 g de leite integral por 1 kg pronto · 1 kg cru rende 1.06 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Leite integral | 1,000 L |
-| Farinha de trigo | 40 g |
-| Manteiga ou margarina | 60 g |
-| Noz-moscada | 1 g |
-| Sal | 10 g |
+| Leite integral | 0,944 L |
+| Farinha de trigo | 37,8 g |
+| Manteiga ou margarina | 56,6 g |
+| Noz-moscada | 0,9 g |
+| Sal | 9,4 g |
 
 **Tempos:** Cozimento do roux: 2 minutos Molho: até engrossar + 3 minutos
 
@@ -2682,6 +2722,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Ajuste de 13/10/2026: receita aumentada em 22,7% — faltou molho para 10 L2. O molho reduz mais do que a ficha previa. Molho branco de marmita congelada tem que sair mais ralo que o convencional — ele engrossa muito no freezer. A farinha é o estabilizador que impede o molho de talhar no degelo. Não reduzir a quantidade. Filme plástico em contato com a superfície durante o resfriamento evita a formação de nata. Registro: Receita +22,7% · aferido em produção real: faltou molho para 10 L2 (13/10/2026)
 
 **Histórico de ajustes:**
+- 09/12/2026: 1.000 → 944 g/kg (-6%) · 46 P10 + 600 g de sobra (500 g + 100 g no fusilli) = 5,2 kg com 4,908 L de leite (folha impressa com o fator antigo). Confirma a redução de 07/12. Todos os ingredientes proporcionais.
 - out/2026: 1.000 ml leite/kg → 1.227 ml leite/kg (+22,7%) · Faltou molho para 10 das 50 L2. Todos os ingredientes proporcionais.
 - 07/12/2026: 1.227 ml leite/kg → 1.000 ml leite/kg (−18,5%) · 50 L2: 4,295 L de leite e sobraram 2,3 L de molho. A conta direta daria 740 ml/kg, abaixo do peso dos próprios ingredientes (o molho não pode pesar mais do que leva), então a sobra indica porção menor que 70 g. Fator voltou ao valor de antes de out/2026; conferir a concha de 70 g na L2.
 
@@ -3385,16 +3426,16 @@ Personalizadas **nunca** entram na ficha oficial nem na planilha do cardápio. A
 - Azeite: 10 ml por kg
 - Alho amassado: 8 g por kg
 
-**Frango ao molho de laranja** · principal: Filé de peito de frango cru · cru 1275 g por kg pronto
-- Filé de peito de frango em cubos: 1275 g por kg
-- Alho amassado: 15 g por kg
-- Sal: 14 g por kg
-- Azeite: 20 ml por kg
-- Suco de laranja: 300 ml por kg
-- Mel: 25 g por kg
-- Shoyu: 15 ml por kg
-- Amido de milho: 7 g por kg
-- Gengibre ralado: 4 g por kg
+**Frango ao molho de laranja** · principal: Filé de peito de frango cru · cru 1342 g por kg pronto
+- Filé de peito de frango em cubos: 1342.0 g por kg
+- Alho amassado: 15.8 g por kg
+- Sal: 14.7 g por kg
+- Azeite: 21.1 ml por kg
+- Suco de laranja: 315.8 ml por kg
+- Mel: 26.3 g por kg
+- Shoyu: 15.8 ml por kg
+- Amido de milho: 7.4 g por kg
+- Gengibre ralado: 4.2 g por kg
 
 ### 9.3 Histórico de pedidos (extraído dos PDFs já entregues)
 
@@ -3811,7 +3852,17 @@ m G302.
 (embalagem G302 · adesivo genérico de personalizada · montar tudo frio)
 ```
 
+#### Laura Aguilar · 30 marmitas (D1 6, D2 12, D3 6, D4 6) · cliente nova em 14/12/2026
+
+Cardápio Fit Club (personalizado). D2 é 2x por semana, por isso 12 un (distribuição assumida: a confirmar). "100 g de legumes" = 50 g brócolis + 50 g cenoura cozida (assumido).
+- D1: 130 g iscas de carne aceboladas · 60 g arroz branco · 40 g ervilha · 100 g legumes (330 g)
+- D2: 100 g purê de moranga · 50 g brócolis · 50 g couve-flor · 130 g carne desfiada (330 g)
+- D3: 130 g frango grelhado · 80 g batata-doce · 40 g ervilha · 100 g legumes (350 g)
+- D4: 130 g carne moída · 60 g arroz branco · 80 g grão-de-bico · 100 g legumes (370 g)
+
 #### Duda Aguirre · 30 marmitas (DU1 8, DU2 8, DU3 7, DU4 7)
+
+**Atualização de 10/12/2026 (vale para os próximos pedidos):** DU1 = 90 g fusilli · 20 g molho branco · **130 g carne moída ao molho** · 50 g brócolis · 50 g cenoura (340 g). DU2 = 110 g arroz · 130 g strogonoff de frango · **100 g feijão preto** · 50 g repolho · 50 g milho (440 g). DU3 = 110 g arroz · **130 g iscas de carne grelhadas** · **100 g feijão preto** · 50 g cenoura · 50 g repolho (440 g). DU4 sem mudança.
 
 Semana de 16/11/2026.
 
