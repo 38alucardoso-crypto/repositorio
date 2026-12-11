@@ -17,3 +17,6 @@ DIAS=[
   "almoco_txt":[(600,"arroz branco"),(600,"frango grelhado"),(500,"feijão preto")],
   "obs":["L2: manjericão já vai misturado no penne e no molho branco"]},
 ]
+
+# pedido do João em 11/12: +500 g na paleta da carne desfiada
+AJUSTE_COMPRAS={("CARNES","Paleta para carne desfiada (peça, cortar em cubos grandes)","g",1):500}

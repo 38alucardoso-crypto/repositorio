@@ -2,14 +2,15 @@
 
 ## carnes_lote1
 - Peito de frango (filé) — 25,66 kg
-- Paleta bovina (iscas/cubos) — 24,26 kg
+- Paleta em iscas — 12,92 kg
 - Carne moída — 12,85 kg
+- Paleta para carne desfiada (peça, cortar em cubos grandes) — 11,84 kg
 - Filé de tilápia — 1,82 kg
 - Filé de salmão — 840 g
 
 ## carnes_lote2
 - Peito de frango (filé) — 28,63 kg
-- Paleta bovina (iscas/cubos) — 7,04 kg
+- Paleta em iscas — 7,04 kg
 - Carne moída — 6,83 kg
 
 ## horti
