@@ -147,6 +147,10 @@ def compras(prods_dias):
     return acc
 ACC=compras(PRODS)
 for (ct,nm,u,l),g in runpy.run_path(PED).get("AJUSTE_COMPRAS",{}).items(): ACC[(ct,nm,u,l)]=ACC.get((ct,nm,u,l),0)+g
+TEM=runpy.run_path(PED).get("ESTOQUE",{})  # nome de compra -> quantidade em g/ml/un
+for k in list(ACC):
+    if k[1] in TEM: ACC[k]=ACC[k]-TEM[k[1]]
+ACC={k:v for k,v in ACC.items() if v>0}
 def fq(q,u):
     if u=="un": return f"{math.ceil(q)} un"
     if u=="ml": return f"{q/1000:.1f} L".replace(".",",") if q>=1000 else f"{math.ceil(q/50)*50:.0f} ml"

@@ -51,26 +51,24 @@
 ## restante
 - Óleo para fritura — conferir o tacho (a ficha soma 39,6 L, mas o óleo é reaproveitado)
 - Arroz branco — 8,67 kg
-- Farinha panko — 6,52 kg
 - Ervilha congelada — 6,40 kg
-- Feijão preto — 5,63 kg
-- Leite integral — 5,6 L
-- Pappardelle — 4,32 kg
-- Fusilli — 2,39 kg
-- Feijão carioca — 2,35 kg
+- Farinha panko — 5,52 kg
+- Pappardelle — 3,72 kg
+- Feijão preto — 3,13 kg
 - Azeite — 2,3 L
 - Milho congelado — 2,03 kg
-- Arroz integral — 2,02 kg
-- Mussarela — 1,74 kg
-- Vinagre — 1,7 L
+- Feijão carioca — 1,95 kg
+- Leite integral — 1,6 L
 - Creme de leite — 1,58 kg
-- Lentilha — 1,56 kg
-- Manteiga / margarina — 1,53 kg
 - Penne — 1,44 kg
 - Óleo de soja — 1,3 L
+- Mussarela — 1,24 kg
 - Arroz arbóreo — 1,20 kg
-- Açúcar mascavo — 1,12 kg
 - Mandioca limpa congelada — 1,04 kg
+- Arroz integral — 1,02 kg
+- Fusilli — 900 g
+- Lentilha — 770 g
+- Manteiga / margarina — 530 g
 - Extrato de tomate — 490 g
 - Vinho branco seco — 400 ml
 - Açúcar — 360 g
@@ -78,6 +76,7 @@
 - Mix de grãos e sementes — 200 g
 - Grão-de-bico — 190 g
 - Espaguete integral — 140 g
+- Açúcar mascavo — 130 g
 - Linhaça dourada — 90 g
 - Ovos — 80 un
 - Amido de milho — 60 g
