@@ -13,6 +13,7 @@ Objetivo principal: **vendas diretas no site**.
 | 02/12/2026 | [Plano de dezembro (até 15/12)](2026-12-02-plano-dezembro.md) |
 | 05/12/2026 | [Check-up 3: 02 a 04/12](2026-12-05-checkup-3.md) |
 | 09/12/2026 | [Check-up 4: 02 a 08/12](2026-12-09-checkup-4.md) |
+| 12/12/2026 | [Check-up 5: testes da equipe, 02 a 11/12](2026-12-12-checkup-5.md) |
 
 ## Metas combinadas
 
@@ -62,3 +63,4 @@ Objetivo principal: **vendas diretas no site**.
 | 02/12/2026 | Vale refeição: orçamento R$ 25 → R$ 30/dia |
 | 02/12/2026 | Criada e ativada a campanha "FitLab \| Vendas \| Núcleo 25-44 \| Dez26" (R$ 40/dia, 25–44 anos, homens e mulheres, sem expansão de público; anúncios 1B, estatico vr e reels Gisele) |
 | 02/12/2026 | Total da conta: ~R$ 130/dia. Check-ups agendados para 05/12, 09/12 e 12/12 |
+| 09/12/2026 | A partir daqui a conta é operada pela equipe de tráfego pago do dono. Os check-ups passam a ser somente análise, sem alterações feitas por mim |
