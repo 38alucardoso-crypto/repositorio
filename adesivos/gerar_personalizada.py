@@ -8,10 +8,10 @@ CSV: codigo;nome;refeicao   (refeicao = ALMOÇO ou JANTA)
 """
 import argparse, csv, datetime, os
 from PIL import Image, ImageDraw
-from gerar_adesivo import font, wrap, load_bw, FONT_BOLD, FONT_REG, FONT_BLACK, W_MM, H_MM
+from gerar_adesivo import font, wrap, load_bw, FONT_BOLD, FONT_REG, FONT_BLACK, W_MM, H_MM, slug
 
 
-def render(codigo, nome, refeicao, fab, val, logo, dpi):
+def render(codigo, nome, refeicao, fab, val, logo, dpi, titulo="FIT CLUB"):
     mm = lambda v: round(v * dpi / 25.4)
     W, H = mm(W_MM), mm(H_MM)
     im = Image.new("1", (W, H), 1)
@@ -29,14 +29,17 @@ def render(codigo, nome, refeicao, fab, val, logo, dpi):
     tw = W - m - x0
 
     # FIT CLUB grande no topo
-    fc = font(FONT_BLACK, mm(5.2))
-    bb = d.textbbox((0, 0), "FIT CLUB", font=fc)
-    d.text((x0 + (tw - (bb[2] - bb[0])) / 2 - bb[0], m - bb[1]), "FIT CLUB", font=fc, fill=0)
+    for sz in (5.2, 4.8, 4.4, 4.0, 3.6):
+        fc = font(FONT_BLACK, mm(sz))
+        bb = d.textbbox((0, 0), titulo, font=fc)
+        if bb[2] - bb[0] <= tw:
+            break
+    d.text((x0 + (tw - (bb[2] - bb[0])) / 2 - bb[0], m - bb[1]), titulo, font=fc, fill=0)
     y_top = m + (bb[3] - bb[1]) + mm(1.2)
 
     # código + refeição (faixa preta com texto branco)
     fr = font(FONT_BOLD, mm(2.6))
-    tag = f"{codigo} · {refeicao}"
+    tag = f"{codigo} · {refeicao}" if codigo else refeicao
     tb = d.textbbox((0, 0), tag, font=fr)
     th = mm(3.6)
     d.rectangle([x0, y_top, x0 + tw, y_top + th], fill=0)
@@ -79,6 +82,7 @@ def main():
     here = os.path.dirname(os.path.abspath(__file__))
     ap = argparse.ArgumentParser()
     ap.add_argument("--lista", default=os.path.join(here, "personalizadas.csv"))
+    ap.add_argument("--titulo", default="FIT CLUB", help="texto grande do topo")
     ap.add_argument("--codigos", help="só estes códigos (ex.: R1,R3)")
     ap.add_argument("--fabricado", default="")
     ap.add_argument("--validade-dias", type=int, default=90)
@@ -98,9 +102,9 @@ def main():
     suf = "fab_" + fab.replace("/", "-") if fab else "fitclub"
     for r in rows:
         c = r["codigo"].strip().upper()
-        base = os.path.join(a.saida, f"{c}_{suf}")
+        base = os.path.join(a.saida, f"{c or slug(a.titulo + ' ' + r['nome'])}_{suf}")
         for dpi in (203, 300):
-            img = render(c, r["nome"].strip(), r["refeicao"].strip().upper(), fab, val, a.logo, dpi)
+            img = render(c, r["nome"].strip(), r["refeicao"].strip().upper(), fab, val, a.logo, dpi, a.titulo.upper())
             img.save(f"{base}_{dpi}dpi.png", dpi=(dpi, dpi))
             if dpi == 300:
                 img.convert("L").save(f"{base}.pdf", resolution=300)
