@@ -67,7 +67,7 @@ def fk(x,u="g"):
     if u=="un": return f"{math.ceil(x)} un"
     return (f"{x/1000:.3f}".replace(".",",")+(" kg" if u=="g" else " L")) if x>=1000 else f"{round(x)} {u}"
 def br(x): return f"{x:.2f}".replace(".",",")
-CRU={"Frango desfiado ao molho":"peito de frango","Carne moída ao molho de tomate":"carne moída","Frango teriyaki":"filé de peito de frango","Frango crocante em cubos (empanado)":"filé de peito de frango","Filé de frango à parmegiana (bife empanado)":"filé de peito de frango","Frango grelhado em cubos (com salmoura)":"filé de peito de frango","Iscas de frango aceboladas":"peito de frango","Ervilha e milho (in natura congelados)":"ervilha/milho congelado","Batata-doce assada":"batata-doce com casca","Couve refogada com farofa":"couve-manteiga","Penne cozido (L2)":"penne"}
+CRU={"Iscas de carne ao molho de tomate":"iscas de paleta","Carne moída light ao molho":"carne moída magra","Iscas de carne para strogonoff":"paleta em iscas","Strogonoff de carne":"paleta em iscas","Frango desfiado ao molho":"peito de frango","Carne moída ao molho de tomate":"carne moída","Frango teriyaki":"filé de peito de frango","Frango crocante em cubos (empanado)":"filé de peito de frango","Filé de frango à parmegiana (bife empanado)":"filé de peito de frango","Frango grelhado em cubos (com salmoura)":"filé de peito de frango","Iscas de frango aceboladas":"peito de frango","Ervilha e milho (in natura congelados)":"ervilha/milho congelado","Batata-doce assada":"batata-doce com casca","Couve refogada com farofa":"couve-manteiga","Penne cozido (L2)":"penne"}
 def curto(n): return re.sub(r"\b(crua?|seco|limpa?|com casca|já descascada|descascada|em cubos.*|em rodelas|em floretes.*|cortada.*|fatiado fino|e congelada|maduro|já limpos)\b","",n.split("(")[0].lower()).replace(" ,","").strip(" ,")
 ROWS_ALM=lambda d:" · ".join(f"{g} g {n}" for g,n in d["almoco_txt"])
 def folha(d):
@@ -83,7 +83,7 @@ def folha(d):
             nm=html.escape(NOME.get(f,f))
             if f in emb:
                 sb+=f"<tr><td>{nm}</td><td class=k>{br(kg)} kg</td><td class=c>↓ separado</td><td class=ok></td></tr>"
-                sb+=f"<tr class=sb><td>↳ {CRU[f]} pronta</td><td class=k>{br(kg-emb[f])} kg</td><td class=c>{cru}</td><td class=ok>☐</td></tr>"
+                sb+=f"<tr class=sb><td>↳ {CRU.get(f,curto(n))} pronta</td><td class=k>{br(kg-emb[f])} kg</td><td class=c>{cru}</td><td class=ok>☐</td></tr>"
                 sb+=f"<tr class=sb><td>↳ molho de tomate ⚠ pesar: só este vai na panela</td><td class=k>{br(emb[f])} kg</td><td class=c>vem do molho de tomate</td><td class=ok></td></tr>"
             else:
                 obs=f"<div class=obs>inclui {br(sum(emb.values()))} kg que vão na panela da carne/frango</div>" if f==SUGO and emb else ""
@@ -125,10 +125,10 @@ def expand(f,kg,acc):
         if re.match(r"(SALMOURA — |MOLHO — )?água|caldo de legumes",n,re.I): continue
         acc[(n,u)]=acc.get((n,u),0)+q
 MAP=[(r"óleo para fritura","RESTO","Óleo para fritura",1),(r"couve-manteiga","HORTI","Couve-manteiga",1),(r"couve-flor","HORTI","Couve-flor (floretes)",1.25),(r"óleo|azeite.*óleo|óleo.*azeite","RESTO","Óleo de soja",1),(r"azeite","RESTO","Azeite",1),(r"creme de leite","RESTO","Creme de leite",1),(r"manteiga|margarina","RESTO","Manteiga / margarina",1),
- (r"carne moída","CARNES","Carne moída",1),(r"paleta bovina em cubos grandes","CARNES","Paleta para carne desfiada (peça, cortar em cubos grandes)",1),(r"paleta","CARNES","Paleta em iscas",1),(r"peito de frango|filé de peito","CARNES","Peito de frango (filé)",1),(r"tilápia","CARNES","Filé de tilápia",1),(r"salmão","CARNES","Filé de salmão",1),
+ (r"patinho|coxão","CARNES","Carne moída magra (patinho ou coxão-mole)",1),(r"sobrecoxa","CARNES","Sobrecoxa desossada sem pele",1),(r"carne moída","CARNES","Carne moída",1),(r"paleta bovina em cubos grandes","CARNES","Paleta para carne desfiada (peça, cortar em cubos grandes)",1),(r"paleta","CARNES","Paleta em iscas",1),(r"peito de frango|filé de peito","CARNES","Peito de frango (filé)",1),(r"tilápia","CARNES","Filé de tilápia",1),(r"salmão","CARNES","Filé de salmão",1),
  (r"alho-poró","HORTI","Alho-poró",1.3),(r"cebola","HORTI","Cebola",1.11),(r"\balho\b","HORTI","Alho",1.18),(r"tomate maduro","HORTI","Tomate maduro",1.03),(r"moranga","HORTI","Moranga cabotiá (com casca)",1),(r"cenoura","HORTI","Cenoura",1.18),(r"beterraba","HORTI","Beterraba",1),(r"batata baby","HORTI","Batata baby",1),(r"batata-doce","HORTI","Batata-doce",1),(r"batata inglesa crua com casca","HORTI","Batata inglesa",1),(r"batata inglesa","HORTI","Batata inglesa",1.18),(r"brócolis","HORTI","Brócolis (floretes)",1.6),(r"repolho","HORTI","Repolho",1.1),(r"salsinha","HORTI","Salsinha",1),(r"manjericão fresco","HORTI","Manjericão fresco",1),(r"gengibre","HORTI","Gengibre",1.1),(r"suco de laranja","HORTI","Laranja (suco)",1),(r"mandioca","RESTO","Mandioca limpa congelada",1),
  (r"ervilha ou milho|ervilha","RESTO","Ervilha congelada",1),(r"milho em grão","RESTO","Milho congelado",1),
- (r"leite","RESTO","Leite integral",1),(r"ovos","RESTO","Ovos",1),(r"arroz branco","RESTO","Arroz branco",1),(r"arroz integral","RESTO","Arroz integral",1),(r"arroz arbóreo","RESTO","Arroz arbóreo",1),(r"fusilli","RESTO","Fusilli",1),(r"pappardelle","RESTO","Pappardelle",1),(r"penne","RESTO","Penne",1),(r"espaguete integral","RESTO","Espaguete integral",1),(r"feijão preto","RESTO","Feijão preto",1),(r"feijão carioca","RESTO","Feijão carioca",1),(r"lentilha","RESTO","Lentilha",1),(r"grão-de-bico","RESTO","Grão-de-bico",1),(r"farinha panko","RESTO","Farinha panko",1),(r"farinha de trigo","RESTO","Farinha de trigo",1),(r"farinha de mandioca","RESTO","Farinha de mandioca",1),(r"amido","RESTO","Amido de milho",1),(r"extrato de tomate","RESTO","Extrato de tomate",1),(r"mostarda","RESTO","Mostarda amarela",1),(r"açúcar mascavo","RESTO","Açúcar mascavo",1),(r"açúcar","RESTO","Açúcar",1),(r"mel\b","RESTO","Mel",1),(r"vinagre","RESTO","Vinagre",1),(r"vinho","RESTO","Vinho branco seco",1),(r"mussarela","RESTO","Mussarela",1),(r"linhaça","RESTO","Linhaça dourada",1),(r"mix de grãos","RESTO","Mix de grãos e sementes",1),
+ (r"leite","RESTO","Leite integral",1),(r"\bovos?\b","RESTO","Ovos",1),(r"arroz branco","RESTO","Arroz branco",1),(r"arroz integral","RESTO","Arroz integral",1),(r"arroz arbóreo","RESTO","Arroz arbóreo",1),(r"fusilli","RESTO","Fusilli",1),(r"pappardelle","RESTO","Pappardelle",1),(r"penne","RESTO","Penne",1),(r"espaguete integral","RESTO","Espaguete integral",1),(r"feijão preto","RESTO","Feijão preto",1),(r"feijão carioca","RESTO","Feijão carioca",1),(r"lentilha","RESTO","Lentilha",1),(r"grão-de-bico","RESTO","Grão-de-bico",1),(r"farinha panko","RESTO","Farinha panko",1),(r"farinha de trigo|farinha para polvilhar","RESTO","Farinha de trigo",1),(r"farinha de mandioca","RESTO","Farinha de mandioca",1),(r"amido","RESTO","Amido de milho",1),(r"extrato de tomate","RESTO","Extrato de tomate",1),(r"mostarda","RESTO","Mostarda amarela",1),(r"açúcar mascavo","RESTO","Açúcar mascavo",1),(r"açúcar","RESTO","Açúcar",1),(r"mel\b","RESTO","Mel",1),(r"vinagre","RESTO","Vinagre",1),(r"vinho","RESTO","Vinho branco seco",1),(r"mussarela","RESTO","Mussarela",1),(r"linhaça","RESTO","Linhaça dourada",1),(r"mix de grãos","RESTO","Mix de grãos e sementes",1),
  (r"sal grosso","TEMP","Sal grosso",1),(r"\bsal\b","TEMP","Sal",1),(r"páprica defumada","TEMP","Páprica defumada",1),(r"páprica","TEMP","Páprica doce",1),(r"pimenta","TEMP","Pimenta-do-reino",1),(r"noz-moscada","TEMP","Noz-moscada",1),(r"louro","TEMP","Folha de louro",1),(r"bacon","TEMP","Bacon em pó",1),(r"lemon pepper","TEMP","Lemon pepper",1),(r"orégano|manjericão ou orégano","TEMP","Orégano",1),(r"canela","TEMP","Canela em pó",1),(r"shoyu","TEMP","Shoyu",1),(r"gergelim","TEMP","Gergelim",1)]
 def classif(n):
     for rx,ct,nm,lf in MAP:
@@ -142,7 +142,9 @@ def compras(prods_dias):
         _,ext=dia_prod(d)
         for n,g in ext.items(): a[(n,"g")]=a.get((n,"g"),0)+g
         for (n,u),q in a.items():
-            ct,nm,lf=classif(n); k=(ct,nm,u,d["lote"] if ct=="CARNES" else 0)
+            ct,nm,lf=classif(n)
+            if re.search(r"ovo",n,re.I) and u=="g": q,u=q/50,"un"
+            k=(ct,nm,u,d["lote"] if ct=="CARNES" else 0)
             acc[k]=acc.get(k,0)+q*lf
     return acc
 ACC=compras(PRODS)
