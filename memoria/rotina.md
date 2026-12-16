@@ -73,3 +73,8 @@ Seg 40 H1 · 40 H6 · 40 P7 · 30 P8 · Ter 30 H4 · 30 L1 · 30 M01 · 30 M03 �
 Almoço da equipe: quando o João escreve "feijão, mas não precisa somar", o feijão fica fora da produção e das compras.
 Compras saíram sem desconto de estoque. Lista "🛒 Compras · semana 21/12" no Trello, num lote só (segunda).
 Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não foi descontada.
+
+### 16/12/2026 · produção de quarta (50 L5 · 40 P1 · 15 Rosa)
+- Iscas de paleta grelhadas 1138 → 1373 g/kg: faltou isca para 18 P1. Provável causa: desde 10/12 o caldo vira o molho da carne, então a isca escorrida pesa menos. (O fator de 09/12 foi medido antes dessa regra.)
+- Lentilha 224 → 201 g/kg (sobraram 760 g). Arroz integral à primavera 374 → 281 g/kg (sobrou 1,636 kg).
+- Frango ao molho de laranja (Rosa): sobraram 300 g, mas a folha pedia só 160 g (215 g crus). Fator não mexido; perguntar quanto frango cru foi usado.

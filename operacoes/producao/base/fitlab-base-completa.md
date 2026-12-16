@@ -197,7 +197,7 @@ Iscas de carne para strogonoff paleta bovina limpa em iscas 1.235 g 0.81 kg esti
 Iscas de filé mignon grelhadas filé mignon limpo. em iscas 1.330 g 0.75 kg estimado
 Iscas de frango aceboladas peito de frango cru 1.250 g 0.80 kg padrão
 Iscas de frango para strogonoff peito de frango cru 1.400 g 0.71 kg estimado
-Iscas de paleta grelhadas paleta bovina limpa. em iscas 1.138 g 0.88 kg aferido
+Iscas de paleta grelhadas paleta bovina limpa. em iscas 1.373 g 0.73 kg aferido
 Lasanha de carne carne moída crua 800 g 1.25 kg estimado
 Lombo suíno grelhado lombo suíno limpo 1.300 g 0.77 kg estimado
 Paleta de porco ao molho paleta de porco 1.430 g 0.70 kg estimado
@@ -210,11 +210,11 @@ Tilápia grelhada filé de tilápia cru 1.400 g 0.71 kg padrão
 Arroz e grãos · 10
 Arroz branco soltinho (método massa) arroz branco cru 374 g 2.67 kg aferido
 Arroz integral cozido arroz integral cru 333 g 3.00 kg estimado
-Arroz integral à primavera arroz integral cru 374 g 2.67 kg aferido
+Arroz integral à primavera arroz integral cru 281 g 3.56 kg aferido
 Feijão carioca caseiro feijão carioca cru 233 g 4.29 kg aferido
 Feijão preto caseiro feijão preto cru 314 g 3.18 kg aferido
 Grão-de-bico cozido grão-de-bico cru 380 g 2.63 kg estimado
-Lentilha cozida lentilha crua 224 g 4.46 kg aferido
+Lentilha cozida lentilha crua 201 g 4.98 kg aferido
 Polenta cremosa firme fubá 170 g 5.88 kg estimado
 Risoto de alho-poró arroz arbóreo cru 240 g 4.17 kg aferido
 Risoto de moranga cabotiá arroz arbóreo cru 255 g 3.92 kg aferido
@@ -324,9 +324,9 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz integral à primavera | Arroz integral à primavera | 100 | 374 | Arroz integral cru |
-| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1138 | Paleta bovina limpa, em iscas |
-| 120g lentilha | Lentilha cozida | 120 | 224 | Lentilha crua |
+| 100g arroz integral à primavera | Arroz integral à primavera | 100 | 281 | Arroz integral cru |
+| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1373 | Paleta bovina limpa, em iscas |
+| 120g lentilha | Lentilha cozida | 120 | 201 | Lentilha crua |
 
 **L6** · G302 · 300 g de preparações
 
@@ -349,7 +349,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz integral à primavera | Arroz integral à primavera | 120 | 374 | Arroz integral cru |
+| 120g arroz integral à primavera | Arroz integral à primavera | 120 | 281 | Arroz integral cru |
 | 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
 | 120g purê de moranga | Purê de moranga cabotiá | 120 | 1133 | Moranga cabotiá com casca |
 
@@ -359,7 +359,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 |---|---|---|---|---|
 | 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
 | 120g frango ao molho de laranja com linhaça dourada | Frango ao molho de laranja | 120 | 1342 | Filé de peito de frango cru |
-| 120g lentilha | Lentilha cozida | 120 | 224 | Lentilha crua |
+| 120g lentilha | Lentilha cozida | 120 | 201 | Lentilha crua |
 
 
 ### Linha High Carb (6 códigos)
@@ -428,7 +428,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 |---|---|---|---|---|
 | 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
 | 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
-| 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1138 | Paleta bovina limpa, em iscas |
+| 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1373 | Paleta bovina limpa, em iscas |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
 
 **P2** · G302 · 360 g de preparações
@@ -506,7 +506,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 |---|---|---|---|---|
 | 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
 | 100g molho branco | Molho bechamel (molho branco) | 100 | 944 | Leite integral |
-| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1138 | Paleta bovina limpa, em iscas |
+| 120g iscas de carne | Iscas de paleta grelhadas | 120 | 1373 | Paleta bovina limpa, em iscas |
 | 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
 
 **P11** · G302 · 440 g de preparações
@@ -639,14 +639,14 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Nhoque de batata-doce | Massas | Batata-doce crua descascada | 700 | 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026) | FitLab (aferido em produção real, 11/2026) |
 | Massa de panqueca (com água) | Massas | Farinha de trigo | 625 | 625 g cru por kg pronto · aferido em produção real (10/12/2026): Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). · antes: Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g| FitLab |
 | Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 374 | 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). · antes: 390 g cru → 1 kg cozido · FR 2,56| FitLab |
-| Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 374 | 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu só para 36 (foi o que travou a L8). · antes: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)| FitLab (aferido em produção real, 10/2026) |
+| Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 281 | 281 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5: sobraram 1,636 kg (1,865 kg crus renderam 6,64 kg) · antes: 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu só para 36 (foi o que travou a L8). · antes: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Risoto de alho-poró | Arroz e grãos | Arroz arbóreo cru | 240 | 240 g cru → 1 kg cozido · FR 4.17 · aferido em produção real: 1,2 kg crus renderam 5 kg — pedido 40 L4, deu para 50 (09/2026) | FitLab (aferido em produção real, 09/2026) |
 | Risoto de moranga cabotiá | Arroz e grãos | Arroz arbóreo cru | 255 | 255 g de arroz arbóreo por kg pronto · receita −27,3% · aferido em produção real: lote para 40 H6 rendeu 55 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Feijão carioca caseiro | Arroz e grãos | Feijão carioca cru | 233 | 233 g cru → 1 kg cozido · FR 4,29 · aferido em 07/12/2026 (60 P14: sobraram 3 kg) | FitLab (aferido em produção real, 12/2026) |
 | Feijão preto caseiro | Arroz e grãos | Feijão preto cru | 314 | 314 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. · antes: 412,5 g cru → 1 kg cozido · FR 2,42 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Lentilha cozida | Arroz e grãos | Lentilha crua | 224 | 224 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. · antes: 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026)| FitLab (aferido em produção real, 09/2026) |
+| Lentilha cozida | Arroz e grãos | Lentilha crua | 201 | 201 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5 + almoço: sobraram 760 g (1,456 kg crus renderam 7,26 kg) · antes: 224 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. · antes: 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026)| FitLab (aferido em produção real, 09/2026) |
 | Sobrecoxa assada na air fryer (galeto) | Proteínas | Sobrecoxa desossada sem pele | 2000 | 2000 g cru por kg pronto · rende 0.50 kg por kg cru · aferido em produção real: 40 L1 pedidas, faltou para 10 (rendeu 30) (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
-| Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1138 | 1.138 g cru por kg pronto · aferido em produção real (09/12/2026): 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). · antes: 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70| FitLab |
+| Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1373 | 1.373 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5 + 40 P1 + almoço: faltou isca para 18 P1 (1,8 kg). 11,949 kg de paleta renderam 8,70 kg. Desde 10/12 o caldo sai como molho da carne (40 g por marmita), então a isca escorrida pesa menos · antes: 1.138 g cru por kg pronto · aferido em produção real (09/12/2026): 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). · antes: 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70| FitLab |
 | Frango crocante em cubos (empanado) | Proteínas | Filé de peito de frango cru | 1733 | 1733 g cru por kg pronto · rende 0.58 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 30 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Filé de frango à parmegiana (bife empanado) | Proteínas | Filé de peito de frango cru | 1677 | 1677 g cru por kg pronto · rende 0.60 kg por kg cru · aferido em produção real: 40 H5 pedidas, rendeu para 31 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Carne de panela desfiada (paleta) | Proteínas | Paleta bovina crua | 776 | 776 g cru por kg pronto · aferido em produção real (16/12/2026): Ajuste fino a pedido do João: usar o valor medido em 15/12 (776 g/kg), sem folga. · antes: 800 g cru por kg pronto · aferido em produção real (16/12/2026): Terça 15/12: 9 kg de paleta renderam 55 L4 (6,6 kg) + 5 kg de sobra = 11,6 kg (medido: 776 g/kg; adotado 800 com pequena folga). A carne perde pouco porque o molho de cozimento fica na carne. Segunda também sobrou (Laura D2). · antes: 1,5 kg crua → 1 kg desfiada · FC 0,67| FitLab |
@@ -1255,15 +1255,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Iscas de paleta grelhadas
 
-**Fator: 1.138 g de paleta bovina limpa. em iscas por 1 kg pronto · 1 kg cru rende 0.88 kg**
+**Fator: 1.373 g de paleta bovina limpa. em iscas por 1 kg pronto · 1 kg cru rende 0.73 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Paleta bovina limpa, cortada em iscas | 1,138 kg |
-| Cebola em pedaços | 67,6 g |
-| Alho amassado | 11,9 g |
-| Sal | 15,1 g |
-| Azeite para grelhar | 15,9 ml |
+| Paleta bovina limpa, cortada em iscas | 1,373 kg |
+| Cebola em pedaços | 81,6 g |
+| Alho amassado | 14,4 g |
+| Sal | 18,2 g |
+| Azeite para grelhar | 19,2 ml |
 
 **Tempos:** Panela de pressão: 15 minutos após pegar pressão Grelha final: 2–3 minutos em fogo alto, só para pegar cor
 
@@ -1276,6 +1276,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Paleta comprada já em iscas, já limpa. Perda de 30% aferida em produção real (FC 0,70). Grelhar em levas. Frigideira cheia solta água, a carne cozinha em vez de dourar e fica cinza. A grelha final é só cor e sabor. A carne já está cozida da pressão; excesso de frigideira resseca a fibra. Padronização de fator: a operação já registrou 1,4 kg e 1,43 kg para o mesmo corte. Este manual adota 1,43 kg → 1 kg (FC 0,70) para todas as marmitas com iscas. A paleta é comprada já limpa. O peso da lista de compras é o peso de entrada — não há fator de correção a aplicar sobre ele.
 
 **Histórico de ajustes:**
+- 16/12/2026: 1.138 → 1.373 g/kg (+21%) · 50 L5 + 40 P1 + almoço: faltou isca para 18 P1 (1,8 kg). 11,949 kg de paleta renderam 8,70 kg. Desde 10/12 o caldo sai como molho da carne (40 g por marmita), então a isca escorrida pesa menos Todos os ingredientes proporcionais.
 - 09/12/2026: 1.430 → 1.138 g/kg (-20%) · 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). Todos os ingredientes proporcionais.
 
 #### Lasanha de carne
@@ -1552,18 +1553,18 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Arroz integral à primavera
 
-**Fator: 374 g de arroz integral cru por 1 kg pronto · 1 kg cru rende 2.67 kg**
+**Fator: 281 g de arroz integral cru por 1 kg pronto · 1 kg cru rende 3.56 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Arroz integral cru | 373 g |
-| Água | 3,734 L |
-| Sal grosso | 37,4 g |
-| Cenoura em cubos pequenos | 127 g |
-| Brócolis em floretes pequenos | 127 g |
-| Milho em grão (in natura congelado) | 120 g |
-| Alho amassado | 15 g |
-| Azeite | 29,9 ml |
+| Arroz integral cru | 280 g |
+| Água | 2,805 L |
+| Sal grosso | 28,1 g |
+| Cenoura em cubos pequenos | 95,4 g |
+| Brócolis em floretes pequenos | 95,4 g |
+| Milho em grão (in natura congelado) | 90,2 g |
+| Alho amassado | 11,3 g |
+| Azeite | 22,5 ml |
 
 **Tempos:** Cozimento do arroz integral: 35–40 minutos Branqueamento dos legumes: 2–3 min + choque em água gelada
 
@@ -1576,6 +1577,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Os legumes entram frios e escorridos. Legume morno solta água e o arroz azeda o ponto no freezer. Cortes pequenos e uniformes garantem que a marmita reaqueça por igual. O arroz integral tem que sair firme. Ele amolece no reaquecimento. Registro: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)
 
 **Histórico de ajustes:**
+- 16/12/2026: 374 → 281 g/kg (-25%) · 50 L5: sobraram 1,636 kg (1,865 kg crus renderam 6,64 kg) Todos os ingredientes proporcionais.
 - 08/12/2026: 337 → 374 g/kg (+11%) · 40 L8: rendeu só para 36 (foi o que travou a L8). Todos os ingredientes proporcionais.
 - out/2026: 250 g arroz/kg → 337 g arroz/kg (+34,6%) · Lote para 35 L5 rendeu 26. Legumes proporcionais.
 
@@ -1661,17 +1663,17 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Lentilha cozida
 
-**Fator: 224 g de lentilha crua por 1 kg pronto · 1 kg cru rende 4.46 kg**
+**Fator: 201 g de lentilha crua por 1 kg pronto · 1 kg cru rende 4.98 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Lentilha crua | 224 g |
-| Água para cozimento | 0,811 L |
-| Folha de louro | 0,8 un |
-| Cebola picada fina | 41,8 g |
-| Alho amassado | 8,4 g |
-| Azeite | 12,5 ml |
-| Sal | 8,4 g |
+| Lentilha crua | 201 g |
+| Água para cozimento | 0,728 L |
+| Folha de louro | 0,7 un |
+| Cebola picada fina | 37,5 g |
+| Alho amassado | 7,5 g |
+| Azeite | 11,2 ml |
+| Sal | 7,5 g |
 
 **Tempos:** Demolho: 1–2 horas (opcional, acelera e uniformiza) Cozimento: 15–20 minutos em água fervente, sem pressão
 
@@ -1684,6 +1686,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Fator aferido em produção real (09/2026): 1,743 kg crus renderam 6,5 kg. Ficha ajustada para 268 g por kg. Se o grão estiver desmanchando, reduzir o tempo de cozimento. Sal durante o cozimento endurece a casca da lentilha — só temperar no final. Grão inteiro, nunca papa. Lentilha passada do ponto vira purê no reaquecimento. Este é um fator informado pela operação (FR 2,3) com verificação de bancada recomendada: 415 g × 2,4 = 1 kg. Conferir em uma produção real e travar o número. Registro: 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026)
 
 **Histórico de ajustes:**
+- 16/12/2026: 224 → 201 g/kg (-10%) · 50 L5 + almoço: sobraram 760 g (1,456 kg crus renderam 7,26 kg) Todos os ingredientes proporcionais.
 - 08/12/2026: 268 → 224 g/kg (-16%) · 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. Todos os ingredientes proporcionais.
 - out/2026: 415 g crua/kg → 268 g crua/kg · 1,743 kg crus renderam 6,5 kg.
 
