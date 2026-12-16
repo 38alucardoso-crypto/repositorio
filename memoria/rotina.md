@@ -67,3 +67,8 @@ A folha e as compras da semana de 14/12 foram refeitas (P11 de terça usa batata
 
 ### 16/12/2026 · carne de panela desfiada
 Terça 15/12: 9 kg de paleta deram 55 L4 + 5 kg de sobra (11,6 kg pronto). Segunda (Laura D2, 1,56 kg pronto) também sobrou, estimado ~1,5 kg. Fator 1500 → 776 g de paleta por kg pronto (valor medido, confirmado pelo João). A desfiada perde pouco porque o molho fica na carne.
+
+### 16/12/2026 · pedido da semana de 21/12 (seg a qua)
+Seg 40 H1 · 40 H6 · 40 P7 · 30 P8 · Ter 30 H4 · 30 L1 · 30 M01 · 30 M03 · 50 P9 · Qua 30 M02 · 30 M04 · 30 M06 · 20 P2 · 40 P5. Sem personalizadas.
+Almoço da equipe: quando o João escreve "feijão, mas não precisa somar", o feijão fica fora da produção e das compras.
+Compras saíram sem desconto de estoque. Lista "🛒 Compras · semana 21/12" no Trello, num lote só (segunda).
