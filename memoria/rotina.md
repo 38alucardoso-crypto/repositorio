@@ -66,4 +66,4 @@ Saíram 40 P6, 25 C2 e 36 P7. Faltou batata sauté para 14 P7; a moranga do cald
 A folha e as compras da semana de 14/12 foram refeitas (P11 de terça usa batata sauté).
 
 ### 16/12/2026 · carne de panela desfiada
-Terça 15/12: 9 kg de paleta deram 55 L4 + 5 kg de sobra (11,6 kg pronto). Segunda (Laura D2, 1,56 kg pronto) também sobrou, estimado ~1,5 kg. Fator 1500 → 800 g de paleta por kg pronto (medido 776). A desfiada perde pouco porque o molho fica na carne.
+Terça 15/12: 9 kg de paleta deram 55 L4 + 5 kg de sobra (11,6 kg pronto). Segunda (Laura D2, 1,56 kg pronto) também sobrou, estimado ~1,5 kg. Fator 1500 → 776 g de paleta por kg pronto (valor medido, confirmado pelo João). A desfiada perde pouco porque o molho fica na carne.
