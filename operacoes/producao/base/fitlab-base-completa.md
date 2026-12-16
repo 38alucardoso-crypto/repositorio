@@ -125,6 +125,7 @@ Gabi · Edson (ED1, ED2, ED2B, ED3B) · **Duda Aguirre** (8/8/7/7) · Maicon Men
 - **10/12/2026:** L2, L4, L5, H6, P1 e P14 passam a levar ~40 g do molho da própria carne por cima (regra 6c). Só lembrete na produção e linha na montagem, sem cálculo.
 - **10/12/2026 · massa de panqueca (P5):** receita real 80 massas = 2 kg de farinha + 8 ovos + 3 L de água. Fator 300 → **625 g de farinha por kg** (25 g por massa). Amido e óleo na massa saíram da ficha; sal a confirmar.
 - **Ajustes da produção real de 11/12/2026 (40 P6 · 30 C2 · 50 P7 → saíram 40 P6, 25 C2, 36 P7):** batata sauté (e SG/SL) 1.200 → **1.667** g de batata baby por kg · caldo de moranga 810 → **1.303** g de moranga por kg. Ver §5.
+- **Ajuste da produção real de 15/12/2026:** carne de panela desfiada 1.500 → **800 g de paleta por kg pronto** (L4, H6, C1, Laura D2). Ver §5.
 - Estas mudanças valem sobre o apêndice "cardápio oficial" do fim do §6, que é anterior.
 
 ---
@@ -179,7 +180,7 @@ Regras de ouro do congelamento
 Preparação Insumo principal Cru p/ 1 kg 1 kg cru rende Origem
 Proteínas · 28
 Almôndegas assadas carne moída crua 1.300 g 0.77 kg padrão
-Carne de panela desfiada (paleta) paleta bovina crua 1.500 g 0.67 kg padrão
+Carne de panela desfiada (paleta) paleta bovina crua 800 g 1.25 kg aferido
 Carne moída ao molho de tomate carne moída crua 1.170 g 0.85 kg aferido
 Carne moída light ao molho patinho ou coxão-mole moído (magro) 1.300 g 0.77 kg padrão
 Filé de frango à parmegiana (bife empanado) filé de peito de frango cru 1.677 g 0.60 kg aferido
@@ -317,7 +318,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 |---|---|---|---|---|
 | 100g risoto de alho-poró | Risoto de alho-poró | 100 | 240 | Arroz arbóreo cru |
 | 120g purê de moranga | Purê de moranga cabotiá | 120 | 1133 | Moranga cabotiá com casca |
-| 120g carne de panela desfiada | Carne de panela desfiada (paleta) | 120 | 1500 | Paleta bovina crua |
+| 120g carne de panela desfiada | Carne de panela desfiada (paleta) | 120 | 800 | Paleta bovina crua |
 
 **L5** · G302 · 340 g de preparações
 
@@ -416,7 +417,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 180g risoto de moranga | Risoto de moranga cabotiá | 180 | 255 | Arroz arbóreo cru |
-| 150g carne de panela desfiada | Carne de panela desfiada (paleta) | 150 | 1500 | Paleta bovina crua |
+| 150g carne de panela desfiada | Carne de panela desfiada (paleta) | 150 | 800 | Paleta bovina crua |
 
 
 ### Linha Pratze (15 códigos)
@@ -616,7 +617,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 300g caldo de batata | Caldo (creme) de batata inglesa | 300 | 513 | Batata inglesa crua descascada |
-| 80g carne de panela desfiada | Carne de panela desfiada (paleta) | 80 | 1500 | Paleta bovina crua |
+| 80g carne de panela desfiada | Carne de panela desfiada (paleta) | 80 | 800 | Paleta bovina crua |
 
 **C2** · G302 · 380 g de preparações
 
@@ -648,7 +649,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1138 | 1.138 g cru por kg pronto · aferido em produção real (09/12/2026): 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). · antes: 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70| FitLab |
 | Frango crocante em cubos (empanado) | Proteínas | Filé de peito de frango cru | 1733 | 1733 g cru por kg pronto · rende 0.58 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 30 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Filé de frango à parmegiana (bife empanado) | Proteínas | Filé de peito de frango cru | 1677 | 1677 g cru por kg pronto · rende 0.60 kg por kg cru · aferido em produção real: 40 H5 pedidas, rendeu para 31 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
-| Carne de panela desfiada (paleta) | Proteínas | Paleta bovina crua | 1500 | 1,5 kg crua → 1 kg desfiada · FC 0,67 | FitLab |
+| Carne de panela desfiada (paleta) | Proteínas | Paleta bovina crua | 800 | 800 g cru por kg pronto · aferido em produção real (16/12/2026): Terça 15/12: 9 kg de paleta renderam 55 L4 (6,6 kg) + 5 kg de sobra = 11,6 kg (medido: 776 g/kg; adotado 800 com pequena folga). A carne perde pouco porque o molho de cozimento fica na carne. Segunda também sobrou (Laura D2). · antes: 1,5 kg crua → 1 kg desfiada · FC 0,67| FitLab |
 | Carne moída ao molho de tomate | Proteínas | Carne moída crua | 1170 | 1,3 kg crua → 1 kg pronta com molho · FC 0,77 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
 | Carne moída light ao molho | Proteínas | Patinho ou coxão-mole moído (magro) | 1300 | 1,3 kg crua → 1 kg pronta · FC 0,77 | Padrão (versão magra da receita da L8) |
 | Strogonoff de frango | Proteínas | Peito de frango cru em cubos | 764 | 764 g de peito cru por kg pronto · proporção 120 g de carne : 100 g de molho (54,5% / 45,5%) · definido em 11/2026 | FitLab (proporção definida pela operação, 11/2026) |
@@ -730,6 +731,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Carne moída ao molho de tomate | set/2026 | 1.300 g carne/kg | 1.170 g carne/kg (−10%) | Sobrava carne. Reduzida só a carne; molho, cebola e temperos mantidos. | 1170 |
 | Penne cozido | set/2026 | 450 g seco/kg | 685 g seco/kg | Lote para 35 L2 deu massa para 23. Depois revertido: o problema parecia ser porcionamento. | 451 |
 | Lentilha cozida | out/2026 | 415 g crua/kg | 268 g crua/kg | 1,743 kg crus renderam 6,5 kg. | 268 |
+| Carne de panela desfiada (paleta) | 16/12/2026 | 1500 g cru/kg | 800 g cru/kg (-47%) | Terça 15/12: 9 kg de paleta renderam 55 L4 (6,6 kg) + 5 kg de sobra = 11,6 kg (medido: 776 g/kg; adotado 800 com pequena folga). A carne perde pouco porque o molho de cozimento fica na carne. Segunda também sobrou (Laura D2). | 800 |
 | Batata sauté | 11/12/2026 | 1200 g cru/kg | 1667 g cru/kg (+39%) | 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. | 1667 |
 | Batata sauté (SG/SL) | 11/12/2026 | 1200 g cru/kg | 1667 g cru/kg (+39%) | Mesmo ajuste da batata sauté comum (P7 de 11/12). | 1667 |
 | Caldo (creme) de moranga cabotiá | 11/12/2026 | 810 g cru/kg | 1303 g cru/kg (+61%) | 30 C2 planejadas: com 7,78 kg de moranga + 2 kg de complemento (9,78 kg) saíram só 25 C2 (7,5 kg de caldo). O fator antigo pedia moranga de menos. | 1303 |
@@ -816,18 +818,18 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Carne de panela desfiada (paleta)
 
-**Fator: 1.500 g de paleta bovina crua por 1 kg pronto · 1 kg cru rende 0.67 kg · perde 33%**
+**Fator: 800 g de paleta bovina crua por 1 kg pronto · 1 kg cru rende 1.25 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Paleta bovina em cubos grandes | 1,500 kg |
-| Cebola picada (2 unidades) | 200 g |
-| Alho amassado (8 dentes) | 24 g |
-| Páprica | 15 g |
-| Sal | 20 g |
-| Extrato de tomate | 60 g |
-| Água quente | 400 ml |
-| Óleo para selar | 20 ml |
+| Paleta bovina em cubos grandes | 0,800 kg |
+| Cebola picada (2 unidades) | 107 g |
+| Alho amassado (8 dentes) | 12,8 g |
+| Páprica | 8 g |
+| Sal | 10,7 g |
+| Extrato de tomate | 32 g |
+| Água quente | 213 ml |
+| Óleo para selar | 10,7 ml |
 
 **Tempos:** Selagem: 2 etapas, fogo alto Panela de pressão: 40–45 minutos após pegar pressão Redução do molho: até reduzir pela metade
 
@@ -839,6 +841,9 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 6. Finalização: misturar a carne desfiada de volta a esse molho. Cada fibra precisa ficar envolta no caldo — é isso que mantém a carne suculenta depois de congelada.
 
 **Observações:** Paleta inteira , pedida separada das iscas ao fornecedor. Sem selagem não há sabor. A crosta escura no fundo da panela é a base de todo o molho. Não cobrir a carne de água. Água demais dilui o molho e obriga a uma redução longa demais. Nunca congelar a carne desfiada seca. Carne sem molho vira palha no reaquecimento. Deixar a pressão sair sozinha. Abrir com jato de água resseca a fibra bruscamente.
+
+**Histórico de ajustes:**
+- 16/12/2026: 1.500 → 800 g/kg (-47%) · Terça 15/12: 9 kg de paleta renderam 55 L4 (6,6 kg) + 5 kg de sobra = 11,6 kg (medido: 776 g/kg; adotado 800 com pequena folga). A carne perde pouco porque o molho de cozimento fica na carne. Segunda também sobrou (Laura D2). Todos os ingredientes proporcionais.
 
 #### Carne moída ao molho de tomate
 
