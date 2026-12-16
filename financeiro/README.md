@@ -26,5 +26,6 @@
 - Preços médios de venda (dez/26): R$ 25,56 a R$ 27,46 por marmita (H4 tilápia R$ 36,01). Margem mais apertada: H6 (3%), L2 e P7 (7%), P10 (9%) — todas com carne em iscas/panela.
 - Fichas conforme a folha de montagem de 05/12/2026: L1–L9, H1–H6, P1–P15, Mounjaro M01–M07 (pote G306) e caldos C1–C2.
 - Confirmados em 07/12: pote G306 R$ 0,85; aipim R$ 10/kg; linhaça R$ 20/kg; mix de grãos R$ 25/kg; pesto R$ 20/kg; farinha da farofa R$ 6/500 g; L6 = 120 g frango + 60 g molho; shoyu não é mais usado; Mounjaro R$ 22, C1 R$ 20,90, C2 R$ 19,90.
-- Ainda estimado: açúcar (teriyaki e molho de laranja), ovo da panqueca (P5) e receita atual do molho teriyaki (sem shoyu).
+- Receitas confirmadas em 16/12: molho teriyaki = 500 ml vinagre + 500 g açúcar mascavo + 500 ml água; molho de laranja = 1,5 kg laranja + 1 colher de farinha + 2 colheres de açúcar. Açúcar mascavo R$ 6/500 g.
+- Ainda estimado: ovo da panqueca (P5) e a proporção de molho no frango (10% teriyaki, 15% laranja).
 - Abaixo de 30% de margem real: M06, M03, C1, P7, H6, P10, L5, L2, L4, P14, P1, P12, P13, M01.
