@@ -3909,6 +3909,8 @@ Cardápio Fit Club (personalizado). D2 é 2x por semana, por isso 12 un (distrib
 
 Semana de 16/11/2026.
 
+**Atualização de 18/12/2026:** as iscas da DU3 usam a ficha **Iscas de paleta grelhadas com caldo (P10)** (1.138 g/kg): sem molho da carne, o caldo fica na isca.
+
 Cabeçalho do PDF: DUDA AGUIRRE · 30 marmitas · 8 DU1 · 8 DU2 · 7 DU3 · 7 DU4
 
 ```

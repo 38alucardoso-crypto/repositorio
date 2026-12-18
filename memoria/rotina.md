@@ -89,3 +89,4 @@ Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não f
 - "Iscas de paleta grelhadas" (escorrida, o caldo vira molho da carne): L5, P1 → 1373 g/kg.
 - "Iscas de paleta grelhadas com caldo (P10)": P10 → 1138 g/kg (o caldo fica na carne).
 - Regra do João: isca sozinha rende menos que strogonoff/acebolada/ao molho; cada uma tem fator próprio.
+- DU3 da Duda também passou para a ficha com caldo (1138), por decisão do João.
