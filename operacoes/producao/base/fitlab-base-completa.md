@@ -181,7 +181,7 @@ Preparação Insumo principal Cru p/ 1 kg 1 kg cru rende Origem
 Proteínas · 28
 Almôndegas assadas carne moída crua 1.300 g 0.77 kg padrão
 Carne de panela desfiada (paleta) paleta bovina crua 776 g 1.29 kg aferido
-Carne moída ao molho de tomate carne moída crua 1.170 g 0.85 kg aferido
+Carne moída ao molho de tomate carne moída crua 1.045 g 0.96 kg aferido
 Carne moída light ao molho patinho ou coxão-mole moído (magro) 1.300 g 0.77 kg padrão
 Filé de frango à parmegiana (bife empanado) filé de peito de frango cru 1.677 g 0.60 kg aferido
 Frango ao molho de laranja filé de peito de frango cru 1.342 g 0.75 kg aferido
@@ -208,7 +208,7 @@ Strogonoff de carne paleta bovina limpa em iscas 674 g 1.48 kg estimado
 Strogonoff de frango peito de frango cru em cubos 764 g 1.31 kg aferido
 Tilápia grelhada filé de tilápia cru 1.400 g 0.71 kg padrão
 Arroz e grãos · 10
-Arroz branco soltinho (método massa) arroz branco cru 374 g 2.67 kg aferido
+Arroz branco soltinho (método massa) arroz branco cru 276 g 3.62 kg aferido
 Arroz integral cozido arroz integral cru 333 g 3.00 kg estimado
 Arroz integral à primavera arroz integral cru 281 g 3.56 kg aferido
 Feijão carioca caseiro feijão carioca cru 233 g 4.29 kg aferido
@@ -251,7 +251,7 @@ Pimentão e cebola grelhados pimentão e cebola crus limpos 1.250 g 0.80 kg padr
 Purê de aipim (SG/SL) mandioca limpa congelada 1.000 g 1.00 kg estimado
 Purê de aipim (mandioca) mandioca limpa e congelada 1.000 g 1.00 kg padrão
 Purê de batata (SG/SL) batata inglesa crua descascada 1.080 g 0.93 kg estimado
-Purê de batata inglesa batata inglesa crua descascada 960 g 1.04 kg aferido
+Purê de batata inglesa batata inglesa crua descascada 659 g 1.52 kg aferido
 Purê de batata-doce batata-doce crua descascada 1.200 g 0.83 kg padrão
 Purê de batata-doce (SG/SL) batata-doce crua descascada 1.200 g 0.83 kg estimado
 Purê de mandioquinha (batata-baroa) mandioquinha crua descascada 1.200 g 0.83 kg padrão
@@ -332,7 +332,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
+| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 276 | Arroz branco cru |
 | 120g strogonoff de frango | Strogonoff de frango | 120 | 764 | Peito de frango cru em cubos |
 | 40g cenoura | Cenoura grelhada em palito | 40 | 1120 | Cenoura descascada |
 | 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
@@ -357,7 +357,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g frango ao molho de laranja com linhaça dourada | Frango ao molho de laranja | 120 | 1342 | Filé de peito de frango cru |
 | 120g lentilha | Lentilha cozida | 120 | 201 | Lentilha crua |
 
@@ -369,7 +369,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g nhoque de batata-doce | Nhoque de batata-doce | 120 | 700 | Batata-doce crua descascada |
-| 120g carne moída ao sugo | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
+| 120g carne moída ao sugo | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 | 40g molho de tomate | Molho de tomate natural (sugo) | 40 | 1400 | Tomate maduro |
 | 40g cenoura | Cenoura grelhada em palito | 40 | 1120 | Cenoura descascada |
 | 40g brócolis | Brócolis branqueado | 40 | 1040 | Brócolis em floretes (já limpo) |
@@ -378,7 +378,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 233 | Feijão carioca cru |
 
@@ -405,7 +405,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+|  | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 |  | Filé de frango à parmegiana (bife empanado) | 120 | 1677 | Filé de peito de frango cru |
 |  | Molho de tomate natural (sugo) | 30 | 1400 | Tomate maduro |
 |  | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
@@ -426,7 +426,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
+| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 276 | Arroz branco cru |
 | 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 | 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1373 | Paleta bovina limpa, em iscas |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
@@ -443,7 +443,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g iscas de frango aceboladas | Iscas de frango aceboladas | 120 | 1250 | Peito de frango cru |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 233 | Feijão carioca cru |
 
@@ -459,9 +459,9 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+|  | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 |  | Massa de panqueca (com água) | 80 | 625 | Farinha de trigo |
-|  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
+|  | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 
 Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moída ao molho; 20g mussarela
 
@@ -477,7 +477,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
 | 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 502 | Leite integral |
 | 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
@@ -486,7 +486,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 374 | Arroz branco cru |
+| 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 276 | Arroz branco cru |
 | 120g iscas de frango (frango cremoso) | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
 | 40g molho branco (frango cremoso) | Molho bechamel (molho branco) | 40 | 944 | Leite integral |
 | 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
@@ -496,7 +496,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g carne moída light | Carne moída light ao molho | 120 | 1300 | Patinho ou coxão-mole moído (magro) |
 | 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 
@@ -515,15 +515,15 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 |---|---|---|---|---|
 | 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
 | 80g molho de tomate | Molho de tomate natural (sugo) | 80 | 1400 | Tomate maduro |
-| 120g carne moída | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
+| 120g carne moída | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 | 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
 
 **P12** · G302 · 420 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 300 | 960 | Batata inglesa crua descascada |
-|  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
+|  | Purê de batata inglesa | 300 | 659 | Batata inglesa crua descascada |
+|  | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 
 Rótulo: 300g purê de batata; 120g carne moída; 20g mussarela; 5g mix de grãos e sementes
 
@@ -531,7 +531,7 @@ Rótulo: 300g purê de batata; 120g carne moída; 20g mussarela; 5g mix de grão
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 300 | 960 | Batata inglesa crua descascada |
+|  | Purê de batata inglesa | 300 | 659 | Batata inglesa crua descascada |
 |  | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
 
 Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
@@ -540,7 +540,7 @@ Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 374 | Arroz branco cru |
+| 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g iscas de carne aceboladas | Iscas de carne aceboladas | 120 | 1250 | Paleta bovina limpa |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 233 | Feijão carioca cru |
 
@@ -549,7 +549,7 @@ Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 |  | Batata-doce assada | 120 | 1470 | Batata-doce crua inteira com casca |
-|  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
+|  | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 |  | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
 
 Rótulo: 120g batata-doce assada; 120g carne moída; 40g molho de tomate; 120g feijão preto
@@ -561,8 +561,8 @@ Rótulo: 120g batata-doce assada; 120g carne moída; 40g molho de tomate; 120g f
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 80 | 960 | Batata inglesa crua descascada |
-|  | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
+|  | Purê de batata inglesa | 80 | 659 | Batata inglesa crua descascada |
+|  | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 
 Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 
@@ -585,20 +585,20 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g purê de aipim | Purê de aipim (mandioca) | 80 | 1000 | Mandioca limpa e congelada |
-| 120g carne moída ao molho | Carne moída ao molho de tomate | 120 | 1170 | Carne moída crua |
+| 120g carne moída ao molho | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 
 **M05** · G306 · 200 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 374 | Arroz branco cru |
+| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 276 | Arroz branco cru |
 | 120g iscas de frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
 
 **M06** · G306 · 260 g de preparações
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 374 | Arroz branco cru |
+| 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 276 | Arroz branco cru |
 | 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
 | 60g molho de strogonoff | Molho de strogonoff (carne) | 60 | 502 | Leite integral |
 
@@ -638,7 +638,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Espaguete comum cozido | Massas | Espaguete seco | 415 | 400–430 g cru → 1 kg cozido · FR 2,40 (padrão de compra: 415 g) | FitLab |
 | Nhoque de batata-doce | Massas | Batata-doce crua descascada | 700 | 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026) | FitLab (aferido em produção real, 11/2026) |
 | Massa de panqueca (com água) | Massas | Farinha de trigo | 625 | 625 g cru por kg pronto · aferido em produção real (10/12/2026): Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). · antes: Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g| FitLab |
-| Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 374 | 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). · antes: 390 g cru → 1 kg cozido · FR 2,56| FitLab |
+| Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 276 | 276 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU2/DU3 + almoço): sobraram ~800 g (842 g crus renderam 3,05 kg) · antes: 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). · antes: 390 g cru → 1 kg cozido · FR 2,56| FitLab |
 | Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 281 | 281 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5: sobraram 1,636 kg (1,865 kg crus renderam 6,64 kg) · antes: 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu só para 36 (foi o que travou a L8). · antes: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Risoto de alho-poró | Arroz e grãos | Arroz arbóreo cru | 240 | 240 g cru → 1 kg cozido · FR 4.17 · aferido em produção real: 1,2 kg crus renderam 5 kg — pedido 40 L4, deu para 50 (09/2026) | FitLab (aferido em produção real, 09/2026) |
 | Risoto de moranga cabotiá | Arroz e grãos | Arroz arbóreo cru | 255 | 255 g de arroz arbóreo por kg pronto · receita −27,3% · aferido em produção real: lote para 40 H6 rendeu 55 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
@@ -650,7 +650,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Frango crocante em cubos (empanado) | Proteínas | Filé de peito de frango cru | 1733 | 1733 g cru por kg pronto · rende 0.58 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 30 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Filé de frango à parmegiana (bife empanado) | Proteínas | Filé de peito de frango cru | 1677 | 1677 g cru por kg pronto · rende 0.60 kg por kg cru · aferido em produção real: 40 H5 pedidas, rendeu para 31 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Carne de panela desfiada (paleta) | Proteínas | Paleta bovina crua | 776 | 776 g cru por kg pronto · aferido em produção real (16/12/2026): Ajuste fino a pedido do João: usar o valor medido em 15/12 (776 g/kg), sem folga. · antes: 800 g cru por kg pronto · aferido em produção real (16/12/2026): Terça 15/12: 9 kg de paleta renderam 55 L4 (6,6 kg) + 5 kg de sobra = 11,6 kg (medido: 776 g/kg; adotado 800 com pequena folga). A carne perde pouco porque o molho de cozimento fica na carne. Segunda também sobrou (Laura D2). · antes: 1,5 kg crua → 1 kg desfiada · FC 0,67| FitLab |
-| Carne moída ao molho de tomate | Proteínas | Carne moída crua | 1170 | 1,3 kg crua → 1 kg pronta com molho · FC 0,77 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
+| Carne moída ao molho de tomate | Proteínas | Carne moída crua | 1045 | 1.045 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (40 P15 + Duda DU1): sobraram ~700 g (6,833 kg de carne crua renderam 6,54 kg com molho) · antes: 1,3 kg crua → 1 kg pronta com molho · FC 0,77 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Carne moída light ao molho | Proteínas | Patinho ou coxão-mole moído (magro) | 1300 | 1,3 kg crua → 1 kg pronta · FC 0,77 | Padrão (versão magra da receita da L8) |
 | Strogonoff de frango | Proteínas | Peito de frango cru em cubos | 764 | 764 g de peito cru por kg pronto · proporção 120 g de carne : 100 g de molho (54,5% / 45,5%) · definido em 11/2026 | FitLab (proporção definida pela operação, 11/2026) |
 | Strogonoff de carne | Proteínas | Paleta bovina limpa, em iscas | 674 | 674 g de paleta cru por kg pronto · proporção 120 g de carne : 100 g de molho · ajustado em 30/11/2026 | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
@@ -663,7 +663,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Moranga cabotiá refogada em cubos | Purês e legumes | Moranga cabotiá com casca | 1500 | 1,5 kg com casca → 1 kg refogada · FC 0,67 | Padrão (mesma base de rendimento do purê) |
 | Purê de batata-doce | Purês e legumes | Batata-doce crua descascada | 1200 | 1,2 kg descascada → 1 kg de purê · FC 0,83 | FitLab |
 | Batata-doce assada | Purês e legumes | Batata-doce crua inteira com casca | 1470 | 1470 g de batata-doce com casca por kg assada · perda de 32% · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 960 | 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
+| Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 659 | 659 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU4): sobraram ~800 g (1,68 kg de batata renderam 2,55 kg) · antes: 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Purê de aipim (mandioca) | Purês e legumes | Mandioca limpa e congelada | 1000 | 1 kg limpa e congelada → 1 kg de purê · FC 1,00 | FitLab |
 | Batata rústica assada | Purês e legumes | Batata inglesa crua com casca | 1400 | 1,4 kg crua com casca → 1 kg assada · FC 0,71 | FitLab |
 | Batata sauté | Purês e legumes | Batata baby | 1667 | 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. · antes: 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque| FitLab |
@@ -848,17 +848,17 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Carne moída ao molho de tomate
 
-**Fator: 1.170 g de carne moída crua por 1 kg pronto · 1 kg cru rende 0.85 kg · perde 15%**
+**Fator: 1.045 g de carne moída crua por 1 kg pronto · 1 kg cru rende 0.96 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Carne moída crua | 1,170 kg |
-| Cebola picada | 100 g |
-| Alho amassado | 15 g |
-| Páprica | 12 g |
-| Sal | 16 g |
-| Pimenta-do-reino | 2g |
-| Azeite | 15 ml |
+| Carne moída crua | 1,045 kg |
+| Cebola picada | 89,3 g |
+| Alho amassado | 13,4 g |
+| Páprica | 10,7 g |
+| Sal | 14,3 g |
+| Pimenta-do-reino | 1,8 g |
+| Azeite | 13,4 ml |
 | Molho de tomate natural (ver ficha de molho sugo) | 400 g |
 
 **Tempos:** Selagem: até toda a carne mudar de cor Refogado dos temperos: 2 minutos Apuro com molho: 5–7 minutos em fogo mínimo, tampado
@@ -875,6 +875,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Divisão na folha de produção: 60% carne · 40% molho de tomate Ajuste de 09/2026: carne crua reduzida em 10% (1,17 kg por kg pronto). Molho e temperos mantidos. Sal só depois da selagem. Essa é a diferença entre carne suculenta e carne borrachuda. Panela fria = carne cozida na própria água. Esperar a panela esquentar de verdade antes de jogar a carne. Apuro curto, de 5 a 7 minutos. Molho reduzido demais racha e separa a água no descongelamento. A carne tem que sair molhada. Ela seca no freezer.
 
 **Histórico de ajustes:**
+- 18/12/2026: 1.170 → 1.045 g/kg (-11%) · sexta (40 P15 + Duda DU1): sobraram ~700 g (6,833 kg de carne crua renderam 6,54 kg com molho) Todos os ingredientes proporcionais.
 - set/2026: 1.300 g carne/kg → 1.170 g carne/kg (−10%) · Sobrava carne. Reduzida só a carne; molho, cebola e temperos mantidos.
 
 #### Carne moída light ao molho
@@ -1507,15 +1508,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Arroz branco soltinho (método massa)
 
-**Fator: 374 g de arroz branco cru por 1 kg pronto · 1 kg cru rende 2.67 kg**
+**Fator: 276 g de arroz branco cru por 1 kg pronto · 1 kg cru rende 3.62 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Arroz branco cru | 374 g |
-| Água para cozimento | 3,836 L |
-| Sal grosso para a água | 14,4 g |
-| Alho amassado (4 dentes) | 11,5 g |
-| Óleo ou azeite para o alho | 28,8 ml |
+| Arroz branco cru | 276 g |
+| Água para cozimento | 2,831 L |
+| Sal grosso para a água | 10,6 g |
+| Alho amassado (4 dentes) | 8,5 g |
+| Óleo ou azeite para o alho | 21,3 ml |
 
 **Tempos:** Cozimento: até o grão ficar al dente (≈ 10–12 min) Lavagem em água fria: imediata
 
@@ -1530,6 +1531,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** A gordura temperada cria uma película em cada grão — é isso que garante arroz brilhante, saboroso e totalmente solto mesmo depois de congelado. Misturar com garfo, nunca com colher. Colher quebra o grão e o arroz empapa. Não pular a lavagem em água fria. O amido superficial é o que gruda os grãos no freezer.
 
 **Histórico de ajustes:**
+- 18/12/2026: 374 → 276 g/kg (-26%) · sexta (Duda DU2/DU3 + almoço): sobraram ~800 g (842 g crus renderam 3,05 kg) Todos os ingredientes proporcionais.
 - 08/12/2026: 390 → 374 g/kg (-4%) · 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). Todos os ingredientes proporcionais.
 
 #### Arroz integral cozido
@@ -2448,15 +2450,15 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Purê de batata inglesa
 
-**Fator: 960 g de batata inglesa crua descascada por 1 kg pronto · 1 kg cru rende 1.04 kg**
+**Fator: 659 g de batata inglesa crua descascada por 1 kg pronto · 1 kg cru rende 1.52 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata inglesa crua já descascada | 0,960 kg |
-| Manteiga gelada | 48 g |
-| Creme de leite UHT | 80 g |
-| Sal | 9,6 g |
-| Alho amassado | 6,4 g |
+| Batata inglesa crua já descascada | 0,659 kg |
+| Manteiga gelada | 32,9 g |
+| Creme de leite UHT | 54,9 g |
+| Sal | 6,6 g |
+| Alho amassado | 4,4 g |
 
 **Tempos:** Cozimento: até a batata desmanchar ao espetar
 
@@ -2469,6 +2471,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Ajuste de 09/2026: quantidades reduzidas em 10% por sobra em produção real. O creme de leite não é sabor, é estabilizante. É ele que impede o purê de separar água no descongelamento — não retirar da receita. Manteiga gelada na batata quente cria a emulsão correta; manteiga derretida deixa o purê oleoso. Escorrer a batata a fundo. Água residual é a causa número um de purê aguado depois do freezer.
 
 **Histórico de ajustes:**
+- 18/12/2026: 960 → 659 g/kg (-31%) · sexta (Duda DU4): sobraram ~800 g (1,68 kg de batata renderam 2,55 kg) Todos os ingredientes proporcionais.
 - 09/12/2026: 1.080 → 960 g/kg (-11%) · 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). Todos os ingredientes proporcionais.
 - set/2026: 100% → 90% (−10%) · Estavam sobrando. Tudo reduzido em 10%, inclusive manteiga, creme de leite, sal e água.
 

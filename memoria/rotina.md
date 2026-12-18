@@ -78,3 +78,9 @@ Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não f
 - Iscas de paleta grelhadas 1138 → 1373 g/kg: faltou isca para 18 P1. Provável causa: desde 10/12 o caldo vira o molho da carne, então a isca escorrida pesa menos. (O fator de 09/12 foi medido antes dessa regra.)
 - Lentilha 224 → 201 g/kg (sobraram 760 g). Arroz integral à primavera 374 → 281 g/kg (sobrou 1,636 kg).
 - Frango ao molho de laranja (Rosa): sobraram 300 g, mas a folha pedia só 160 g (215 g crus). Fator não mexido; perguntar quanto frango cru foi usado.
+
+### 18/12/2026 · produção de sexta (40 L2 · 40 P15 · 30 Duda)
+- Sobras: arroz ~800 g, purê de batata ~800 g, carne moída ~700 g. Ajustado para todas as produções: arroz branco 374 → 276 g/kg; purê de batata 960 → 659 g/kg; carne moída ao molho 1170 → 1045 g de carne/kg (o molho segue 400 g/kg).
+- O "feijão" do áudio foi corrigido pelo João para arroz ("Ops"), então o feijão não foi mexido.
+- Frango grelhado de 600 g na folha de sexta era o almoço da equipe.
+- Semana 21/12 refeita. No Trello, arroz, creme de leite, manteiga, óleo, cebola, páprica e sal grosso já estavam marcados como comprados.
