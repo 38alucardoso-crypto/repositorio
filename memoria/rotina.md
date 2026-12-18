@@ -84,3 +84,8 @@ Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não f
 - Feijão preto também sobrou ~800 g (confirmado): 314 → 281 g/kg.
 - Frango grelhado de 600 g na folha de sexta era o almoço da equipe.
 - Semana 21/12 refeita. No Trello, arroz, creme de leite, manteiga, óleo, cebola, páprica e sal grosso já estavam marcados como comprados.
+
+### 18/12/2026 · iscas grelhadas em duas fichas
+- "Iscas de paleta grelhadas" (escorrida, o caldo vira molho da carne): L5, P1 → 1373 g/kg.
+- "Iscas de paleta grelhadas com caldo (P10)": P10 → 1138 g/kg (o caldo fica na carne).
+- Regra do João: isca sozinha rende menos que strogonoff/acebolada/ao molho; cada uma tem fator próprio.
