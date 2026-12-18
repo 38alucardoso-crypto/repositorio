@@ -81,6 +81,6 @@ Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não f
 
 ### 18/12/2026 · produção de sexta (40 L2 · 40 P15 · 30 Duda)
 - Sobras: arroz ~800 g, purê de batata ~800 g, carne moída ~700 g. Ajustado para todas as produções: arroz branco 374 → 276 g/kg; purê de batata 960 → 659 g/kg; carne moída ao molho 1170 → 1045 g de carne/kg (o molho segue 400 g/kg).
-- O "feijão" do áudio foi corrigido pelo João para arroz ("Ops"), então o feijão não foi mexido.
+- Feijão preto também sobrou ~800 g (confirmado): 314 → 281 g/kg.
 - Frango grelhado de 600 g na folha de sexta era o almoço da equipe.
 - Semana 21/12 refeita. No Trello, arroz, creme de leite, manteiga, óleo, cebola, páprica e sal grosso já estavam marcados como comprados.

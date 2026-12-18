@@ -212,7 +212,7 @@ Arroz branco soltinho (método massa) arroz branco cru 276 g 3.62 kg aferido
 Arroz integral cozido arroz integral cru 333 g 3.00 kg estimado
 Arroz integral à primavera arroz integral cru 281 g 3.56 kg aferido
 Feijão carioca caseiro feijão carioca cru 233 g 4.29 kg aferido
-Feijão preto caseiro feijão preto cru 314 g 3.18 kg aferido
+Feijão preto caseiro feijão preto cru 281 g 3.56 kg aferido
 Grão-de-bico cozido grão-de-bico cru 380 g 2.63 kg estimado
 Lentilha cozida lentilha crua 201 g 4.98 kg aferido
 Polenta cremosa firme fubá 170 g 5.88 kg estimado
@@ -343,7 +343,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 |---|---|---|---|---|
 | 100g batata-doce assada | Batata-doce assada | 100 | 1470 | Batata-doce crua inteira com casca |
 | 120g frango grelhado | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
-| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 
 **L8** · G302 · 360 g de preparações
 
@@ -408,7 +408,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 |  | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 |  | Filé de frango à parmegiana (bife empanado) | 120 | 1677 | Filé de peito de frango cru |
 |  | Molho de tomate natural (sugo) | 30 | 1400 | Tomate maduro |
-|  | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
+|  | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 
 Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g mussarela; 120g feijão preto
 
@@ -427,7 +427,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 276 | Arroz branco cru |
-| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 | 100g iscas de carne | Iscas de paleta grelhadas | 100 | 1373 | Paleta bovina limpa, em iscas |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
 
@@ -489,7 +489,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 276 | Arroz branco cru |
 | 120g iscas de frango (frango cremoso) | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
 | 40g molho branco (frango cremoso) | Molho bechamel (molho branco) | 40 | 944 | Leite integral |
-| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
 
 **P9** · G302 · 360 g de preparações
@@ -498,7 +498,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 |---|---|---|---|---|
 | 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g carne moída light | Carne moída light ao molho | 120 | 1300 | Patinho ou coxão-mole moído (magro) |
-| 120g feijão preto | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
+| 120g feijão preto | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 
 **P10** · G302 · 420 g de preparações
 
@@ -550,7 +550,7 @@ Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
 |---|---|---|---|---|
 |  | Batata-doce assada | 120 | 1470 | Batata-doce crua inteira com casca |
 |  | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
-|  | Feijão preto caseiro | 120 | 314 | Feijão preto cru |
+|  | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 
 Rótulo: 120g batata-doce assada; 120g carne moída; 40g molho de tomate; 120g feijão preto
 
@@ -643,7 +643,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Risoto de alho-poró | Arroz e grãos | Arroz arbóreo cru | 240 | 240 g cru → 1 kg cozido · FR 4.17 · aferido em produção real: 1,2 kg crus renderam 5 kg — pedido 40 L4, deu para 50 (09/2026) | FitLab (aferido em produção real, 09/2026) |
 | Risoto de moranga cabotiá | Arroz e grãos | Arroz arbóreo cru | 255 | 255 g de arroz arbóreo por kg pronto · receita −27,3% · aferido em produção real: lote para 40 H6 rendeu 55 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Feijão carioca caseiro | Arroz e grãos | Feijão carioca cru | 233 | 233 g cru → 1 kg cozido · FR 4,29 · aferido em 07/12/2026 (60 P14: sobraram 3 kg) | FitLab (aferido em produção real, 12/2026) |
-| Feijão preto caseiro | Arroz e grãos | Feijão preto cru | 314 | 314 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. · antes: 412,5 g cru → 1 kg cozido · FR 2,42 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
+| Feijão preto caseiro | Arroz e grãos | Feijão preto cru | 281 | 281 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (40 P15 + Duda DU2/DU3 + almoço): sobraram ~800 g (2,135 kg crus renderam 7,6 kg) · antes: 314 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. · antes: 412,5 g cru → 1 kg cozido · FR 2,42 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
 | Lentilha cozida | Arroz e grãos | Lentilha crua | 201 | 201 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5 + almoço: sobraram 760 g (1,456 kg crus renderam 7,26 kg) · antes: 224 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobrou 1,17 kg (rendeu 5,73 kg). Rendimento alto (4,5×): conferir a porção de 120 g. · antes: 268 g crua → 1 kg cozida · FR 3.73 · aferido em produção real: 1,743 kg cru renderam 6,5 kg (09/2026)| FitLab (aferido em produção real, 09/2026) |
 | Sobrecoxa assada na air fryer (galeto) | Proteínas | Sobrecoxa desossada sem pele | 2000 | 2000 g cru por kg pronto · rende 0.50 kg por kg cru · aferido em produção real: 40 L1 pedidas, faltou para 10 (rendeu 30) (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Iscas de paleta grelhadas | Proteínas | Paleta bovina limpa, em iscas | 1373 | 1.373 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5 + 40 P1 + almoço: faltou isca para 18 P1 (1,8 kg). 11,949 kg de paleta renderam 8,70 kg. Desde 10/12 o caldo sai como molho da carne (40 g por marmita), então a isca escorrida pesa menos · antes: 1.138 g cru por kg pronto · aferido em produção real (09/12/2026): 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). · antes: 1,43 kg crua e limpa → 1 kg grelhada · FC 0,70| FitLab |
@@ -1614,18 +1614,18 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Feijão preto caseiro
 
-**Fator: 314 g de feijão preto cru por 1 kg pronto · 1 kg cru rende 3.18 kg**
+**Fator: 281 g de feijão preto cru por 1 kg pronto · 1 kg cru rende 3.56 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Feijão preto cru | 314 g |
-| Água para cozimento | 1,667 L |
-| Folha de louro | 1 un |
-| Pó de bacon | 17,1 g |
-| Alho amassado (3 dentes) | 8,5 g |
-| Cebola picada fina (1/2 média) | 47,6 g |
-| Azeite ou óleo | 14,3 ml |
-| Sal | 11,4 g |
+| Feijão preto cru | 281 g |
+| Água para cozimento | 1,492 L |
+| Folha de louro | 0,9 un |
+| Pó de bacon | 15,3 g |
+| Alho amassado (3 dentes) | 7,6 g |
+| Cebola picada fina (1/2 média) | 42,6 g |
+| Azeite ou óleo | 12,8 ml |
+| Sal | 10,2 g |
 
 **Tempos:** Panela de pressão: 25–30 minutos após pegar pressão Apuro final: 10 minutos em fogo meio-aberto
 
@@ -1638,6 +1638,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** O feijão preto solta mais amido e escurece o caldo — ele engrossa mais que o carioca no freezer, então deixar visivelmente mais ralo. Não misturar lotes de preto e carioca no mesmo resfriamento — a cor migra. Registro: 412,5 g de feijão preto cru por kg cozido · ajustado em 30/11/2026 pela L7 (estimado, confirmar pesando)
 
 **Histórico de ajustes:**
+- 18/12/2026: 314 → 281 g/kg (-11%) · sexta (40 P15 + Duda DU2/DU3 + almoço): sobraram ~800 g (2,135 kg crus renderam 7,6 kg) Todos os ingredientes proporcionais.
 - 08/12/2026: 412,5 → 314 g/kg (-24%) · 40 L7: saíram 40 e sobrou 1,5 kg (rendeu 6,3 kg). Substitui a suposição de +25% de 30/11. Todos os ingredientes proporcionais.
 - 30/11/2026: fator +25% · L7 de 30/11: pedidas 50, montadas 40 (faltou feijão preto). Receita proporcional a 412,5 g de feijão cru por kg pronto. Assumido faltante de 20%;
 - confirmar pesando o lote.
