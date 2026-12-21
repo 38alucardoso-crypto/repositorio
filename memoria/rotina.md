@@ -95,3 +95,4 @@ Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não f
 - Nhoque de batata-doce 700 → 628 g/kg: batata-doce exata, 500 g a menos de farinha, rendeu 550 g a mais. Farinha agora 430 g por kg pronto (antes 583).
 - Folha nova: o molho de strogonoff (P7, M06) e o molho cremoso da P8 saem logo abaixo da proteína, "fazer à parte"; as fichas combinadas (strogonoff de carne/frango) aparecem separadas em carne + molho (120:100). O molho branco não aparece mais solto para a P8.
 - Faltou strogonoff para 9 M06 + 1 P7 (perguntar se foi a carne, o molho ou os dois). Batata sauté: fizeram 3,3 kg (folha pedia 3,2 kg pronto) e faltou para 1 P7 (perguntar a batata crua usada).
+- Strogonoff (resposta do João): carne e molho acabaram juntos, e ele prefere mais molho. Iscas para strogonoff 1235 → 1482 g/kg (+20%); molho de strogonoff 502 → 628 ml de leite/kg (+25%). Vale para P7 e M06.

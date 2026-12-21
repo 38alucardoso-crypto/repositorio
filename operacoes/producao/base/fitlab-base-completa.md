@@ -193,7 +193,7 @@ Iscas de alcatra aceboladas alcatra limpa. em iscas 1.250 g 0.80 kg estimado
 Iscas de alcatra grelhadas alcatra limpa. em iscas 1.430 g 0.70 kg estimado
 Iscas de carne aceboladas paleta bovina limpa 1.250 g 0.80 kg padrão
 Iscas de carne ao molho de tomate paleta bovina limpa 1.144 g 0.87 kg padrão
-Iscas de carne para strogonoff paleta bovina limpa em iscas 1.235 g 0.81 kg estimado
+Iscas de carne para strogonoff paleta bovina limpa em iscas 1.482 g 0.67 kg aferido
 Iscas de filé mignon grelhadas filé mignon limpo. em iscas 1.330 g 0.75 kg estimado
 Iscas de frango aceboladas peito de frango cru 1.250 g 0.80 kg padrão
 Iscas de frango para strogonoff peito de frango cru 1.400 g 0.71 kg estimado
@@ -267,7 +267,7 @@ Molhos e bases · 7
 Caldo de legumes caseiro aparas e legumes 500 g 2.00 kg padrão
 Farofa da casa farinha de mandioca 700 g 1.43 kg padrão
 Molho bechamel (molho branco) leite integral 944 g 1.06 kg aferido
-Molho de strogonoff (carne) 0g 0.00 kg estimado
+Molho de strogonoff (carne) leite integral 628 ml 1.59 kg aferido
 Molho de tomate natural (sugo) tomate maduro 1.400 g 0.71 kg padrão
 Molho pesto manjericão fresco 25 g 40.00 kg padrão
 Molho teriyaki shoyu 200 g 5.00 kg padrão
@@ -479,8 +479,8 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
-| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
-| 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 502 | Leite integral |
+| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1482 | Paleta bovina limpa, em iscas |
+| 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 628 | Leite integral |
 | 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
 
 **P8** · G302 · 410 g de preparações
@@ -600,8 +600,8 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 276 | Arroz branco cru |
-| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
-| 60g molho de strogonoff | Molho de strogonoff (carne) | 60 | 502 | Leite integral |
+| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1482 | Paleta bovina limpa, em iscas |
+| 60g molho de strogonoff | Molho de strogonoff (carne) | 60 | 628 | Leite integral |
 
 **M07** · G306 · 200 g de preparações
 
@@ -693,8 +693,8 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Caldo (creme) de moranga cabotiá | Purês e legumes | Moranga cabotiá com casca | 1303 | 1.303 g cru por kg pronto · aferido em produção real (11/12/2026): 30 C2 planejadas: com 7,78 kg de moranga + 2 kg de complemento (9,78 kg) saíram só 25 C2 (7,5 kg de caldo). O fator antigo pedia moranga de menos. · antes: 900 g com casca + 400 ml de água → 1 kg de creme (sem alho-poró) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Caldo (creme) de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 513 | 570 g descascada + 285 ml de água → 1 kg de creme (sem alho-poró) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
 | Tomate e cebola em rodelas | Purês e legumes | Tomate + cebola | 1000 | cru, sobre o filé · FC 1,00 | Padrão (gramagem arbitrada — a validar) |
-| Iscas de carne para strogonoff | Proteínas | Paleta bovina limpa, em iscas | 1235 | 1,235 kg de paleta em iscas → 1 kg pronto · FC 0,81 · ajustado em 30/11/2026 (P7: sobraram 1 kg de carne) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Molho de strogonoff (carne) | Molhos e bases | Leite integral | 502 | Molho do strogonoff de carne · 502 ml de leite por kg · ajustado em 30/11/2026 (P7: sobraram 1,4 kg de molho) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
+| Iscas de carne para strogonoff | Proteínas | Paleta bovina limpa, em iscas | 1482 | 1.482 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7 + 20 M06: faltou para 9 M06 + 1 P7 (carne e molho acabaram juntos); 8,892 kg de paleta renderam ~6,0 kg · antes: 1,235 kg de paleta em iscas → 1 kg pronto · FC 0,81 · ajustado em 30/11/2026 (P7: sobraram 1 kg de carne)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
+| Molho de strogonoff (carne) | Molhos e bases | Leite integral | 628 | 628 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7 + 20 M06: faltou junto com a carne; o João prefere sobrar molho a faltar, por isso +25% (o medido foi +16%) · antes: Molho do strogonoff de carne · 502 ml de leite por kg · ajustado em 30/11/2026 (P7: sobraram 1,4 kg de molho)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
 | Penne cozido (L2) | Massas | Penne seco | 360 | 360 g de penne seco por kg · regra da L2: 1,8 kg de penne seco para 50 L2 (36 g por marmita, aferido em 07/12/2026), proporcional a qualquer quantidade · definido pela operação (11/2026) | FitLab (definido pela operação, 11/2026) |
 | Abobrinha refogada | Purês e legumes | Abobrinha crua | 1250 | 1250 g de abobrinha crua por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Berinjela refogada | Purês e legumes | Berinjela crua | 1400 | 1400 g de berinjela crua por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
@@ -1175,14 +1175,14 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Iscas de carne para strogonoff
 
-**Fator: 1.235 g de paleta bovina limpa em iscas por 1 kg pronto · 1 kg cru rende 0.81 kg · perde 19%**
+**Fator: 1.482 g de paleta bovina limpa em iscas por 1 kg pronto · 1 kg cru rende 0.67 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Paleta bovina limpa, em iscas | 1,235 kg |
-| Óleo ou gordura | 17,3 ml |
-| Alho triturado | 8,6 g |
-| Sal | 12,1 g |
+| Paleta bovina limpa, em iscas | 1,482 kg |
+| Óleo ou gordura | 20,8 ml |
+| Alho triturado | 10,3 g |
+| Sal | 14,5 g |
 
 **Tempos:** Grelha em levas ou pressão 15 min
 
@@ -1193,6 +1193,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Carne e molho de strogonoff são PRODUZIDOS SEPARADOS: 120 g de carne para 100 g de molho. Paleta em iscas, comprada já cortada. Ajuste estimado de 30/11/2026: confirmar com a próxima produção (pesar o que sobrar).
 
 **Histórico de ajustes:**
+- 21/12/2026: 1.235 → 1.482 g/kg (+20%) · 40 P7 + 20 M06: faltou para 9 M06 + 1 P7 (carne e molho acabaram juntos); 8,892 kg de paleta renderam ~6,0 kg Todos os ingredientes proporcionais.
 - 30/11/2026: receita reduzida em 14% · P7 de 23/11: sobraram 1 kg de carne pronta (planejados 6,33 kg).
 
 #### Iscas de filé mignon grelhadas
@@ -2772,19 +2773,19 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 
 #### Molho de strogonoff (carne)
 
-**Fator: 502 ml de leite integral por 1 kg pronto de molho (ajustado em 30/11/2026)**
+**Fator: 628 ml de leite integral por 1 kg pronto · 1 kg cru rende 1.59 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Leite integral | 502,4 ml |
-| Farinha de trigo | 18,8 g |
-| Creme de leite UHT | 125,8 g |
-| Extrato de tomate | 50,5 g |
-| Mostarda amarela comum | 24,9 g |
-| Cebola picada bem miúda | 75,3 g |
-| Alho triturado | 12,8 g |
-| Óleo ou gordura | 11,3 ml |
-| Sal | 9,8 g |
+| Leite integral | 629 ml |
+| Farinha de trigo | 23,5 g |
+| Creme de leite UHT | 157 g |
+| Extrato de tomate | 63,2 g |
+| Mostarda amarela comum | 31,1 g |
+| Cebola picada bem miúda | 94,2 g |
+| Alho triturado | 16 g |
+| Óleo ou gordura | 14,1 ml |
+| Sal | 12,3 g |
 
 **Tempos:** Cozimento 8–10 min mexendo
 
@@ -2796,6 +2797,7 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** Molho único da casa, usado nos dois strogonoffs (carne e frango). Engrossa no freezer: sair mais fluido. Ajuste estimado de 30/11/2026: confirmar com a próxima produção (pesar o que sobrar).
 
 **Histórico de ajustes:**
+- 21/12/2026: 502 → 628 g/kg (+25%) · 40 P7 + 20 M06: faltou junto com a carne; o João prefere sobrar molho a faltar, por isso +25% (o medido foi +16%) Todos os ingredientes proporcionais.
 - 30/11/2026: receita reduzida em 25% · P7 de 23/11: sobraram 1,4 kg de molho (planejados 4,27 kg).
 
 #### Molho de tomate natural (sugo)
