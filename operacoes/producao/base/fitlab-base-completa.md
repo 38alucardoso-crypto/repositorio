@@ -234,8 +234,8 @@ Purês e legumes · 32
 Abobrinha refogada abobrinha crua 1.250 g 0.80 kg estimado
 Aipim cozido em pedaços mandioca limpa congelada 1.000 g 1.00 kg padrão
 Batata rústica assada batata inglesa crua com casca 1.400 g 0.71 kg padrão
-Batata sauté batata baby 1.667 g 0.60 kg aferido
-Batata sauté (SG/SL) batata baby 1.667 g 0.60 kg aferido
+Batata sauté batata baby 1.350 g 0.74 kg aferido
+Batata sauté (SG/SL) batata baby 1.350 g 0.74 kg aferido
 Batata-doce assada batata-doce crua com casca 1.470 g 0.68 kg estimado
 Berinjela refogada berinjela crua 1.400 g 0.71 kg estimado
 Beterraba cozida em cubos beterraba crua com casca 1.250 g 0.80 kg estimado
@@ -481,7 +481,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
 | 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1482 | Paleta bovina limpa, em iscas |
 | 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 628 | Leite integral |
-| 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
+| 80g batata sauté | Batata sauté | 80 | 1350 | Batata baby |
 
 **P8** · G302 · 410 g de preparações
 
@@ -517,7 +517,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
 | 80g molho de tomate | Molho de tomate natural (sugo) | 80 | 1400 | Tomate maduro |
 | 120g carne moída | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
-| 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
+| 80g batata sauté | Batata sauté | 80 | 1350 | Batata baby |
 
 **P12** · G302 · 420 g de preparações
 
@@ -668,7 +668,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 659 | 659 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU4): sobraram ~800 g (1,68 kg de batata renderam 2,55 kg) · antes: 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Purê de aipim (mandioca) | Purês e legumes | Mandioca limpa e congelada | 1000 | 1 kg limpa e congelada → 1 kg de purê · FC 1,00 | FitLab |
 | Batata rústica assada | Purês e legumes | Batata inglesa crua com casca | 1400 | 1,4 kg crua com casca → 1 kg assada · FC 0,71 | FitLab |
-| Batata sauté | Purês e legumes | Batata baby | 1667 | 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. · antes: 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque| FitLab |
+| Batata sauté | Purês e legumes | Batata baby | 1350 | 1.350 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João · antes: 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. · antes: 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque| FitLab |
 | Cenoura grelhada em palito | Purês e legumes | Cenoura descascada | 1120 | 1,120 kg descascada → 1 kg grelhada · FC 0,89 | FitLab |
 | Vagem cozida | Purês e legumes | Vagem crua | 1000 | 500 g crua → 500 g cozida · FC 1,00 | FitLab (tempo: padrão técnico) |
 | Brócolis branqueado | Purês e legumes | Brócolis em floretes (já limpo) | 1040 | 1.040 g cru por kg pronto · aferido em produção real (09/12/2026): Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). · antes: 1,15 kg de floretes limpos → 1 kg branqueado · FC 0,87 · do maço inteiro: 1,38 kg brutos (FCorr 1,20)| FitLab (fator de correção 1,20 informado pela operação) |
@@ -719,7 +719,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Purê de batata (SG/SL) | Purês e legumes | Batata inglesa crua descascada | 1080 | 1080 g de batata inglesa crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Purê de moranga cabotiá (SG/SL) | Purês e legumes | Moranga cabotiá com casca | 1133 | 1.133 g cru por kg pronto · aferido em produção real (08/12/2026): Mesmo ajuste do purê de moranga comum (L8 de 08/12). · antes: 1350 g de moranga cabotiá com casca por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 | Purê de batata-doce (SG/SL) | Purês e legumes | Batata-doce crua descascada | 1200 | 1200 g de batata-doce crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
-| Batata sauté (SG/SL) | Purês e legumes | Batata baby | 1667 | 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): Mesmo ajuste da batata sauté comum (P7 de 11/12). · antes: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
+| Batata sauté (SG/SL) | Purês e legumes | Batata baby | 1350 | 1.350 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João · antes: 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): Mesmo ajuste da batata sauté comum (P7 de 11/12). · antes: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 
 ---
 ## 5. Histórico de ajustes de fator
@@ -2089,15 +2089,15 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 
 #### Batata sauté
 
-**Fator: 1.667 g de batata baby por 1 kg pronto · 1 kg cru rende 0.60 kg**
+**Fator: 1.350 g de batata baby por 1 kg pronto · 1 kg cru rende 0.74 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata baby (inteira ou em metades, com casca) | 1,667 kg |
-| Óleo de soja ou algodão | 27,8 ml |
-| Margarina com sal ou manteiga | 27,8 g |
-| Sal | 13,9 g |
-| Salsinha fresca picada | 20,8 g |
+| Batata baby (inteira ou em metades, com casca) | 1,350 kg |
+| Óleo de soja ou algodão | 22,5 ml |
+| Margarina com sal ou manteiga | 22,5 g |
+| Sal | 11,3 g |
+| Salsinha fresca picada | 16,8 g |
 
 **Tempos:** Fervura: até ficar al dente, ainda firme Salteado: 3–5 minutos até dourar
 
@@ -2111,18 +2111,19 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** Sempre feita com batata baby , usada com casca. Não substituir por batata inglesa comum. A batata sauté da casa é sempre feita com batata baby , usada com casca. Não substituir por batata inglesa comum — o corte, o ponto e o visual do prato mudam. A batata perde 15 a 20% do peso no processo: retém água na fervura, mas perde bastante umidade ao dourar na frigideira. Batata cozida demais desmancha na frigideira. O ponto da fervura é firme. Óleo + manteiga juntos: a manteiga sozinha queima antes de a batata dourar.
 
 **Histórico de ajustes:**
+- 21/12/2026: 1.667 → 1.350 g/kg (-19%) · 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João Todos os ingredientes proporcionais.
 - 11/12/2026: 1.200 → 1.667 g/kg (+39%) · 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. Todos os ingredientes proporcionais.
 
 #### Batata sauté (SG/SL)
 
-**Fator: 1.667 g de batata baby por 1 kg pronto · 1 kg cru rende 0.60 kg**
+**Fator: 1.350 g de batata baby por 1 kg pronto · 1 kg cru rende 0.74 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata baby | 1,667 kg |
-| Azeite | 55,6 ml |
-| Sal | 13,9 g |
-| Salsinha | 20,8 g |
+| Batata baby | 1,350 kg |
+| Azeite | 45 ml |
+| Sal | 11,3 g |
+| Salsinha | 16,8 g |
 
 **Tempos:** Forno ou frigideira até dourar
 
@@ -2133,6 +2134,7 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** VERSÃO SEM LÁCTEOS: só azeite. Dourado vem mais devagar sem a margarina. Registro: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido
 
 **Histórico de ajustes:**
+- 21/12/2026: 1.667 → 1.350 g/kg (-19%) · 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João Todos os ingredientes proporcionais.
 - 11/12/2026: 1.200 → 1.667 g/kg (+39%) · Mesmo ajuste da batata sauté comum (P7 de 11/12). Todos os ingredientes proporcionais.
 
 #### Batata-doce assada
