@@ -226,7 +226,7 @@ Espaguete sem glúten cozido espaguete sem glúten seco 420 g 2.38 kg estimado
 Fusilli cozido fusilli seco 310 g 3.23 kg aferido
 Massa de panqueca (com água) farinha de trigo 625 g 1.60 kg aferido
 Massa de panqueca sem glúten farinha de arroz 300 g 3.33 kg estimado
-Nhoque de batata-doce batata-doce crua descascada 700 g 1.43 kg aferido
+Nhoque de batata-doce batata-doce crua descascada 628 g 1.59 kg aferido
 Pappardelle cozido pappardelle seco 900 g 1.11 kg aferido
 Penne cozido penne seco 347 g 2.88 kg aferido
 Penne cozido (L2) penne seco 360 g 2.78 kg aferido
@@ -369,7 +369,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g nhoque de batata-doce | Nhoque de batata-doce | 120 | 700 | Batata-doce crua descascada |
+| 120g nhoque de batata-doce | Nhoque de batata-doce | 120 | 628 | Batata-doce crua descascada |
 | 120g carne moída ao sugo | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 | 40g molho de tomate | Molho de tomate natural (sugo) | 40 | 1400 | Tomate maduro |
 | 40g cenoura | Cenoura grelhada em palito | 40 | 1120 | Cenoura descascada |
@@ -637,7 +637,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Fusilli cozido | Massas | Fusilli seco | 310 | 310 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. · antes: 391 g cru por kg pronto · rende 2.56 kg por kg cru · aferido em produção real: 40 P10 pedidas, rendeu para 46 (semana 27/10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Pappardelle cozido | Massas | Pappardelle seco | 900 | 900 g cru por kg pronto · rende 1.11 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 20 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Espaguete comum cozido | Massas | Espaguete seco | 415 | 400–430 g cru → 1 kg cozido · FR 2,40 (padrão de compra: 415 g) | FitLab |
-| Nhoque de batata-doce | Massas | Batata-doce crua descascada | 700 | 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026) | FitLab (aferido em produção real, 11/2026) |
+| Nhoque de batata-doce | Massas | Batata-doce crua descascada | 628 | 628 g cru por kg pronto · aferido em produção real (21/12/2026): 40 H1: batata-doce exata da folha (3,36 kg), 500 g a menos de farinha e rendeu 550 g a mais (5,35 kg) · antes: 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026)| FitLab (aferido em produção real, 11/2026) |
 | Massa de panqueca (com água) | Massas | Farinha de trigo | 625 | 625 g cru por kg pronto · aferido em produção real (10/12/2026): Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). · antes: Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g| FitLab |
 | Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 276 | 276 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU2/DU3 + almoço): sobraram ~800 g (842 g crus renderam 3,05 kg) · antes: 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). · antes: 390 g cru → 1 kg cozido · FR 2,56| FitLab |
 | Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 281 | 281 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5: sobraram 1,636 kg (1,865 kg crus renderam 6,64 kg) · antes: 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu só para 36 (foi o que travou a L8). · antes: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)| FitLab (aferido em produção real, 10/2026) |
@@ -1922,16 +1922,16 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 
 #### Nhoque de batata-doce
 
-**Fator: 700 g de batata-doce crua descascada por 1 kg pronto · 1 kg cru rende 1.43 kg · ganha 43%**
+**Fator: 628 g de batata-doce crua descascada por 1 kg pronto · 1 kg cru rende 1.59 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata-doce crua descascada (rende 350 g cozida) | 700 g |
-| Farinha de trigo | 583,3 g |
-| Ovo inteiro | 58,3 g |
-| Sal | 11,667 g |
-| Farinha para polvilhar a bancada | 48,3 g |
-| Azeite (pós-choque) | 18,3 ml |
+| Batata-doce crua descascada (rende 350 g cozida) | 628 g |
+| Farinha de trigo | 430 g |
+| Ovo inteiro | 52,3 g |
+| Sal | 10,5 g |
+| Farinha para polvilhar a bancada | 43,3 g |
+| Azeite (pós-choque) | 16,4 ml |
 
 **Tempos:** Cozimento da batata-doce: até ficar bem macia Cocção do nhoque: só até subir à superfície (≈ 1–2 min)
 
@@ -1946,6 +1946,7 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** Rendimento aferido em 09/2026: a receita anterior gerava 37% de excesso. Proporção 1:1 de batata-doce cozida e farinha. Registro: 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026)
 
 **Histórico de ajustes:**
+- 21/12/2026: 700 → 628 g/kg (-10%) · 40 H1: batata-doce exata da folha (3,36 kg), 500 g a menos de farinha e rendeu 550 g a mais (5,35 kg) Todos os ingredientes proporcionais.
 - set/2026: — → 420 g batata-doce/kg · Lote para 35 rendeu 48; receita recalibrada para 1:1 de batata-doce e farinha.
 - nov/2026: 420 g batata-doce/kg → 700 g batata-doce/kg (+66,7%) · Lote para 40 H1 rendeu 24.
 

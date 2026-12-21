@@ -70,17 +70,38 @@ def br(x): return f"{x:.2f}".replace(".",",")
 CRU={"Iscas de carne ao molho de tomate":"iscas de paleta","Carne moída light ao molho":"carne moída magra","Iscas de carne para strogonoff":"paleta em iscas","Strogonoff de carne":"paleta em iscas","Frango desfiado ao molho":"peito de frango","Carne moída ao molho de tomate":"carne moída","Frango teriyaki":"filé de peito de frango","Frango crocante em cubos (empanado)":"filé de peito de frango","Filé de frango à parmegiana (bife empanado)":"filé de peito de frango","Frango grelhado em cubos (com salmoura)":"filé de peito de frango","Iscas de frango aceboladas":"peito de frango","Ervilha e milho (in natura congelados)":"ervilha/milho congelado","Batata-doce assada":"batata-doce com casca","Couve refogada com farofa":"couve-manteiga","Penne cozido (L2)":"penne"}
 def curto(n): return re.sub(r"\b(crua?|seco|limpa?|com casca|já descascada|descascada|em cubos.*|em rodelas|em floretes.*|cortada.*|fatiado fino|e congelada|maduro|já limpos)\b","",n.split("(")[0].lower()).replace(" ,","").strip(" ,")
 ROWS_ALM=lambda d:" · ".join(f"{g} g {n}" for g,n in d["almoco_txt"])
+# molhos que saem logo abaixo da proteína (pedido do João, 21/12/2026): strogonoff e frango cremoso
+ANEXO={"P7":{"Molho de strogonoff (carne)":("Iscas de carne para strogonoff","molho de strogonoff")},
+       "M06":{"Molho de strogonoff (carne)":("Iscas de carne para strogonoff","molho de strogonoff")},
+       "P8":{"Molho bechamel (molho branco)":("Frango grelhado em cubos (com salmoura)","molho cremoso da P8 (receita do molho branco)")}}
+# fichas que já vêm com o molho: mostrar carne e molho separados (120 g de carne : 100 g de molho)
+COMB={"Strogonoff de carne":("paleta em iscas",120/220,"molho de strogonoff"),"Strogonoff de frango":("peito de frango",120/220,"molho de strogonoff")}
+def anexos(d):
+    an={}
+    for q,cod in d["menu"]:
+        for g,f in MENU[cod]:
+            if f in ANEXO.get(cod,{}):
+                pr,lab=ANEXO[cod][f]; k=(pr,f,lab); an[k]=an.get(k,0)+g*q/1000
+    return an
 def folha(d):
     prod,ext=dia_prod(d)
     emb={f:embutido(f,kg) for f,kg in prod.items()}; emb={f:v for f,v in emb.items() if v}
     if emb: prod[SUGO]=prod.get(SUGO,0)+sum(emb.values())
+    an=anexos(d); prod_v=dict(prod)
+    for (pr,mf,lab),kg in an.items(): prod_v[mf]=prod_v.get(mf,0)-kg
     rows=""
     for ct in ["CARBOIDRATOS","PROTEÍNAS","LEGUMES","LEGUMINOSAS E MOLHOS"]:
         sb=""
-        for f in sorted(prod,key=lambda x:-prod[x]):
-            if cat(f)!=ct: continue
-            kg=prod[f]; n,v,u=F[f][0]; cru=f"{fk(v*kg,u)} {CRU.get(f,curto(n))}"
+        for f in sorted(prod_v,key=lambda x:-prod_v[x]):
+            if cat(f)!=ct or prod_v[f]<0.005: continue
+            kg=prod_v[f]; n,v,u=F[f][0]; cru=f"{fk(v*kg,u)} {CRU.get(f,curto(n))}"
             nm=html.escape(NOME.get(f,f))
+            if f in COMB:
+                cn,r,ml=COMB[f]; lt=next((vv for nn,vv,uu in F[f] if "Leite" in nn),0)
+                sb+=f"<tr><td>{nm}</td><td class=k>{br(kg)} kg</td><td class=c>↓ separado</td><td class=ok></td></tr>"
+                sb+=f"<tr class=sb><td>↳ carne pronta ({cn})</td><td class=k>{br(kg*r)} kg</td><td class=c>{fk(v*kg,u)} {cn}</td><td class=ok>☐</td></tr>"
+                sb+=f"<tr class=sb><td>↳ {ml}</td><td class=k>{br(kg*(1-r))} kg</td><td class=c>{fk(lt*kg,'ml')} leite integral</td><td class=ok>☐</td></tr>"
+                continue
             if f in emb:
                 sb+=f"<tr><td>{nm}</td><td class=k>{br(kg)} kg</td><td class=c>↓ separado</td><td class=ok></td></tr>"
                 sb+=f"<tr class=sb><td>↳ {CRU.get(f,curto(n))} pronta</td><td class=k>{br(kg-emb[f])} kg</td><td class=c>{cru}</td><td class=ok>☐</td></tr>"
@@ -88,6 +109,10 @@ def folha(d):
             else:
                 obs=f"<div class=obs>inclui {br(sum(emb.values()))} kg que vão na panela da carne/frango</div>" if f==SUGO and emb else ""
                 sb+=f"<tr><td>{nm}{obs}</td><td class=k>{br(kg)} kg</td><td class=c>{cru}</td><td class=ok>☐</td></tr>"
+            for (pr,mf,lab),mk in an.items():
+                if pr!=f: continue
+                mn,mv,mu=F[mf][0]
+                sb+=f"<tr class=sb><td>↳ {html.escape(lab)} · fazer à parte</td><td class=k>{br(mk)} kg</td><td class=c>{fk(mv*mk,mu)} {curto(mn)}</td><td class=ok>☐</td></tr>"
         if ct=="LEGUMINOSAS E MOLHOS":
             for n,g in ext.items(): sb+=f"<tr><td>{html.escape(n.capitalize())} · montagem</td><td class=k>{fk(g)}</td><td class=c>—</td><td class=ok>☐</td></tr>"
         if sb: rows+=f"<tr class=cat><td colspan=4>{ct}</td></tr>"+sb
