@@ -58,3 +58,35 @@ Calculado com as vendas de 01/10 a 10/12 (~312 marmitas/semana): mínimo = venda
 
 ### 10/12/2026 · semana de 14/12 e cliente nova
 Pedido da semana de 14/12 gerado com scripts/semana.py (pedido em semanas/2026-12-14/pedido.py): produção por dia com almoço da equipe no rodapé, montagem das personalizadas e compras no Trello (lista '🛒 Compras · semana 14/12'). Laura Aguilar é cliente nova (D1–D4, D2 2x/semana).
+
+### 11/12/2026 · produção de sexta (40 P6 · 30 C2 · 50 P7)
+Saíram 40 P6, 25 C2 e 36 P7. Faltou batata sauté para 14 P7; a moranga do caldo precisou de +2 kg (9,78 kg) e mesmo assim saíram 25 C2.
+- Batata sauté (e SG/SL): 1200 → 1667 g de batata baby por kg (P7, P11)
+- Caldo de moranga: 810 → 1303 g de moranga por kg (C2)
+A folha e as compras da semana de 14/12 foram refeitas (P11 de terça usa batata sauté).
+
+### 16/12/2026 · carne de panela desfiada
+Terça 15/12: 9 kg de paleta deram 55 L4 + 5 kg de sobra (11,6 kg pronto). Segunda (Laura D2, 1,56 kg pronto) também sobrou, estimado ~1,5 kg. Fator 1500 → 776 g de paleta por kg pronto (valor medido, confirmado pelo João). A desfiada perde pouco porque o molho fica na carne.
+
+### 16/12/2026 · pedido da semana de 21/12 (seg a qua)
+Seg 40 H1 · 40 H6 · 40 P7 · 30 P8 · Ter 30 H4 · 30 L1 · 30 M01 · 30 M03 · 50 P9 · Qua 30 M02 · 30 M04 · 30 M06 · 20 P2 · 40 P5. Sem personalizadas.
+Almoço da equipe: quando o João escreve "feijão, mas não precisa somar", o feijão fica fora da produção e das compras.
+Compras saíram sem desconto de estoque. Lista "🛒 Compras · semana 21/12" no Trello, num lote só (segunda).
+Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não foi descontada.
+
+### 16/12/2026 · produção de quarta (50 L5 · 40 P1 · 15 Rosa)
+- Iscas de paleta grelhadas 1138 → 1373 g/kg: faltou isca para 18 P1. Provável causa: desde 10/12 o caldo vira o molho da carne, então a isca escorrida pesa menos. (O fator de 09/12 foi medido antes dessa regra.)
+- Lentilha 224 → 201 g/kg (sobraram 760 g). Arroz integral à primavera 374 → 281 g/kg (sobrou 1,636 kg).
+- Frango ao molho de laranja (Rosa): sobraram 300 g, mas a folha pedia só 160 g (215 g crus). Fator não mexido; perguntar quanto frango cru foi usado.
+
+### 18/12/2026 · produção de sexta (40 L2 · 40 P15 · 30 Duda)
+- Sobras: arroz ~800 g, purê de batata ~800 g, carne moída ~700 g. Ajustado para todas as produções: arroz branco 374 → 276 g/kg; purê de batata 960 → 659 g/kg; carne moída ao molho 1170 → 1045 g de carne/kg (o molho segue 400 g/kg).
+- Feijão preto também sobrou ~800 g (confirmado): 314 → 281 g/kg.
+- Frango grelhado de 600 g na folha de sexta era o almoço da equipe.
+- Semana 21/12 refeita. No Trello, arroz, creme de leite, manteiga, óleo, cebola, páprica e sal grosso já estavam marcados como comprados.
+
+### 18/12/2026 · iscas grelhadas em duas fichas
+- "Iscas de paleta grelhadas" (escorrida, o caldo vira molho da carne): L5, P1 → 1373 g/kg.
+- "Iscas de paleta grelhadas com caldo (P10)": P10 → 1138 g/kg (o caldo fica na carne).
+- Regra do João: isca sozinha rende menos que strogonoff/acebolada/ao molho; cada uma tem fator próprio.
+- DU3 da Duda também passou para a ficha com caldo (1138), por decisão do João.

@@ -1,0 +1,55 @@
+{
+  "enabledPlugins": {
+    "hyperframes@hyperframes": true,
+    "ffmpeg-skill@ffmpeg-skill": true,
+    "impeccable@impeccable": true,
+    "taste-skill@taste-skill": true,
+    "hallmark@hallmark": true,
+    "unslop@heydamir": true,
+    "anidoodle@alexgreensh-anidoodle": true
+  },
+  "extraKnownMarketplaces": {
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
+    },
+    "ffmpeg-skill": {
+      "source": {
+        "source": "github",
+        "repo": "kajisho5/ffmpeg-skill"
+      }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    "hallmark": {
+      "source": {
+        "source": "github",
+        "repo": "Nutlope/hallmark"
+      }
+    },
+    "heydamir": {
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop"
+      }
+    },
+    "alexgreensh-anidoodle": {
+      "source": {
+        "source": "github",
+        "repo": "alexgreensh/anidoodle"
+      }
+    }
+  }
+}

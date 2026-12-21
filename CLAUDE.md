@@ -14,6 +14,8 @@ FitLab: marmitas congeladas saudáveis para pessoas de 30 a 60 anos, com rotina 
 - Rotina e aprendizados: `memoria/rotina.md`
 - **Adesivos 80 x 30 mm (L42 Pro):** gerador em `adesivos/gerar_adesivo.py`, cardápio com nome e peso em `adesivos/cardapio.csv`, logo e QR Code em `adesivos/assets/`
 - Skills de operações (feitas e próximas): `operacoes/README.md`
+- Skills de marketing e vídeo: `marketing/README.md` (kit de vídeo em `marketing/video/kit/`, links das ferramentas em `marketing/video/FERRAMENTAS.md`)
+- Diagnóstico da calculadora (por área, em horas): `memoria/diagnostico-calculadora.md`
 
 ## Ferramentas que o dono usa
 - Trello: quadro "01 - Fit Lab." (listas de compras vão para lá, separadas em Carnes / Hortifrúti / Temperos / Restante)

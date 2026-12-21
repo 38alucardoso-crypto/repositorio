@@ -15,6 +15,7 @@ P={
  "Batata rústica assada":("Batata rústica assada","CARBOIDRATOS"),
  "Aipim cozido em pedaços":("Aipim cozido em pedaços","CARBOIDRATOS"),
  "Iscas de paleta grelhadas":("Iscas de paleta grelhadas","PROTEÍNAS"),
+ "Iscas de paleta grelhadas com caldo (P10)":("Iscas de paleta grelhadas com caldo (P10)","PROTEÍNAS"),
  "Iscas de carne aceboladas":("Iscas de carne aceboladas","PROTEÍNAS"),
  "Carne de panela desfiada":("Carne de panela desfiada (paleta)","PROTEÍNAS"),
  "Couve-flor branqueada":("Couve-flor branqueada","LEGUMES"),
@@ -53,7 +54,7 @@ CLI={
  "itens":[
  ("DU1",8,"Fusilli ao molho branco com carne moída, brócolis e cenoura",[(90,"Fusilli cozido","fusilli"),(20,"Molho bechamel (molho branco)","molho branco (sobre a massa)"),(130,"Carne moída ao molho de tomate","carne moída ao molho de tomate"),(50,"Brócolis branqueado","brócolis"),(50,"Cenoura em cubos (cozida)","cenoura")]),
  ("DU2",8,"Arroz com strogonoff de frango, feijão, repolho e milho",[(110,"Arroz branco soltinho","arroz branco"),(130,"Strogonoff de frango","strogonoff de frango"),(100,"Feijão preto caseiro","feijão preto"),(50,"Repolho refogado","repolho refogado"),(50,"Milho (congelado)","milho")]),
- ("DU3",7,"Arroz com iscas de carne, feijão, cenoura e repolho",[(110,"Arroz branco soltinho","arroz branco"),(130,"Iscas de paleta grelhadas","iscas de carne grelhadas"),(100,"Feijão preto caseiro","feijão preto"),(50,"Cenoura em cubos (cozida)","cenoura"),(50,"Repolho refogado","repolho refogado")]),
+ ("DU3",7,"Arroz com iscas de carne, feijão, cenoura e repolho",[(110,"Arroz branco soltinho","arroz branco"),(130,"Iscas de paleta grelhadas com caldo (P10)","iscas de carne grelhadas (com o caldo)"),(100,"Feijão preto caseiro","feijão preto"),(50,"Cenoura em cubos (cozida)","cenoura"),(50,"Repolho refogado","repolho refogado")]),
  ("DU4",7,"Escondidinho de frango desfiado com purê de batata, brócolis e milho",[(130,"Frango desfiado ao molho","frango desfiado (fundo)"),(250,"Purê de batata inglesa","purê de batata (cobertura)"),(20,"Mussarela · montagem","mussarela (sobre o purê)"),(50,"Brócolis branqueado","brócolis"),(50,"Milho (congelado)","milho")])]},
 "rosa":{"nome":"ROSA","ref":"último pedido: montagem de 26/11/2026","obs":"Rosa: <b>mais sal em todas as preparações</b> · frango <b>torradinho</b> (grelhar mais tempo do primeiro lado) · peixe = filé de tilápia · montar tudo frio · adesivo genérico · G302.",
  "itens":[
