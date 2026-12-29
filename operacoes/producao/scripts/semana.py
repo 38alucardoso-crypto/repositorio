@@ -125,9 +125,17 @@ def folha(d):
     if any("Couve" in f for f in prod): lemb.append("Couve já está com +10%")
     if d.get("pers"): lemb.append("Personalizadas: legumes <b>cozidos, não grelhados</b> · adesivo genérico · G302 · montagem em folha separada")
     lemb+=d.get("obs",[])
-    rod=f"<div class=alm><b>🍽 ALMOÇO DA EQUIPE:</b> {html.escape(ROWS_ALM(d))} <span class=sm>(já somado na produção acima)</span></div>"+"".join(f"<div class=lb>{x}</div>" for x in lemb)
-    return f"<section><div class=hd><span>{d['dia']} · {d['data']}</span><span>{tot} marmitas</span></div><div class=fx>{html.escape(faixa)}</div><table><colgroup><col class=a><col class=b><col class=c><col class=d></colgroup><tr class=th><td>Preparação</td><td>Produzir (pronto)</td><td>Insumo cru</td><td>OK</td></tr>{rows}</table><div class=rod>{rod}</div></section>",prod,emb
-CSS=PZ.CSS+"td{padding:1px 7px;font-size:14px}.rod{margin-top:6px}.sb td{font-size:12.5px}.hd{font-size:22px;padding:5px 12px}.fx{font-size:15px;padding:4px 12px;margin-bottom:3px}.cat td{font-size:13px;padding:2px 8px}.ok{font-size:16px;line-height:1}.obs{font-size:11px}.alm{font-size:16px;padding:4px 0 6px;border-bottom:1px dashed #e65100;margin-bottom:4px}.lb{font-size:14px;padding:2px 0}.sm{font-size:12px;color:#666}.rod{padding:6px 12px}"
+    rod=(f"<div class=alm><b>🍽 ALMOÇO DA EQUIPE:</b> {html.escape(ROWS_ALM(d))} <span class=sm>(já somado na produção acima)</span></div>" if d.get("almoco_txt") else "")+"".join(f"<div class=lb>{x}</div>" for x in lemb)
+    # listas extras (ex.: Cafeteria Moca): outra lista na mesma página, fora das marmitas, mas somada nas compras
+    exh=""; prod_c=dict(prod)
+    for ex in d.get("extra",[]):
+        lin=""
+        for g,f,lab in ex["itens"]:
+            kg=g/1000; n,v,u=F[f][0]; prod_c[f]=prod_c.get(f,0)+kg
+            lin+=f"<tr><td>{html.escape(lab)}</td><td class=k>{br(kg)} kg</td><td class=c>{fk(v*kg,u)} {CRU.get(f,curto(n))}</td><td class=ok>☐</td></tr>"
+        exh+=f"<div class=exh>☕ {html.escape(ex['titulo'])}</div><div class=exs>{html.escape(ex.get('obs',''))}</div><table class=ext><colgroup><col class=a><col class=b><col class=c><col class=d></colgroup><tr class=th><td>Preparação</td><td>Produzir (pronto)</td><td>Insumo cru</td><td>OK</td></tr>{lin}</table>"
+    return f"<section><div class=hd><span>{d['dia']} · {d['data']}</span><span>{tot} marmitas</span></div><div class=fx>{html.escape(faixa)}</div><table><colgroup><col class=a><col class=b><col class=c><col class=d></colgroup><tr class=th><td>Preparação</td><td>Produzir (pronto)</td><td>Insumo cru</td><td>OK</td></tr>{rows}</table><div class=rod>{rod}</div>{exh}</section>",prod_c,emb
+CSS=PZ.CSS+"td{padding:1px 7px;font-size:14px}.rod{margin-top:6px}.sb td{font-size:12.5px}.hd{font-size:22px;padding:5px 12px}.fx{font-size:15px;padding:4px 12px;margin-bottom:3px}.cat td{font-size:13px;padding:2px 8px}.ok{font-size:16px;line-height:1}.obs{font-size:11px}.alm{font-size:16px;padding:4px 0 6px;border-bottom:1px dashed #e65100;margin-bottom:4px}.lb{font-size:14px;padding:2px 0}.sm{font-size:12px;color:#666}.rod{padding:6px 12px}.exh{margin-top:12px;background:#4e342e;color:#fff;font-size:18px;font-weight:700;padding:5px 12px}.exs{font-size:13px;padding:3px 12px;color:#4e342e}"
 doc=lambda b:f"<!DOCTYPE html><html><head><meta charset=utf-8><style>{CSS}</style></head><body>{b}</body></html>"
 pags=[];PRODS=[]
 for d in DIAS:
@@ -191,3 +199,19 @@ for (ct,nm,u,l),q in sorted(ACC.items(),key=lambda x:(x[0][0],-x[1])):
 json.dump(out,open(f"{OUT}/compras.json","w"),ensure_ascii=False,indent=1)
 md="# Compras\n"+"".join(f"\n## {k}\n"+"".join(f"- {i}\n" for i in v) for k,v in out.items())
 open(f"{OUT}/compras.md","w").write(md); print(md)
+
+# ---------- adesivos (1 por marmita do cardápio; personalizadas usam o genérico; extras não levam adesivo)
+NOM=runpy.run_path(PED).get("NOMES",{}); EST_AD=runpy.run_path(PED).get("ESTOQUE_ADESIVOS",{})
+ad=""
+for d in DIAS:
+    lin=""
+    for q,cod in d["menu"]:
+        e=EST_AD.get(cod); imp=(max(q-e,0) if e is not None else q)
+        lin+=f"<tr><td><b>{cod}</b></td><td>{html.escape(NOM.get(cod,''))}</td><td class=k>{q}</td><td class=k>{'' if e is None else e}</td><td class=k><b>{imp}</b></td><td class=ok>☐</td></tr>"
+    for key in d.get("pers",[]):
+        t=sum(q for _,q,_,_ in PZ.CLI[key]["itens"]); lin+=f"<tr><td>—</td><td>Adesivo genérico · {html.escape(PZ.CLI[key]['nome'])}</td><td class=k>{t}</td><td class=k></td><td class=k>usar {t}</td><td class=ok>☐</td></tr>"
+    tot=sum(q for q,_ in d["menu"])
+    nota="Estoque de adesivos não informado: a coluna Imprimir considera estoque zero. Conferir antes de imprimir." if not EST_AD else ""
+    if d.get("extra"): nota+=" Os pedidos da "+", ".join(x["titulo"] for x in d["extra"])+" vão a granel e não levam adesivo de marmita."
+    ad+=f"<section><div class=hd><span>ADESIVOS · {d['dia']} · {d['data']}</span><span>{tot} marmitas</span></div><table><colgroup><col style='width:9%'><col style='width:51%'><col style='width:10%'><col style='width:10%'><col style='width:12%'><col style='width:8%'></colgroup><tr class=th><td>Código</td><td>Marmita</td><td>Precisa</td><td>Estoque</td><td>Imprimir</td><td>OK</td></tr>{lin}</table><div class=rod><div class=lb>{nota}</div></div></section>"
+open(f"{OUT}/adesivos.html","w").write(doc(ad))
