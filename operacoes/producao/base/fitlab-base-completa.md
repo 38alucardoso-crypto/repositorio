@@ -186,7 +186,7 @@ Carne moída light ao molho patinho ou coxão-mole moído (magro) 1.300 g 0.77 k
 Filé de frango à parmegiana (bife empanado) filé de peito de frango cru 1.677 g 0.60 kg aferido
 Frango ao molho de laranja filé de peito de frango cru 1.342 g 0.75 kg aferido
 Frango crocante em cubos (empanado) filé de peito de frango cru 1.733 g 0.58 kg aferido
-Frango desfiado ao molho peito de frango cru 1.078 g 0.93 kg aferido
+Frango desfiado ao molho peito de frango cru 735 g 1.36 kg aferido
 Frango grelhado em cubos (com salmoura) filé de peito de frango cru 1.563 g 0.64 kg aferido
 Frango teriyaki filé de peito de frango cru 1.169 g 0.86 kg aferido
 Iscas de alcatra aceboladas alcatra limpa. em iscas 1.250 g 0.80 kg estimado
@@ -438,7 +438,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 |---|---|---|---|---|
 | 160g penne | Penne cozido | 160 | 347 | Penne seco |
 | 80g molho de tomate | Molho de tomate natural (sugo) | 80 | 1400 | Tomate maduro |
-| 120g frango desfiado | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
+| 120g frango desfiado | Frango desfiado ao molho | 120 | 735 | Peito de frango cru |
 
 **P3** · G302 · 360 g de preparações
 
@@ -533,7 +533,7 @@ Rótulo: 300g purê de batata; 120g carne moída; 20g mussarela; 5g mix de grão
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 |  | Purê de batata inglesa | 300 | 732 | Batata inglesa crua descascada |
-|  | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
+|  | Frango desfiado ao molho | 120 | 735 | Peito de frango cru |
 
 Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
 
@@ -572,7 +572,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g purê de moranga cabotiá | Purê de moranga cabotiá | 80 | 1133 | Moranga cabotiá com casca |
-| 120g frango desfiado | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
+| 120g frango desfiado | Frango desfiado ao molho | 120 | 735 | Peito de frango cru |
 
 **M03** · G306 · 240 g de preparações
 
@@ -625,7 +625,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 300g caldo de moranga | Caldo (creme) de moranga cabotiá | 300 | 1303 | Moranga cabotiá com casca |
-| 80g frango desfiado | Frango desfiado ao molho | 80 | 1078 | Peito de frango cru |
+| 80g frango desfiado | Frango desfiado ao molho | 80 | 735 | Peito de frango cru |
 
 ---
 ## 4. Fatores de cocção (87 preparações)
@@ -658,7 +658,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Strogonoff de carne | Proteínas | Paleta bovina limpa, em iscas | 674 | 674 g de paleta cru por kg pronto · proporção 120 g de carne : 100 g de molho · ajustado em 30/11/2026 | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
 | Frango grelhado em cubos (com salmoura) | Proteínas | Filé de peito de frango cru | 1563 | 1.563 g cru por kg pronto · aferido em produção real (30/12/2026): 30/12 (Cafeteria Moca): 9,375 kg de filé renderam ~6 kg; pedido era 5 kg, sobrou 1 kg. · antes: 1,875 kg cru → 1 kg grelhado · FC 0,53 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
 | Frango teriyaki | Proteínas | Filé de peito de frango cru | 1169 | 1.169 g cru por kg pronto · aferido em produção real (30/12/2026): 30/12 (Cafeteria Moca): 7,015 kg de filé renderam ~6 kg; pedido era 5 kg, sobrou 1 kg. · antes: 1.403 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu 4,62 kg (36 L8 + 300 g de sobra); para 40 faltariam 180 g. · antes: 1,35 kg cru → 1 kg pronto · molho novo (19/11/2026): 100 g açúcar mascavo + 100 ml vinagre + 200 ml água por kg de frango pronto, sem shoyu e sem mel · rendimento a aferir| Padrão (base FitLab da L7 + glace teriyaki proposto) |
-| Frango desfiado ao molho | Proteínas | Peito de frango cru | 1078 | 1,078 kg de peito cru → 770 g desfiado + 230 g de molho = 1 kg pronto · proporção da casa: 1 kg de frango para 300 g de molho | FitLab (rendimento corrigido em produção real, 09/2026) |
+| Frango desfiado ao molho | Proteínas | Peito de frango cru | 735 | 735 g cru por kg pronto · aferido em produção real (30/12/2026): 50 P13 pedidas: saíram 45 e sobraram ~3,4 kg de frango desfiado com molho (8,8 kg de mistura com 6,468 kg de peito). Frango e molho reduzidos juntos. · antes: 1,078 kg de peito cru → 770 g desfiado + 230 g de molho = 1 kg pronto · proporção da casa: 1 kg de frango para 300 g de molho| FitLab (rendimento corrigido em produção real, 09/2026) |
 | Tilápia grelhada | Proteínas | Filé de tilápia cru | 1400 | 1,4 kg crua → 1 kg grelhada · FC 0,71 | FitLab |
 | Almôndegas assadas | Proteínas | Carne moída crua | 1300 | 1,3 kg de carne moída crua → 1 kg de almôndegas assadas · FC 0,77 | FitLab |
 | Purê de moranga cabotiá | Purês e legumes | Moranga cabotiá com casca | 1133 | 1.133 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: saíram 36 e sobrou 1,4 kg (rendeu 5,72 kg com 6,48 kg de moranga). · antes: 1,5 kg com casca → 1 kg de purê · FC 0,67 (fator de limpeza + cocção) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
@@ -743,6 +743,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Purê de batata inglesa | 30/12/2026 | 659 g cru/kg | 732 g cru/kg (+11%) | 50 P13 pedidas: faltou purê para 5 (9,885 kg de batata renderam 13,5 kg). | 732 |
 | Frango teriyaki | 30/12/2026 | 1403 g cru/kg | 1169 g cru/kg (-17%) | Cafeteria Moca: 7,015 kg de filé renderam ~6 kg; pedido 5 kg, sobrou 1 kg. | 1169 |
 | Frango grelhado em cubos (com salmoura) | 30/12/2026 | 1875 g cru/kg | 1563 g cru/kg (-17%) | Cafeteria Moca: 9,375 kg de filé renderam ~6 kg; pedido 5 kg, sobrou 1 kg. | 1563 |
+| Frango desfiado ao molho | 30/12/2026 | 1078 g peito/kg (+231 g de molho) | 735 g peito/kg (+158 g de molho) (-32%) | 50 P13 pedidas: saíram 45 e sobraram ~3,4 kg de frango com molho (8,8 kg de mistura com 6,468 kg de peito). Frango e molho reduzidos juntos (opção B do João). | 735 |
 | Fusilli cozido | 09/12/2026 | 391 g cru/kg | 310 g cru/kg (-21%) | 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. | 310 |
 | Brócolis branqueado | 09/12/2026 | 1150 g cru/kg | 1040 g cru/kg (-10%) | Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). | 1040 |
 | Purê de batata inglesa | 09/12/2026 | 1080 g cru/kg | 960 g cru/kg (-11%) | 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). | 960 |
@@ -1001,17 +1002,17 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Frango desfiado ao molho
 
-**Fator: 1.078 g de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.93 kg · perde 7%**
+**Fator: 735 g de peito de frango cru por 1 kg pronto · 1 kg cru rende 1.36 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Peito de frango em cubos grandes e uniformes | 1,078 kg |
-| Água para cobrir | 0,92 L |
-| Sal para o cozimento | 14 g |
-| Azeite | 15 ml |
-| Cebola picada | 62 g |
-| Alho amassado | 9g |
-| Molho de tomate natural (ver ficha de molho sugo) | 231 g |
+| Peito de frango em cubos grandes e uniformes | 0,735 kg |
+| Água para cobrir | 0,627 L |
+| Sal para o cozimento | 9,5 g |
+| Azeite | 10,2 ml |
+| Cebola picada | 42,3 g |
+| Alho amassado | 6,1 g |
+| Molho de tomate natural (ver ficha de molho sugo) | 158 g |
 
 **Tempos:** Panela de pressão: 15–20 minutos após pegar pressão Refogado final: 3–4 minutos
 
@@ -1026,6 +1027,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Divisão na folha de produção: 77% frango · 23% molho de tomate (1 kg de frango : 300 g de molho) Rendimento corrigido em 09/2026: 1 kg pronto = 770 g de frango + 230 g de molho. A proporção da casa é 1 kg de frango para 300 g de molho. A proporção da casa é 1 kg de frango desfiado para 300 g de molho de tomate. O peso da ficha é do produto FINAL, já com molho — é esse o peso que vai para a balança de porcionamento. Nunca desfiar frango no mixer. O mixer transforma a fibra em pasta e a textura não volta no reaquecimento. Guardar o caldo do cozimento. É ele que devolve umidade ao frango no final e evita que o produto congele seco. Cubos grandes e uniformes cozinham por igual; pedaços pequenos ressecam antes de os grandes ficarem prontos.
 
 **Histórico de ajustes:**
+- 30/12/2026: 1.078 → 735 g/kg (-32%) · 50 P13 pedidas: saíram 45 e sobraram ~3,4 kg de frango desfiado com molho (8,8 kg de mistura com 6,468 kg de peito). Frango e molho reduzidos juntos. Todos os ingredientes proporcionais.
 - set/2026: 1.400 g peito/kg → 1.078 g peito/kg (+231 g de molho) · Sobraram 3 kg. O molho passou a contar dentro do peso: 770 g de frango + 230 g de molho = 1 kg.
 
 #### Frango grelhado em cubos (com salmoura)
