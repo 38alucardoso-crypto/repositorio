@@ -90,3 +90,16 @@ Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não f
 - "Iscas de paleta grelhadas com caldo (P10)": P10 → 1138 g/kg (o caldo fica na carne).
 - Regra do João: isca sozinha rende menos que strogonoff/acebolada/ao molho; cada uma tem fator próprio.
 - DU3 da Duda também passou para a ficha com caldo (1138), por decisão do João.
+
+### 21/12/2026 · produção de segunda (40 H1 · 40 H6 · 40 P7 · 30 P8 · 20 M06)
+- Nhoque de batata-doce 700 → 628 g/kg: batata-doce exata, 500 g a menos de farinha, rendeu 550 g a mais. Farinha agora 430 g por kg pronto (antes 583).
+- Folha nova: o molho de strogonoff (P7, M06) e o molho cremoso da P8 saem logo abaixo da proteína, "fazer à parte"; as fichas combinadas (strogonoff de carne/frango) aparecem separadas em carne + molho (120:100). O molho branco não aparece mais solto para a P8.
+- Faltou strogonoff para 9 M06 + 1 P7 (perguntar se foi a carne, o molho ou os dois). Batata sauté: fizeram 3,3 kg (folha pedia 3,2 kg pronto) e faltou para 1 P7 (perguntar a batata crua usada).
+- Strogonoff (resposta do João): carne e molho acabaram juntos, e ele prefere mais molho. Iscas para strogonoff 1235 → 1482 g/kg (+20%); molho de strogonoff 502 → 628 ml de leite/kg (+25%). Vale para P7 e M06.
+- Batata sauté (e SG/SL) 1667 → 1350 g/kg: 3,3 kg crus renderam ~3,1 kg (39 P7); meio-termo com 11/12, escolhido pelo João. Conferir na próxima P7/P11.
+
+### 29/12/2026 · produção de quarta 30/12
+- 50 P13 · 40 L6 · 20 M06 · 20 M07, sem almoço da equipe.
+- Pedido à parte da **Cafeteria Moca**: 5 kg de frango teriyaki e 5 kg de frango grelhado, prontos. Fica numa lista própria embaixo da folha do dia (`"extra"` no pedido.py), somada nas compras e sem adesivo.
+- Estoque informado pelo João descontado das compras ("feijão 3 kg" somado ao feijão preto). Ketchup, pappardelle, penne, espaguete, arbóreo e feijão carioca não entram nessa produção.
+- Adesivos: nova folha `adesivos.pdf` gerada pelo semana.py (estoque de adesivos não informado → imprimir tudo).

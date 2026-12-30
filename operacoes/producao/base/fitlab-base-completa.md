@@ -193,7 +193,7 @@ Iscas de alcatra aceboladas alcatra limpa. em iscas 1.250 g 0.80 kg estimado
 Iscas de alcatra grelhadas alcatra limpa. em iscas 1.430 g 0.70 kg estimado
 Iscas de carne aceboladas paleta bovina limpa 1.250 g 0.80 kg padrão
 Iscas de carne ao molho de tomate paleta bovina limpa 1.144 g 0.87 kg padrão
-Iscas de carne para strogonoff paleta bovina limpa em iscas 1.235 g 0.81 kg estimado
+Iscas de carne para strogonoff paleta bovina limpa em iscas 1.482 g 0.67 kg aferido
 Iscas de filé mignon grelhadas filé mignon limpo. em iscas 1.330 g 0.75 kg estimado
 Iscas de frango aceboladas peito de frango cru 1.250 g 0.80 kg padrão
 Iscas de frango para strogonoff peito de frango cru 1.400 g 0.71 kg estimado
@@ -226,7 +226,7 @@ Espaguete sem glúten cozido espaguete sem glúten seco 420 g 2.38 kg estimado
 Fusilli cozido fusilli seco 310 g 3.23 kg aferido
 Massa de panqueca (com água) farinha de trigo 625 g 1.60 kg aferido
 Massa de panqueca sem glúten farinha de arroz 300 g 3.33 kg estimado
-Nhoque de batata-doce batata-doce crua descascada 700 g 1.43 kg aferido
+Nhoque de batata-doce batata-doce crua descascada 628 g 1.59 kg aferido
 Pappardelle cozido pappardelle seco 900 g 1.11 kg aferido
 Penne cozido penne seco 347 g 2.88 kg aferido
 Penne cozido (L2) penne seco 360 g 2.78 kg aferido
@@ -234,8 +234,8 @@ Purês e legumes · 32
 Abobrinha refogada abobrinha crua 1.250 g 0.80 kg estimado
 Aipim cozido em pedaços mandioca limpa congelada 1.000 g 1.00 kg padrão
 Batata rústica assada batata inglesa crua com casca 1.400 g 0.71 kg padrão
-Batata sauté batata baby 1.667 g 0.60 kg aferido
-Batata sauté (SG/SL) batata baby 1.667 g 0.60 kg aferido
+Batata sauté batata baby 1.350 g 0.74 kg aferido
+Batata sauté (SG/SL) batata baby 1.350 g 0.74 kg aferido
 Batata-doce assada batata-doce crua com casca 1.470 g 0.68 kg estimado
 Berinjela refogada berinjela crua 1.400 g 0.71 kg estimado
 Beterraba cozida em cubos beterraba crua com casca 1.250 g 0.80 kg estimado
@@ -267,7 +267,7 @@ Molhos e bases · 7
 Caldo de legumes caseiro aparas e legumes 500 g 2.00 kg padrão
 Farofa da casa farinha de mandioca 700 g 1.43 kg padrão
 Molho bechamel (molho branco) leite integral 944 g 1.06 kg aferido
-Molho de strogonoff (carne) 0g 0.00 kg estimado
+Molho de strogonoff (carne) leite integral 628 ml 1.59 kg aferido
 Molho de tomate natural (sugo) tomate maduro 1.400 g 0.71 kg padrão
 Molho pesto manjericão fresco 25 g 40.00 kg padrão
 Molho teriyaki shoyu 200 g 5.00 kg padrão
@@ -369,7 +369,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-| 120g nhoque de batata-doce | Nhoque de batata-doce | 120 | 700 | Batata-doce crua descascada |
+| 120g nhoque de batata-doce | Nhoque de batata-doce | 120 | 628 | Batata-doce crua descascada |
 | 120g carne moída ao sugo | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 | 40g molho de tomate | Molho de tomate natural (sugo) | 40 | 1400 | Tomate maduro |
 | 40g cenoura | Cenoura grelhada em palito | 40 | 1120 | Cenoura descascada |
@@ -479,9 +479,9 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
-| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
-| 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 502 | Leite integral |
-| 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
+| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1482 | Paleta bovina limpa, em iscas |
+| 80g molho de strogonoff | Molho de strogonoff (carne) | 80 | 628 | Leite integral |
+| 80g batata sauté | Batata sauté | 80 | 1350 | Batata baby |
 
 **P8** · G302 · 410 g de preparações
 
@@ -517,7 +517,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | 160g fusilli | Fusilli cozido | 160 | 310 | Fusilli seco |
 | 80g molho de tomate | Molho de tomate natural (sugo) | 80 | 1400 | Tomate maduro |
 | 120g carne moída | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
-| 80g batata sauté | Batata sauté | 80 | 1667 | Batata baby |
+| 80g batata sauté | Batata sauté | 80 | 1350 | Batata baby |
 
 **P12** · G302 · 420 g de preparações
 
@@ -600,8 +600,8 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 276 | Arroz branco cru |
-| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1235 | Paleta bovina limpa, em iscas |
-| 60g molho de strogonoff | Molho de strogonoff (carne) | 60 | 502 | Leite integral |
+| 120g iscas de carne (strogonoff) | Iscas de carne para strogonoff | 120 | 1482 | Paleta bovina limpa, em iscas |
+| 60g molho de strogonoff | Molho de strogonoff (carne) | 60 | 628 | Leite integral |
 
 **M07** · G306 · 200 g de preparações
 
@@ -637,7 +637,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Fusilli cozido | Massas | Fusilli seco | 310 | 310 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. · antes: 391 g cru por kg pronto · rende 2.56 kg por kg cru · aferido em produção real: 40 P10 pedidas, rendeu para 46 (semana 27/10/2026)| FitLab (aferido em produção real, 10/2026) |
 | Pappardelle cozido | Massas | Pappardelle seco | 900 | 900 g cru por kg pronto · rende 1.11 kg por kg cru · aferido em produção real: 40 H3 pedidas, rendeu para 20 (semana 27/10/2026) | FitLab (aferido em produção real, 10/2026) |
 | Espaguete comum cozido | Massas | Espaguete seco | 415 | 400–430 g cru → 1 kg cozido · FR 2,40 (padrão de compra: 415 g) | FitLab |
-| Nhoque de batata-doce | Massas | Batata-doce crua descascada | 700 | 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026) | FitLab (aferido em produção real, 11/2026) |
+| Nhoque de batata-doce | Massas | Batata-doce crua descascada | 628 | 628 g cru por kg pronto · aferido em produção real (21/12/2026): 40 H1: batata-doce exata da folha (3,36 kg), 500 g a menos de farinha e rendeu 550 g a mais (5,35 kg) · antes: 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026)| FitLab (aferido em produção real, 11/2026) |
 | Massa de panqueca (com água) | Massas | Farinha de trigo | 625 | 625 g cru por kg pronto · aferido em produção real (10/12/2026): Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). · antes: Rendimento ≈ 1 kg de massa pronta · cada disco pesa 40–50 g| FitLab |
 | Arroz branco soltinho (método massa) | Arroz e grãos | Arroz branco cru | 276 | 276 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU2/DU3 + almoço): sobraram ~800 g (842 g crus renderam 3,05 kg) · antes: 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L9: saíram 38 e sobraram 450 g (rendeu 5,01 kg). · antes: 390 g cru → 1 kg cozido · FR 2,56| FitLab |
 | Arroz integral à primavera | Arroz e grãos | Arroz integral cru | 281 | 281 g cru por kg pronto · aferido em produção real (16/12/2026): 50 L5: sobraram 1,636 kg (1,865 kg crus renderam 6,64 kg) · antes: 374 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu só para 36 (foi o que travou a L8). · antes: 337 g de arroz integral cru por kg pronto · receita +34,6% · aferido em produção real: lote para 35 L5 rendeu 26 (10/2026)| FitLab (aferido em produção real, 10/2026) |
@@ -668,7 +668,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 659 | 659 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU4): sobraram ~800 g (1,68 kg de batata renderam 2,55 kg) · antes: 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Purê de aipim (mandioca) | Purês e legumes | Mandioca limpa e congelada | 1000 | 1 kg limpa e congelada → 1 kg de purê · FC 1,00 | FitLab |
 | Batata rústica assada | Purês e legumes | Batata inglesa crua com casca | 1400 | 1,4 kg crua com casca → 1 kg assada · FC 0,71 | FitLab |
-| Batata sauté | Purês e legumes | Batata baby | 1667 | 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. · antes: 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque| FitLab |
+| Batata sauté | Purês e legumes | Batata baby | 1350 | 1.350 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João · antes: 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. · antes: 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque| FitLab |
 | Cenoura grelhada em palito | Purês e legumes | Cenoura descascada | 1120 | 1,120 kg descascada → 1 kg grelhada · FC 0,89 | FitLab |
 | Vagem cozida | Purês e legumes | Vagem crua | 1000 | 500 g crua → 500 g cozida · FC 1,00 | FitLab (tempo: padrão técnico) |
 | Brócolis branqueado | Purês e legumes | Brócolis em floretes (já limpo) | 1040 | 1.040 g cru por kg pronto · aferido em produção real (09/12/2026): Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). · antes: 1,15 kg de floretes limpos → 1 kg branqueado · FC 0,87 · do maço inteiro: 1,38 kg brutos (FCorr 1,20)| FitLab (fator de correção 1,20 informado pela operação) |
@@ -693,8 +693,8 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Caldo (creme) de moranga cabotiá | Purês e legumes | Moranga cabotiá com casca | 1303 | 1.303 g cru por kg pronto · aferido em produção real (11/12/2026): 30 C2 planejadas: com 7,78 kg de moranga + 2 kg de complemento (9,78 kg) saíram só 25 C2 (7,5 kg de caldo). O fator antigo pedia moranga de menos. · antes: 900 g com casca + 400 ml de água → 1 kg de creme (sem alho-poró) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Caldo (creme) de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 513 | 570 g descascada + 285 ml de água → 1 kg de creme (sem alho-poró) · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real | FitLab (ajustado em produção real, 09/2026) |
 | Tomate e cebola em rodelas | Purês e legumes | Tomate + cebola | 1000 | cru, sobre o filé · FC 1,00 | Padrão (gramagem arbitrada — a validar) |
-| Iscas de carne para strogonoff | Proteínas | Paleta bovina limpa, em iscas | 1235 | 1,235 kg de paleta em iscas → 1 kg pronto · FC 0,81 · ajustado em 30/11/2026 (P7: sobraram 1 kg de carne) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Molho de strogonoff (carne) | Molhos e bases | Leite integral | 502 | Molho do strogonoff de carne · 502 ml de leite por kg · ajustado em 30/11/2026 (P7: sobraram 1,4 kg de molho) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
+| Iscas de carne para strogonoff | Proteínas | Paleta bovina limpa, em iscas | 1482 | 1.482 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7 + 20 M06: faltou para 9 M06 + 1 P7 (carne e molho acabaram juntos); 8,892 kg de paleta renderam ~6,0 kg · antes: 1,235 kg de paleta em iscas → 1 kg pronto · FC 0,81 · ajustado em 30/11/2026 (P7: sobraram 1 kg de carne)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
+| Molho de strogonoff (carne) | Molhos e bases | Leite integral | 628 | 628 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7 + 20 M06: faltou junto com a carne; o João prefere sobrar molho a faltar, por isso +25% (o medido foi +16%) · antes: Molho do strogonoff de carne · 502 ml de leite por kg · ajustado em 30/11/2026 (P7: sobraram 1,4 kg de molho)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
 | Penne cozido (L2) | Massas | Penne seco | 360 | 360 g de penne seco por kg · regra da L2: 1,8 kg de penne seco para 50 L2 (36 g por marmita, aferido em 07/12/2026), proporcional a qualquer quantidade · definido pela operação (11/2026) | FitLab (definido pela operação, 11/2026) |
 | Abobrinha refogada | Purês e legumes | Abobrinha crua | 1250 | 1250 g de abobrinha crua por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Berinjela refogada | Purês e legumes | Berinjela crua | 1400 | 1400 g de berinjela crua por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
@@ -719,7 +719,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Purê de batata (SG/SL) | Purês e legumes | Batata inglesa crua descascada | 1080 | 1080 g de batata inglesa crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
 | Purê de moranga cabotiá (SG/SL) | Purês e legumes | Moranga cabotiá com casca | 1133 | 1.133 g cru por kg pronto · aferido em produção real (08/12/2026): Mesmo ajuste do purê de moranga comum (L8 de 08/12). · antes: 1350 g de moranga cabotiá com casca por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 | Purê de batata-doce (SG/SL) | Purês e legumes | Batata-doce crua descascada | 1200 | 1200 g de batata-doce crua descascada por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido | FitLab (estimado, 11/2026) |
-| Batata sauté (SG/SL) | Purês e legumes | Batata baby | 1667 | 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): Mesmo ajuste da batata sauté comum (P7 de 11/12). · antes: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
+| Batata sauté (SG/SL) | Purês e legumes | Batata baby | 1350 | 1.350 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João · antes: 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): Mesmo ajuste da batata sauté comum (P7 de 11/12). · antes: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido| FitLab (estimado, 11/2026) |
 
 ---
 ## 5. Histórico de ajustes de fator
@@ -1175,14 +1175,14 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Iscas de carne para strogonoff
 
-**Fator: 1.235 g de paleta bovina limpa em iscas por 1 kg pronto · 1 kg cru rende 0.81 kg · perde 19%**
+**Fator: 1.482 g de paleta bovina limpa em iscas por 1 kg pronto · 1 kg cru rende 0.67 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Paleta bovina limpa, em iscas | 1,235 kg |
-| Óleo ou gordura | 17,3 ml |
-| Alho triturado | 8,6 g |
-| Sal | 12,1 g |
+| Paleta bovina limpa, em iscas | 1,482 kg |
+| Óleo ou gordura | 20,8 ml |
+| Alho triturado | 10,3 g |
+| Sal | 14,5 g |
 
 **Tempos:** Grelha em levas ou pressão 15 min
 
@@ -1193,6 +1193,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Carne e molho de strogonoff são PRODUZIDOS SEPARADOS: 120 g de carne para 100 g de molho. Paleta em iscas, comprada já cortada. Ajuste estimado de 30/11/2026: confirmar com a próxima produção (pesar o que sobrar).
 
 **Histórico de ajustes:**
+- 21/12/2026: 1.235 → 1.482 g/kg (+20%) · 40 P7 + 20 M06: faltou para 9 M06 + 1 P7 (carne e molho acabaram juntos); 8,892 kg de paleta renderam ~6,0 kg Todos os ingredientes proporcionais.
 - 30/11/2026: receita reduzida em 14% · P7 de 23/11: sobraram 1 kg de carne pronta (planejados 6,33 kg).
 
 #### Iscas de filé mignon grelhadas
@@ -1922,16 +1923,16 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 
 #### Nhoque de batata-doce
 
-**Fator: 700 g de batata-doce crua descascada por 1 kg pronto · 1 kg cru rende 1.43 kg · ganha 43%**
+**Fator: 628 g de batata-doce crua descascada por 1 kg pronto · 1 kg cru rende 1.59 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata-doce crua descascada (rende 350 g cozida) | 700 g |
-| Farinha de trigo | 583,3 g |
-| Ovo inteiro | 58,3 g |
-| Sal | 11,667 g |
-| Farinha para polvilhar a bancada | 48,3 g |
-| Azeite (pós-choque) | 18,3 ml |
+| Batata-doce crua descascada (rende 350 g cozida) | 628 g |
+| Farinha de trigo | 430 g |
+| Ovo inteiro | 52,3 g |
+| Sal | 10,5 g |
+| Farinha para polvilhar a bancada | 43,3 g |
+| Azeite (pós-choque) | 16,4 ml |
 
 **Tempos:** Cozimento da batata-doce: até ficar bem macia Cocção do nhoque: só até subir à superfície (≈ 1–2 min)
 
@@ -1946,6 +1947,7 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** Rendimento aferido em 09/2026: a receita anterior gerava 37% de excesso. Proporção 1:1 de batata-doce cozida e farinha. Registro: 700 g de batata-doce por kg de nhoque · receita +66,7% · aferido em produção real: lote para 40 H1 rendeu 24 (11/2026)
 
 **Histórico de ajustes:**
+- 21/12/2026: 700 → 628 g/kg (-10%) · 40 H1: batata-doce exata da folha (3,36 kg), 500 g a menos de farinha e rendeu 550 g a mais (5,35 kg) Todos os ingredientes proporcionais.
 - set/2026: — → 420 g batata-doce/kg · Lote para 35 rendeu 48; receita recalibrada para 1:1 de batata-doce e farinha.
 - nov/2026: 420 g batata-doce/kg → 700 g batata-doce/kg (+66,7%) · Lote para 40 H1 rendeu 24.
 
@@ -2087,15 +2089,15 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 
 #### Batata sauté
 
-**Fator: 1.667 g de batata baby por 1 kg pronto · 1 kg cru rende 0.60 kg**
+**Fator: 1.350 g de batata baby por 1 kg pronto · 1 kg cru rende 0.74 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata baby (inteira ou em metades, com casca) | 1,667 kg |
-| Óleo de soja ou algodão | 27,8 ml |
-| Margarina com sal ou manteiga | 27,8 g |
-| Sal | 13,9 g |
-| Salsinha fresca picada | 20,8 g |
+| Batata baby (inteira ou em metades, com casca) | 1,350 kg |
+| Óleo de soja ou algodão | 22,5 ml |
+| Margarina com sal ou manteiga | 22,5 g |
+| Sal | 11,3 g |
+| Salsinha fresca picada | 16,8 g |
 
 **Tempos:** Fervura: até ficar al dente, ainda firme Salteado: 3–5 minutos até dourar
 
@@ -2109,18 +2111,19 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** Sempre feita com batata baby , usada com casca. Não substituir por batata inglesa comum. A batata sauté da casa é sempre feita com batata baby , usada com casca. Não substituir por batata inglesa comum — o corte, o ponto e o visual do prato mudam. A batata perde 15 a 20% do peso no processo: retém água na fervura, mas perde bastante umidade ao dourar na frigideira. Batata cozida demais desmancha na frigideira. O ponto da fervura é firme. Óleo + manteiga juntos: a manteiga sozinha queima antes de a batata dourar.
 
 **Histórico de ajustes:**
+- 21/12/2026: 1.667 → 1.350 g/kg (-19%) · 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João Todos os ingredientes proporcionais.
 - 11/12/2026: 1.200 → 1.667 g/kg (+39%) · 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. Todos os ingredientes proporcionais.
 
 #### Batata sauté (SG/SL)
 
-**Fator: 1.667 g de batata baby por 1 kg pronto · 1 kg cru rende 0.60 kg**
+**Fator: 1.350 g de batata baby por 1 kg pronto · 1 kg cru rende 0.74 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata baby | 1,667 kg |
-| Azeite | 55,6 ml |
-| Sal | 13,9 g |
-| Salsinha | 20,8 g |
+| Batata baby | 1,350 kg |
+| Azeite | 45 ml |
+| Sal | 11,3 g |
+| Salsinha | 16,8 g |
 
 **Tempos:** Forno ou frigideira até dourar
 
@@ -2131,6 +2134,7 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** VERSÃO SEM LÁCTEOS: só azeite. Dourado vem mais devagar sem a margarina. Registro: 1200 g de batata baby por kg pronto · ficha criada em produção personalizada/semanal (11/2026) · estimado, ainda não aferido
 
 **Histórico de ajustes:**
+- 21/12/2026: 1.667 → 1.350 g/kg (-19%) · 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João Todos os ingredientes proporcionais.
 - 11/12/2026: 1.200 → 1.667 g/kg (+39%) · Mesmo ajuste da batata sauté comum (P7 de 11/12). Todos os ingredientes proporcionais.
 
 #### Batata-doce assada
@@ -2771,19 +2775,19 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 
 #### Molho de strogonoff (carne)
 
-**Fator: 502 ml de leite integral por 1 kg pronto de molho (ajustado em 30/11/2026)**
+**Fator: 628 ml de leite integral por 1 kg pronto · 1 kg cru rende 1.59 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Leite integral | 502,4 ml |
-| Farinha de trigo | 18,8 g |
-| Creme de leite UHT | 125,8 g |
-| Extrato de tomate | 50,5 g |
-| Mostarda amarela comum | 24,9 g |
-| Cebola picada bem miúda | 75,3 g |
-| Alho triturado | 12,8 g |
-| Óleo ou gordura | 11,3 ml |
-| Sal | 9,8 g |
+| Leite integral | 629 ml |
+| Farinha de trigo | 23,5 g |
+| Creme de leite UHT | 157 g |
+| Extrato de tomate | 63,2 g |
+| Mostarda amarela comum | 31,1 g |
+| Cebola picada bem miúda | 94,2 g |
+| Alho triturado | 16 g |
+| Óleo ou gordura | 14,1 ml |
+| Sal | 12,3 g |
 
 **Tempos:** Cozimento 8–10 min mexendo
 
@@ -2795,6 +2799,7 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** Molho único da casa, usado nos dois strogonoffs (carne e frango). Engrossa no freezer: sair mais fluido. Ajuste estimado de 30/11/2026: confirmar com a próxima produção (pesar o que sobrar).
 
 **Histórico de ajustes:**
+- 21/12/2026: 502 → 628 g/kg (+25%) · 40 P7 + 20 M06: faltou junto com a carne; o João prefere sobrar molho a faltar, por isso +25% (o medido foi +16%) Todos os ingredientes proporcionais.
 - 30/11/2026: receita reduzida em 25% · P7 de 23/11: sobraram 1,4 kg de molho (planejados 4,27 kg).
 
 #### Molho de tomate natural (sugo)

@@ -16,7 +16,7 @@
 - Moranga cabotiá (com casca) — 8,63 kg
 - Batata inglesa — 7,37 kg
 - Cebola — 6,88 kg
-- Batata-doce — 6,24 kg
+- Batata-doce — 5,89 kg
 - Batata baby — 5,33 kg
 - Brócolis (floretes) — 4,66 kg
 - Cenoura — 3,70 kg
@@ -27,7 +27,7 @@
 - Manjericão fresco — 20 g
 
 ## temperos
-- Sal — 1,95 kg
+- Sal — 1,94 kg
 - Sal grosso — 510 g
 - Páprica doce — 420 g
 - Bacon em pó — 160 g
@@ -42,7 +42,7 @@
 
 ## restante
 - Arroz branco — 6,73 kg
-- Farinha de trigo — 5,16 kg
+- Farinha de trigo — 4,41 kg
 - Leite integral — 3,9 L
 - Feijão preto — 2,87 kg
 - Mandioca limpa congelada — 2,62 kg
