@@ -103,3 +103,8 @@ Decisão: comprar a paleta toda para as H6 (4,66 kg); a sobra de desfiada não f
 - Pedido à parte da **Cafeteria Moca**: 5 kg de frango teriyaki e 5 kg de frango grelhado, prontos. Fica numa lista própria embaixo da folha do dia (`"extra"` no pedido.py), somada nas compras e sem adesivo.
 - Estoque informado pelo João descontado das compras ("feijão 3 kg" somado ao feijão preto). Ketchup, pappardelle, penne, espaguete, arbóreo e feijão carioca não entram nessa produção.
 - Adesivos: nova folha `adesivos.pdf` gerada pelo semana.py (estoque de adesivos não informado → imprimir tudo).
+
+### 30/12/2026 · produção de quarta (50 P13 · 40 L6 · 20 M06 · 20 M07 + Moca)
+- P13: saíram 45 (faltou purê para 5). Purê de batata inglesa 659 → **732** g/kg.
+- Moca: sobrou 1 kg de cada. Frango teriyaki 1403 → **1169** g/kg; frango grelhado 1875 → **1563** g/kg (vale para todas as marmitas que usam essas fichas).
+- Frango desfiado ao molho: sobraram ~3,4 kg (João estima 1,4 kg de molho + 2 kg de frango). Ajuste pendente de confirmação do João.

@@ -187,8 +187,8 @@ Filé de frango à parmegiana (bife empanado) filé de peito de frango cru 1.677
 Frango ao molho de laranja filé de peito de frango cru 1.342 g 0.75 kg aferido
 Frango crocante em cubos (empanado) filé de peito de frango cru 1.733 g 0.58 kg aferido
 Frango desfiado ao molho peito de frango cru 1.078 g 0.93 kg aferido
-Frango grelhado em cubos (com salmoura) filé de peito de frango cru 1.875 g 0.53 kg estimado
-Frango teriyaki filé de peito de frango cru 1.403 g 0.71 kg aferido
+Frango grelhado em cubos (com salmoura) filé de peito de frango cru 1.563 g 0.64 kg aferido
+Frango teriyaki filé de peito de frango cru 1.169 g 0.86 kg aferido
 Iscas de alcatra aceboladas alcatra limpa. em iscas 1.250 g 0.80 kg estimado
 Iscas de alcatra grelhadas alcatra limpa. em iscas 1.430 g 0.70 kg estimado
 Iscas de carne aceboladas paleta bovina limpa 1.250 g 0.80 kg padrão
@@ -252,7 +252,7 @@ Pimentão e cebola grelhados pimentão e cebola crus limpos 1.250 g 0.80 kg padr
 Purê de aipim (SG/SL) mandioca limpa congelada 1.000 g 1.00 kg estimado
 Purê de aipim (mandioca) mandioca limpa e congelada 1.000 g 1.00 kg padrão
 Purê de batata (SG/SL) batata inglesa crua descascada 1.080 g 0.93 kg estimado
-Purê de batata inglesa batata inglesa crua descascada 659 g 1.52 kg aferido
+Purê de batata inglesa batata inglesa crua descascada 732 g 1.37 kg aferido
 Purê de batata-doce batata-doce crua descascada 1.200 g 0.83 kg padrão
 Purê de batata-doce (SG/SL) batata-doce crua descascada 1.200 g 0.83 kg estimado
 Purê de mandioquinha (batata-baroa) mandioquinha crua descascada 1.200 g 0.83 kg padrão
@@ -343,7 +343,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 100g batata-doce assada | Batata-doce assada | 100 | 1470 | Batata-doce crua inteira com casca |
-| 120g frango grelhado | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
+| 120g frango grelhado | Frango grelhado em cubos (com salmoura) | 120 | 1563 | Filé de peito de frango cru |
 | 120g feijão preto | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 
 **L8** · G302 · 360 g de preparações
@@ -351,7 +351,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g arroz integral à primavera | Arroz integral à primavera | 120 | 281 | Arroz integral cru |
-| 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
+| 120g frango teriyaki | Frango teriyaki | 120 | 1169 | Filé de peito de frango cru |
 | 120g purê de moranga | Purê de moranga cabotiá | 120 | 1133 | Moranga cabotiá com casca |
 
 **L9** · G302 · 360 g de preparações
@@ -380,7 +380,7 @@ Rótulo: 120g purê de batata-doce; 120g frango crocante; 50g cenoura; 50g ervil
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g arroz branco | Arroz branco soltinho (método massa) | 120 | 276 | Arroz branco cru |
-| 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
+| 120g frango teriyaki | Frango teriyaki | 120 | 1169 | Filé de peito de frango cru |
 | 120g feijão carioca | Feijão carioca caseiro | 120 | 233 | Feijão carioca cru |
 
 **H3** · G302 · 380 g de preparações
@@ -453,7 +453,7 @@ Rótulo: 120g arroz branco; 120g frango à parmegiana; 30g molho de tomate; 20g 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 120g batata-doce assada | Batata-doce assada | 120 | 1470 | Batata-doce crua inteira com casca |
-| 120g frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
+| 120g frango teriyaki | Frango teriyaki | 120 | 1169 | Filé de peito de frango cru |
 | 100g purê de moranga | Purê de moranga cabotiá | 100 | 1133 | Moranga cabotiá com casca |
 
 **P5** · G302 · 320 g de preparações
@@ -488,7 +488,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 100g arroz branco | Arroz branco soltinho (método massa) | 100 | 276 | Arroz branco cru |
-| 120g iscas de frango (frango cremoso) | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
+| 120g iscas de frango (frango cremoso) | Frango grelhado em cubos (com salmoura) | 120 | 1563 | Filé de peito de frango cru |
 | 40g molho branco (frango cremoso) | Molho bechamel (molho branco) | 40 | 944 | Leite integral |
 | 120g feijão preto | Feijão preto caseiro | 120 | 281 | Feijão preto cru |
 | 30g couve com farofa | Couve refogada com farofa | 30 | 1023 | Couve-manteiga crua em maço |
@@ -523,7 +523,7 @@ Rótulo: 120g arroz branco; 80g panqueca (2 massas por marmita); 120g carne moí
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 300 | 659 | Batata inglesa crua descascada |
+|  | Purê de batata inglesa | 300 | 732 | Batata inglesa crua descascada |
 |  | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 
 Rótulo: 300g purê de batata; 120g carne moída; 20g mussarela; 5g mix de grãos e sementes
@@ -532,7 +532,7 @@ Rótulo: 300g purê de batata; 120g carne moída; 20g mussarela; 5g mix de grão
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 300 | 659 | Batata inglesa crua descascada |
+|  | Purê de batata inglesa | 300 | 732 | Batata inglesa crua descascada |
 |  | Frango desfiado ao molho | 120 | 1078 | Peito de frango cru |
 
 Rótulo: 300g purê de batata; 120g frango desfiado; 20g mussarela
@@ -562,7 +562,7 @@ Rótulo: 120g batata-doce assada; 120g carne moída; 40g molho de tomate; 120g f
 
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
-|  | Purê de batata inglesa | 80 | 659 | Batata inglesa crua descascada |
+|  | Purê de batata inglesa | 80 | 732 | Batata inglesa crua descascada |
 |  | Carne moída ao molho de tomate | 120 | 1045 | Carne moída crua |
 
 Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
@@ -593,7 +593,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g arroz branco | Arroz branco soltinho (método massa) | 80 | 276 | Arroz branco cru |
-| 120g iscas de frango teriyaki | Frango teriyaki | 120 | 1403 | Filé de peito de frango cru |
+| 120g iscas de frango teriyaki | Frango teriyaki | 120 | 1169 | Filé de peito de frango cru |
 
 **M06** · G306 · 260 g de preparações
 
@@ -608,7 +608,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Item no rótulo | Preparação (ficha) | g/marmita | Fator (cru g/kg pronto) | Insumo principal |
 |---|---|---|---|---|
 | 80g batata-doce assada | Batata-doce assada | 80 | 1470 | Batata-doce crua inteira com casca |
-| 120g frango grelhado | Frango grelhado em cubos (com salmoura) | 120 | 1875 | Filé de peito de frango cru |
+| 120g frango grelhado | Frango grelhado em cubos (com salmoura) | 120 | 1563 | Filé de peito de frango cru |
 
 
 ### Linha Avulsas (2 códigos)
@@ -656,8 +656,8 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Carne moída light ao molho | Proteínas | Patinho ou coxão-mole moído (magro) | 1300 | 1,3 kg crua → 1 kg pronta · FC 0,77 | Padrão (versão magra da receita da L8) |
 | Strogonoff de frango | Proteínas | Peito de frango cru em cubos | 764 | 764 g de peito cru por kg pronto · proporção 120 g de carne : 100 g de molho (54,5% / 45,5%) · definido em 11/2026 | FitLab (proporção definida pela operação, 11/2026) |
 | Strogonoff de carne | Proteínas | Paleta bovina limpa, em iscas | 674 | 674 g de paleta cru por kg pronto · proporção 120 g de carne : 100 g de molho · ajustado em 30/11/2026 | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Frango grelhado em cubos (com salmoura) | Proteínas | Filé de peito de frango cru | 1875 | 1,875 kg cru → 1 kg grelhado · FC 0,53 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Frango teriyaki | Proteínas | Filé de peito de frango cru | 1403 | 1.403 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu 4,62 kg (36 L8 + 300 g de sobra); para 40 faltariam 180 g. · antes: 1,35 kg cru → 1 kg pronto · molho novo (19/11/2026): 100 g açúcar mascavo + 100 ml vinagre + 200 ml água por kg de frango pronto, sem shoyu e sem mel · rendimento a aferir| Padrão (base FitLab da L7 + glace teriyaki proposto) |
+| Frango grelhado em cubos (com salmoura) | Proteínas | Filé de peito de frango cru | 1563 | 1.563 g cru por kg pronto · aferido em produção real (30/12/2026): 30/12 (Cafeteria Moca): 9,375 kg de filé renderam ~6 kg; pedido era 5 kg, sobrou 1 kg. · antes: 1,875 kg cru → 1 kg grelhado · FC 0,53 · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas)| Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
+| Frango teriyaki | Proteínas | Filé de peito de frango cru | 1169 | 1.169 g cru por kg pronto · aferido em produção real (30/12/2026): 30/12 (Cafeteria Moca): 7,015 kg de filé renderam ~6 kg; pedido era 5 kg, sobrou 1 kg. · antes: 1.403 g cru por kg pronto · aferido em produção real (08/12/2026): 40 L8: rendeu 4,62 kg (36 L8 + 300 g de sobra); para 40 faltariam 180 g. · antes: 1,35 kg cru → 1 kg pronto · molho novo (19/11/2026): 100 g açúcar mascavo + 100 ml vinagre + 200 ml água por kg de frango pronto, sem shoyu e sem mel · rendimento a aferir| Padrão (base FitLab da L7 + glace teriyaki proposto) |
 | Frango desfiado ao molho | Proteínas | Peito de frango cru | 1078 | 1,078 kg de peito cru → 770 g desfiado + 230 g de molho = 1 kg pronto · proporção da casa: 1 kg de frango para 300 g de molho | FitLab (rendimento corrigido em produção real, 09/2026) |
 | Tilápia grelhada | Proteínas | Filé de tilápia cru | 1400 | 1,4 kg crua → 1 kg grelhada · FC 0,71 | FitLab |
 | Almôndegas assadas | Proteínas | Carne moída crua | 1300 | 1,3 kg de carne moída crua → 1 kg de almôndegas assadas · FC 0,77 | FitLab |
@@ -665,7 +665,7 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Moranga cabotiá refogada em cubos | Purês e legumes | Moranga cabotiá com casca | 1500 | 1,5 kg com casca → 1 kg refogada · FC 0,67 | Padrão (mesma base de rendimento do purê) |
 | Purê de batata-doce | Purês e legumes | Batata-doce crua descascada | 1200 | 1,2 kg descascada → 1 kg de purê · FC 0,83 | FitLab |
 | Batata-doce assada | Purês e legumes | Batata-doce crua inteira com casca | 1470 | 1470 g de batata-doce com casca por kg assada · perda de 32% · ajustado em 30/11/2026 (L7: faltaram 10 de 50 marmitas) | Aferido em produção real (30/11/2026), valor estimado a confirmar com pesagem |
-| Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 659 | 659 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU4): sobraram ~800 g (1,68 kg de batata renderam 2,55 kg) · antes: 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
+| Purê de batata inglesa | Purês e legumes | Batata inglesa crua descascada | 732 | 732 g cru por kg pronto · aferido em produção real (30/12/2026): 30/12: 50 P13 pedidas, faltou purê para 5 (9,885 kg de batata renderam 13,5 kg). · antes: 659 g cru por kg pronto · aferido em produção real (18/12/2026): sexta (Duda DU4): sobraram ~800 g (1,68 kg de batata renderam 2,55 kg) · antes: 960 g cru por kg pronto · aferido em produção real (09/12/2026): 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). · antes: 1,2 kg descascada → 1 kg de batata cozida · FC 0,83 · AJUSTE 09/2026: quantidades reduzidas em 10% por sobra em produção real| FitLab (ajustado em produção real, 09/2026) |
 | Purê de aipim (mandioca) | Purês e legumes | Mandioca limpa e congelada | 1000 | 1 kg limpa e congelada → 1 kg de purê · FC 1,00 | FitLab |
 | Batata rústica assada | Purês e legumes | Batata inglesa crua com casca | 1400 | 1,4 kg crua com casca → 1 kg assada · FC 0,71 | FitLab |
 | Batata sauté | Purês e legumes | Batata baby | 1350 | 1.350 g cru por kg pronto · aferido em produção real (21/12/2026): 40 P7: 3,3 kg de batata baby crua renderam ~3,1 kg (39 P7, ~1.060 g/kg); em 11/12 tinha dado 1.667. Meio-termo com folga escolhido pelo João · antes: 1.667 g cru por kg pronto · aferido em produção real (11/12/2026): 50 P7 planejadas: a batata sauté rendeu só para 36 (faltou para 14). 4,8 kg de batata baby renderam 2,88 kg. · antes: 1,2 kg de batata baby → 1 kg pronta · FC 0,83 · usada com casca, sem perda de descasque| FitLab |
@@ -740,6 +740,9 @@ Rótulo: 80g purê de batata; 120g carne moída ao molho; 15g mussarela
 | Massa de panqueca (com água) | 10/12/2026 | 300 g farinha/kg | 625 g farinha/kg | Receita real da casa: 80 massas = 2 kg de farinha + 8 ovos + 3 L de água (25 g de farinha, 37,5 ml de água e 0,1 ovo por massa de ~40 g). | 625 |
 | Iscas de paleta grelhadas | 09/12/2026 | 1430 g cru/kg | 1138 g cru/kg (-20%) | 46 P10 + 510 g de sobra (400 g de isca + 100 g de cebola) = 6,03 kg com 6,864 kg de paleta (cru usado = o da folha, confirmado pelo João). | 1138 |
 | Iscas de paleta grelhadas com caldo (P10) | 18/12/2026 | (ficha única 1373) | 1138 g cru/kg | Ficha separada: P10 mantém o caldo na carne e volta ao fator medido em 09/12. L5 e P1 seguem 1373. | 1138 |
+| Purê de batata inglesa | 30/12/2026 | 659 g cru/kg | 732 g cru/kg (+11%) | 50 P13 pedidas: faltou purê para 5 (9,885 kg de batata renderam 13,5 kg). | 732 |
+| Frango teriyaki | 30/12/2026 | 1403 g cru/kg | 1169 g cru/kg (-17%) | Cafeteria Moca: 7,015 kg de filé renderam ~6 kg; pedido 5 kg, sobrou 1 kg. | 1169 |
+| Frango grelhado em cubos (com salmoura) | 30/12/2026 | 1875 g cru/kg | 1563 g cru/kg (-17%) | Cafeteria Moca: 9,375 kg de filé renderam ~6 kg; pedido 5 kg, sobrou 1 kg. | 1563 |
 | Fusilli cozido | 09/12/2026 | 391 g cru/kg | 310 g cru/kg (-21%) | 40 P10 planejadas: saíram 46 e sobraram 700 g de fusilli (rendeu 8,06 kg com 2,502 kg seco). Conferir a porção de 160 g. | 310 |
 | Brócolis branqueado | 09/12/2026 | 1150 g cru/kg | 1040 g cru/kg (-10%) | Quarta 09/12: 40 H1 + 46 P10 e sobraram 100 g (rendeu 3,54 kg com 3,68 kg de floretes). | 1040 |
 | Purê de batata inglesa | 09/12/2026 | 1080 g cru/kg | 960 g cru/kg (-11%) | 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). | 960 |
@@ -1027,18 +1030,18 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 
 #### Frango grelhado em cubos (com salmoura)
 
-**Fator: 1.875 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.53 kg · perde 47%**
+**Fator: 1.563 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.64 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Filé de peito de frango em cubos | 1,875 kg |
-| SALMOURA — Água em temperatura ambiente ou fria | 1,88 L |
-| SALMOURA — Sal refinado | 56,2 g |
-| SALMOURA — Açúcar | 27,5 g |
-| Páprica | 18,8 g |
-| Alho triturado | 27,5 g |
-| Vinagre | 27,5 ml |
-| Azeite para a marinada | 37,5 ml |
+| Filé de peito de frango em cubos | 1,563 kg |
+| SALMOURA — Água em temperatura ambiente ou fria | 1,567 L |
+| SALMOURA — Sal refinado | 46,8 g |
+| SALMOURA — Açúcar | 22,9 g |
+| Páprica | 15,7 g |
+| Alho triturado | 22,9 g |
+| Vinagre | 22,9 ml |
+| Azeite para a marinada | 31,3 ml |
 
 **Tempos:** Salmoura: 20–30 minutos Marinada: 15 minutos Grelha: 3–4 min do primeiro lado + 2–3 min do segundo Descanso: 5 minutos
 
@@ -1052,27 +1055,28 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Na P8 vira frango cremoso: 120 g de iscas de frango grelhado + 40 g de molho branco, porcionados juntos. A salmoura é o que impede o frango de ficar borrachudo depois de congelado. Não pular esta etapa. Escorrer muito bem depois da salmoura , senão o frango cozinha na própria água em vez de grelhar. Não mexer nos primeiros 3–4 minutos. Mexer impede a formação da crosta. Descanso obrigatório antes de porcionar. Cortar/porcionar na hora faz perder todo o suco. Registro: 1875 g de filé de peito de frango cru por kg grelhado · ajustado em 30/11/2026 pela L7 (estimado, confirmar pesando)
 
 **Histórico de ajustes:**
+- 30/12/2026: 1.875 → 1.563 g/kg (-17%) · 30/12 (Cafeteria Moca): 9,375 kg de filé renderam ~6 kg; pedido era 5 kg, sobrou 1 kg. Todos os ingredientes proporcionais.
 - 30/11/2026: fator +25% · L7 de 30/11: pedidas 50, montadas 40 (faltou frango grelhado). Receita proporcional a 1,875 kg de filé por kg pronto. Assumido faltante de 20%;
 - confirmar pesando o lote.
 
 #### Frango teriyaki
 
-**Fator: 1.403 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.71 kg**
+**Fator: 1.169 g de filé de peito de frango cru por 1 kg pronto · 1 kg cru rende 0.86 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Filé de peito de frango em cubos | 1,403 kg |
-| SALMOURA — Água | 1,403 L |
-| SALMOURA — Sal refinado | 41,6 g |
-| SALMOURA — Açúcar | 20,8 g |
-| Alho triturado | 20,8 g |
-| Azeite | 26 ml |
-| MOLHO — Açúcar mascavo | 104 g |
-| MOLHO — Vinagre | 104 ml |
-| MOLHO — Água | 208 ml |
-| MOLHO — Gengibre ralado | 5,2 g |
-| MOLHO — Amido de milho | 5,2 g |
-| MOLHO — Gergelim para finalizar | 8,3 g |
+| Filé de peito de frango em cubos | 1,169 kg |
+| SALMOURA — Água | 1,169 L |
+| SALMOURA — Sal refinado | 34,7 g |
+| SALMOURA — Açúcar | 17,3 g |
+| Alho triturado | 17,3 g |
+| Azeite | 21,7 ml |
+| MOLHO — Açúcar mascavo | 86,7 g |
+| MOLHO — Vinagre | 86,7 ml |
+| MOLHO — Água | 173 ml |
+| MOLHO — Gengibre ralado | 4,3 g |
+| MOLHO — Amido de milho | 4,3 g |
+| MOLHO — Gergelim para finalizar | 6,9 g |
 
 **Tempos:** Salmoura: 20–30 minutos Grelha: 3–4 min + 2–3 min Redução do molho: 3–4 minutos até velar a colher
 
@@ -1085,6 +1089,7 @@ Quantidades por 1 kg de preparação pronta (a ficha original traz também 2 kg 
 **Observações:** Divisão na folha de produção: 90% frango · 10% molho teriyaki O molho teriyaki caramela rápido. Reduzir demais transforma o glace em caramelo duro depois de gelado. Envolver o frango fora do fogo , só com o calor residual — molho fervendo sobre o frango grelhado resseca a carne. Esta preparação é uma proposta técnica construída sobre a base de frango grelhado da L7. A receita do molho deve ser validada em bancada e o rendimento travado antes de entrar na produção. Registro: molho novo de 19/11/2026 (açúcar mascavo, vinagre e água, sem shoyu e sem mel) · rendimento a aferir em produção
 
 **Histórico de ajustes:**
+- 30/12/2026: 1.403 → 1.169 g/kg (-17%) · 30/12 (Cafeteria Moca): 7,015 kg de filé renderam ~6 kg; pedido era 5 kg, sobrou 1 kg. Todos os ingredientes proporcionais.
 - 08/12/2026: 1.350 → 1.403 g/kg (+4%) · 40 L8: rendeu 4,62 kg (36 L8 + 300 g de sobra); para 40 faltariam 180 g. Todos os ingredientes proporcionais.
 - 19/11/2026: molho passa a ser açúcar mascavo, vinagre e água, sem shoyu e sem mel (100 g de mascavo + 100 ml de vinagre + 200 ml de água por kg de frango).
 - Rendimento a aferir. O rótulo deixa de ter soja e glúten pelo shoyu.
@@ -2474,15 +2479,15 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 
 #### Purê de batata inglesa
 
-**Fator: 659 g de batata inglesa crua descascada por 1 kg pronto · 1 kg cru rende 1.52 kg**
+**Fator: 732 g de batata inglesa crua descascada por 1 kg pronto · 1 kg cru rende 1.37 kg**
 
 | Ingrediente | 1 kg pronto |
 |---|---|
-| Batata inglesa crua já descascada | 0,659 kg |
-| Manteiga gelada | 32,9 g |
-| Creme de leite UHT | 54,9 g |
-| Sal | 6,6 g |
-| Alho amassado | 4,4 g |
+| Batata inglesa crua já descascada | 0,732 kg |
+| Manteiga gelada | 36,5 g |
+| Creme de leite UHT | 61 g |
+| Sal | 7,3 g |
+| Alho amassado | 4,9 g |
 
 **Tempos:** Cozimento: até a batata desmanchar ao espetar
 
@@ -2495,6 +2500,7 @@ Mesma receita das iscas grelhadas, mas **o caldo do cozimento fica na carne** (a
 **Observações:** Ajuste de 09/2026: quantidades reduzidas em 10% por sobra em produção real. O creme de leite não é sabor, é estabilizante. É ele que impede o purê de separar água no descongelamento — não retirar da receita. Manteiga gelada na batata quente cria a emulsão correta; manteiga derretida deixa o purê oleoso. Escorrer a batata a fundo. Água residual é a causa número um de purê aguado depois do freezer.
 
 **Histórico de ajustes:**
+- 30/12/2026: 659 → 732 g/kg (+11%) · 30/12: 50 P13 pedidas, faltou purê para 5 (9,885 kg de batata renderam 13,5 kg). Todos os ingredientes proporcionais.
 - 18/12/2026: 960 → 659 g/kg (-31%) · sexta (Duda DU4): sobraram ~800 g (1,68 kg de batata renderam 2,55 kg) Todos os ingredientes proporcionais.
 - 09/12/2026: 1.080 → 960 g/kg (-11%) · 40 P13 planejadas: saíram 45, sem sobra de purê (rendeu 13,5 kg com 12,96 kg de batata). Todos os ingredientes proporcionais.
 - set/2026: 100% → 90% (−10%) · Estavam sobrando. Tudo reduzido em 10%, inclusive manteiga, creme de leite, sal e água.
