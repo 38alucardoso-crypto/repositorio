@@ -16,6 +16,7 @@ Objetivo principal: **vendas diretas no site**.
 | 12/12/2026 | [Check-up 5: testes da equipe, 02 a 11/12](2026-12-12-checkup-5.md) |
 | 16/12/2026 | [Check-up 6: fechamento do pico, 09 a 15/12](2026-12-16-checkup-6.md) |
 | 23/12/2026 | [Check-up 7: semana pós-pico, 16 a 22/12](2026-12-23-checkup-7.md) |
+| 30/12/2026 | [Check-up 8: Natal e Ano Novo, 23 a 29/12](2026-12-30-checkup-8.md) |
 
 ## Metas combinadas
 
